@@ -1,209 +1,187 @@
 {
-  "generatedAt": "2026-11-28T04:00:56.636Z",
+  "generatedAt": "2026-11-29T04:00:47.279Z",
   "clusterCount": 5,
   "clusters": [
     {
-      "id": "cluster-10",
-      "topic": "The Indian 'Tamasha queen' whose fans paid for a show that never happened",
+      "id": "cluster-1",
+      "topic": "Cisjordanie occupée : l’armée israélienne tue un Palestinien au cours d’un affro",
       "category": "geopolitique",
       "importance": 10,
       "articles": [
         {
-          "id": "2026-11-28-d78f8d30",
-          "title": "The Indian 'Tamasha queen' whose fans paid for a show that never happened",
-          "description": "A new Bollywood flim spotlights the remarkable life of dancer and singer Vithabhai Narayangaonkar.",
-          "url": "https://www.bbc.co.uk/news/articles/cj20q9pw0116o?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/dcbd/live/d9f6b7b0-e97b-11f1-acd8-af22a7ebb474.jpg",
-          "source": "BBC World",
+          "id": "2026-11-29-c18b5be3",
+          "title": "Cisjordanie occupée : l’armée israélienne tue un Palestinien au cours d’un affrontement près de Naplouse",
+          "description": "La victime, âgée de 57 ans, selon le ministère de la santé palestinien, a été abattue dans le village de Madama, dans le nord du territoire.",
+          "url": "https://www.lemonde.fr/international/article/2026/11/29/cisjordanie-occupee-l-armee-israelienne-tue-un-palestinien-au-cours-d-un-affrontement-pres-de-naplouse_6816187_3210.html",
+          "imageUrl": null,
+          "source": "Le Monde - International",
           "category": "geopolitique",
-          "publishedAt": "2026-11-28T00:50:11.000Z",
-          "fetchedAt": "2026-11-28T04:00:49.121Z"
+          "publishedAt": "2026-11-29T03:08:00.000Z",
+          "fetchedAt": "2026-11-29T04:00:33.039Z"
         },
         {
-          "id": "2026-11-27-365a6f31",
-          "title": "Bangladesh: l'éventuel retour de Sheikh Hasina met le feu au pays et l'Inde dans l'impasse",
-          "description": "Coup de tonnerre au Bangladesh avec l'annonce de son ancienne Première ministre : Sheikh Hasina veut rentrer au pays le 16 décembre prochain, en dépit de sa condamnation à mort pour crimes contre l'humanité.",
-          "url": "https://www.rfi.fr/fr/podcasts/l-asie-en-mouvement/20261127-bangladesh-l-%C3%A9ventuel-retour-de-sheikh-hasina-met-le-feu-au-pays-et-l-inde-dans-l-impasse",
-          "imageUrl": "https://s.rfi.fr/media/display/5255315c-9178-11f1-a66e-005056a90284/w:1024/p:16x9/000-C3FA8ZR.jpg",
+          "id": "2026-11-28-341783c4",
+          "title": "Israël: Eisenkot invite Netanyahu à entamer de nouvelles négociations, une rencontre attendue dimanche",
+          "description": "Le centriste chargé de former le prochain gouvernement israélien, Gadi Eisenkot, a invité samedi 28 novembre le Premier ministre sortant à entamer des négociations immédiates, après que Benyamin Netanyahu lui a proposé d'être le premier à exercer son poste en cas d'accord sur un cabinet dirigé par alternance. Le Likoud a annoncé que Benyamin Netanyahu rencontrerait dimanche matin son principal rival politique.",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261128-isra%C3%ABl-eisenkot-invite-netanyahu-%C3%A0-entamer-de-nouvelles-n%C3%A9gociations-une-rencontre-attendue-dimanche",
+          "imageUrl": "https://s.rfi.fr/media/display/54bf4b92-d707-11f1-a1f1-d18c5759e759/w:1024/p:16x9/combo-gadi-eisenkot-benyamin-netanyahu-oct26.jpg",
           "source": "RFI",
           "category": "geopolitique",
-          "publishedAt": "2026-11-27T18:26:25.000Z",
-          "fetchedAt": "2026-11-28T04:00:44.898Z"
+          "publishedAt": "2026-11-28T20:51:36.000Z",
+          "fetchedAt": "2026-11-29T04:00:33.107Z"
+        },
+        {
+          "id": "2026-11-28-5cb337f5",
+          "title": "Gaza : Hala Abou Hassira affirme que l'un des deux membres de MSF tués était son cousin",
+          "description": "\"Nous sommes bouleversés et révoltés par le meurtre de deux de nos collègues, tous deux gardiens, lors d'une frappe israélienne contre l'une de nos cliniques à Gaza\", a réagi MSF sur X, recensant après ces deux décès 17 employés tués dans la bande de Gaza. Nous en parlons avec notre chroniqueur international Bruno Daroux.",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261128-gaza-hala-abou-hassira-affirme-que-l-un-des-deux-membres-de-msf-tu%C3%A9s-%C3%A9tait-son-cousin",
+          "imageUrl": "https://s.france24.com/media/display/aadc5e68-eb50-11f1-b5f2-81bc2b1dcd65/w:1024/p:16x9/FR-20261128-170308-170824-CS.jpg",
+          "source": "France 24",
+          "category": "geopolitique",
+          "publishedAt": "2026-11-28T17:40:03.000Z",
+          "fetchedAt": "2026-11-29T04:00:33.063Z"
+        },
+        {
+          "id": "2026-11-28-51555f6b",
+          "title": "Gaza : deux gardiens de clinique pour MSF tués dans une frappe israélienne",
+          "description": "L'ONG Médecins sans frontières a fait part samedi 28 novembre de son indignation après qu'une frappe israélienne a tué la veille deux membres de son personnel dans une clinique de la ville de Gaza, accusés par Israël d'être des \"terroristes\" du Hamas.",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261128-gaza-deux-gardiens-de-clinique-pour-msf-tu%C3%A9s-dans-une-frappe-isra%C3%A9lienne",
+          "imageUrl": "https://s.france24.com/media/display/9f43cefc-eb4f-11f1-82ad-f9cf020caef6/w:1024/p:16x9/FR-20261128-160515-160648-CS.jpg",
+          "source": "France 24",
+          "category": "geopolitique",
+          "publishedAt": "2026-11-28T17:34:45.000Z",
+          "fetchedAt": "2026-11-29T04:00:33.063Z"
+        },
+        {
+          "id": "2026-11-28-97a8792e",
+          "title": "Gaza : réactions après la mort de deux membres de MSF dans une frappe israélienne",
+          "description": "Deux jeunes hommes travaillant dans une clinique de Médecins sans frontières (MSF) ont été tués dans une frappe israélienne, revendiquée par l'armée israélienne, qui les qualifie de \"terroristes\". Cela porte à 17 le nombre de membres de l'ONG tués dans l'enclave palestinienne, a précisé l'organisation médicale dans un communiqué publié dans la nuit.",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261128-gaza-r%C3%A9actions-apr%C3%A8s-la-mort-de-deux-membres-de-msf-dans-une-frappe-isra%C3%A9lienne",
+          "imageUrl": "https://s.france24.com/media/display/4ed03674-eb43-11f1-b35d-81bc2b1dcd65/w:1024/p:16x9/FR-20261128-150115-150258-CS.jpg",
+          "source": "France 24",
+          "category": "geopolitique",
+          "publishedAt": "2026-11-28T17:29:01.000Z",
+          "fetchedAt": "2026-11-29T04:00:33.063Z"
+        },
+        {
+          "id": "2026-11-28-86d25ae1",
+          "title": "Vidéo. La rapporteuse spéciale de l’ONU pour les territoires palestiniens refoulée à son arrivée au Costa Rica",
+          "description": "Selon les services de l’immigration costaricains, Francesca Albanese est sous le coup d’une « alerte internationale pour liens avec des actes terroristes ».",
+          "url": "https://www.lemonde.fr/international/video/2026/11/28/video-la-rapporteuse-speciale-de-l-onu-pour-les-territoires-palestiniens-refoulee-a-son-arrivee-au-costa-rica_6816109_3210.html",
+          "imageUrl": null,
+          "source": "Le Monde - International",
+          "category": "geopolitique",
+          "publishedAt": "2026-11-28T13:07:43.000Z",
+          "fetchedAt": "2026-11-29T04:00:33.039Z"
         }
       ]
     },
     {
-      "id": "cluster-16",
-      "topic": "Législatives en Espagne: le vote des jeunes penche de plus en plus à droite",
+      "id": "cluster-15",
+      "topic": "La Russie subit des pertes vertigineuses dans la guerre en Ukraine",
       "category": "geopolitique",
       "importance": 10,
       "articles": [
         {
-          "id": "2026-11-27-c2c363b1",
-          "title": "Législatives en Espagne: le vote des jeunes penche de plus en plus à droite",
-          "description": "Nous sommes à la veille d'élections législatives en Espagne, prévues ce dimanche 29 novembre 2026. Le Parti populaire, de droite, est donné favori dans les sondages, juste devant le Parti socialiste du Premier ministre Pedro Sanchez. En troisième position : le parti d'extrême droite Vox, crédité de près de 20% des intentions de vote. Mais chez les jeunes, ces intentions peuvent monter jusqu'à 30%, ce qui en fait leur parti favori.",
-          "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261127-l%C3%A9gislatives-en-espagne-le-vote-des-jeunes-de-plus-en-plus-%C3%A0-droite",
-          "imageUrl": "https://s.rfi.fr/media/display/58f7545c-eaa8-11f1-9d04-1991d4929b54/w:1024/p:16x9/AP26318001173819.jpg",
+          "id": "2026-11-28-527486b8",
+          "title": "La Russie subit des pertes vertigineuses dans la guerre en Ukraine",
+          "description": "Le Kremlin a refusé de commenter mercredi 25 novembre des estimations basées sur des données piratées de statistiques officielles selon lesquelles les pertes russes en Ukraine pourraient dépasser les 700 000 morts en près de cinq ans de guerre. Le nombre de soldats russes tués depuis 2022 pourrait même être encore plus élevé.",
+          "url": "https://www.rfi.fr/fr/podcasts/lignes-de-d%C3%A9fense/20261128-la-russie-subit-des-pertes-vertigineuses-dans-la-guerre-en-ukraine",
+          "imageUrl": "https://s.rfi.fr/media/display/74b2c98e-eac0-11f1-9142-1991d4929b54/w:1024/p:16x9/drone-70.jpg",
           "source": "RFI",
           "category": "geopolitique",
-          "publishedAt": "2026-11-27T23:21:42.000Z",
-          "fetchedAt": "2026-11-28T04:00:44.898Z"
+          "publishedAt": "2026-11-28T23:01:46.000Z",
+          "fetchedAt": "2026-11-29T04:00:33.107Z"
         },
         {
-          "id": "2026-11-27-5fc92096",
-          "title": "La Cour suprême canadienne consacre la laïcité au Québec dans une décision historique",
-          "description": "Cette loi consacre le fait laïc au Québec et tranche avec le multiculturalisme de l’Etat fédéral canadien, ce qui crée des remous dans la classe politique.",
-          "url": "https://www.lemonde.fr/international/article/2026/11/27/la-cour-supreme-canadienne-consacre-la-laicite-au-quebec-dans-une-decision-historique_6815937_3210.html",
+          "id": "2026-11-28-a379d3c1",
+          "title": "EN DIRECT, guerre en Ukraine : le gouvernement ukrainien veut restreindre les informations sur l’impact des frappes russes",
+          "description": "Un décret publié par Volodymyr Zelensky va restreindre la possibilité pour les médias de publier des détails sur l’impact des bombardements russes sur des infrastructures critiques. Le gouvernement estime que ces rapports peuvent aider l’armée russe à cibler ses futures attaques.",
+          "url": "https://www.lemonde.fr/international/live/2026/11/28/en-direct-guerre-en-ukraine-les-dernieres-informations_6814183_3210.html",
           "imageUrl": null,
           "source": "Le Monde - International",
           "category": "geopolitique",
-          "publishedAt": "2026-11-27T22:06:52.000Z",
-          "fetchedAt": "2026-11-28T04:00:44.836Z"
+          "publishedAt": "2026-11-28T17:04:44.000Z",
+          "fetchedAt": "2026-11-29T04:00:33.039Z"
         },
         {
-          "id": "2026-11-27-4b44e7b7",
-          "title": "Avec le sabotage russe, un “événement faisant de nombreuses victimes” n’est plus à exclure",
-          "description": "L’Institut international d’études stratégiques a livré, jeudi 26 novembre, un rapport sur la guerre hybride russe en Europe. Principal enseignement : si les actes de sabotage ont augmenté de 16 % sur l’année écoulée, Moscou peine à atteindre son “objectif stratégique”, à savoir faire tarir l’aide militaire à l’Ukraine.",
-          "url": "https://www.courrierinternational.com/article/avec-le-sabotage-russe-un-evenement-faisant-de-nombreuses-victimes-n-est-plus-a-exclure_290929",
-          "imageUrl": "https://focus.courrierinternational.com/2025/11/17/0/0/3163/2108/1200/630/60/0/7389b85_upload-1-lzunbayhydui-000-84ah9cr.jpg",
-          "source": "Courrier International",
-          "category": "geopolitique",
-          "publishedAt": "2026-11-27T18:37:23.000Z",
-          "fetchedAt": "2026-11-28T04:00:44.859Z"
-        },
-        {
-          "id": "2026-11-27-9d57b7a8",
-          "title": "Dans « L’Ecole du Sud », l’historien Onur Erdur enquête sur les expériences coloniales des intellectuels de la French Theory",
-          "description": "L’essai revient sur le parcours de huit figures du courant d’idées des années 1960-1970, dont Michel Foucault et Roland Barthes, et analyse l’influence de leur expérience du Maghreb colonial sur leur pensée.",
-          "url": "https://www.lemonde.fr/idees/article/2026/11/27/dans-l-ecole-du-sud-l-historien-onur-erdur-enquete-sur-les-experiences-coloniales-des-intellectuels-de-la-french-theory_6815918_3232.html",
+          "id": "2026-11-28-f59db947",
+          "title": "Guerre en Ukraine : dans les tranchées d’une forêt de la banlieue de Kiev, des adolescents s’entraînent à la guerre",
+          "description": "Au printemps 2023, un petit groupe d’adolescents s’est constitué sur TikTok pour s’exercer à combattre. Trop jeunes pour être mobilisés, ils sont aujourd’hui une trentaine, âgés de 14 à 17 ans, à creuser des tranchées et monter à l’assaut, près de la capitale ukrainienne.",
+          "url": "https://www.lemonde.fr/international/article/2026/11/28/guerre-en-ukraine-dans-les-tranchees-d-une-foret-de-la-banlieue-de-kiev-des-adolescents-s-entrainent-a-la-guerre_6816126_3210.html",
           "imageUrl": null,
           "source": "Le Monde - International",
           "category": "geopolitique",
-          "publishedAt": "2026-11-27T18:00:15.000Z",
-          "fetchedAt": "2026-11-28T04:00:44.836Z"
-        },
-        {
-          "id": "2026-11-27-c2e3bb89",
-          "title": "En Russie, la chute d’un gouverneur envoie un message aux élites : “Modérez votre avidité”",
-          "description": "Rescapé d’une tentative d’assassinat en 2024, le gouverneur de la région arctique de Mourmansk, Andreï Tchibis, a été arrêté le 23 novembre pour des soupçons de corruption. De la presse indépendante aux médias proches du Kremlin, nombreux ceux qui voient dans sa chute un changement des règles du jeu au sein du pouvoir russe.",
-          "url": "https://www.courrierinternational.com/article/politique-en-russie-la-chute-d-un-gouverneur-envoie-un-message-aux-elites-moderez-votre-avidite_290898",
-          "imageUrl": "https://focus.courrierinternational.com/2026/11/25/38/0/2436/1624/1200/630/60/0/ada5c88_ftp-1-uvd0pcnhdl3e-2026-11-25t111242z-220292495-rc2xuoang2j2-rtrmadp-3-russia-politics-court-governor.JPG",
-          "source": "Courrier International",
-          "category": "geopolitique",
-          "publishedAt": "2026-11-27T17:03:40.000Z",
-          "fetchedAt": "2026-11-28T04:00:44.859Z"
-        },
-        {
-          "id": "2026-11-27-36e9b49f",
-          "title": "Prix de l’immobilier et revenu moyen : Lisbonne affiche l’un des pires ratios d’Europe",
-          "description": "La capitale portugaise figure parmi les villes européennes où les prix de l’immobilier sont les plus élevés au regard des salaires. Le quotidien “Correio da Manhã” souligne un paradoxe : malgré leur coût, les logements du pays comptent parmi les plus inconfortables des pays de l’Union européenne.",
-          "url": "https://www.courrierinternational.com/article/le-chiffre-du-jour-prix-de-l-immobilier-et-revenu-moyen-lisbonne-affiche-l-un-des-pires-ratios-d-europe_290921",
-          "imageUrl": "https://focus.courrierinternational.com/2026/11/27/0/2/1095/730/1200/630/60/0/1bd0c5f_upload-1-7ileqdplckr0-image-7.png",
-          "source": "Courrier International",
-          "category": "geopolitique",
-          "publishedAt": "2026-11-27T16:10:10.000Z",
-          "fetchedAt": "2026-11-28T04:00:44.859Z"
+          "publishedAt": "2026-11-28T16:00:02.000Z",
+          "fetchedAt": "2026-11-29T04:00:33.039Z"
         }
       ]
     },
     {
-      "id": "cluster-39",
-      "topic": "Serbie : un académicien candidat à la présidentielle",
+      "id": "cluster-29",
+      "topic": "Élections locales à Taïwan, bataille serrée pour la mairie de Taipei",
       "category": "geopolitique",
       "importance": 10,
       "articles": [
         {
-          "id": "2026-11-27-934ad143",
-          "title": "Serbie : un académicien candidat à la présidentielle",
-          "description": "Après sa victoire aux élections législatives du 25 octobre, la Liste étudiante se lance dans la bataille présidentielle. Elle a choisi pour candidat Radomir Saicic, membre de l’Académie serbe des sciences et des arts et figure de la contestation étudiante.",
-          "url": "https://www.courrierinternational.com/article/election-serbie-un-academicien-candidat-a-la-presidentielle_290907",
-          "imageUrl": "https://focus.courrierinternational.com/2026/11/27/0/73/4749/3166/1200/630/60/0/81689b8_ftp-1-vqszcxj7mva2-afp-d8tn37d.jpg",
-          "source": "Courrier International",
+          "id": "2026-11-28-d4b92407",
+          "title": "Élections locales à Taïwan, bataille serrée pour la mairie de Taipei",
+          "description": "Le dépouillement des votes a commencé samedi 28 novembre au soir à Taïwan, au terme d'élections locales qui se sont déroulées dans l'île revendiquée par la Chine, avec un duel très serrée dans la capitale Taipei.",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261128-%C3%A9lections-locales-%C3%A0-ta%C3%AFwan-bataille-serr%C3%A9e-pour-la-mairie-de-taipei",
+          "imageUrl": "https://s.france24.com/media/display/f5037710-eb0f-11f1-b213-1991d4929b54/w:1024/p:16x9/FR-20261128-100205-100332-CS.jpg",
+          "source": "France 24",
           "category": "geopolitique",
-          "publishedAt": "2026-11-27T18:24:25.000Z",
-          "fetchedAt": "2026-11-28T04:00:44.859Z"
+          "publishedAt": "2026-11-28T17:44:37.000Z",
+          "fetchedAt": "2026-11-29T04:00:33.063Z"
         },
         {
-          "id": "2026-11-27-c1ae0351",
-          "title": "En Serbie, un professeur de chimie, novice en politique, sera le candidat du mouvement des étudiants à l’élection présidentielle",
-          "description": "Radomir Saicic, professeur à la faculté de chimie de Belgrade, avait été élu en octobre au sein de la Liste étudiante, grande vainqueure des législatives. Le scrutin pour la fonction présidentielle, principalement honorifique dans le pays, aura lieu le 27 décembre.",
-          "url": "https://www.lemonde.fr/international/article/2026/11/27/en-serbie-le-mouvement-des-etudiants-choisit-l-universitaire-radomir-saicic-novice-en-politique-comme-candidat-a-l-election-presidentielle_6815883_3210.html",
-          "imageUrl": null,
-          "source": "Le Monde - International",
+          "id": "2026-11-28-7224e360",
+          "title": "Élections locales à Taïwan: le Kuomintang conserve la mairie de Taipei",
+          "description": "Le Kuomintang (KMT), le parti le plus ancien de Taïwan, favorable à des liens plus étroits avec la Chine, a conservé la mairie de la capitale Taipei, une victoire symbolique au soir des élections locales qui se sont déroulées dans l'île revendiquée par la Chine.",
+          "url": "https://www.rfi.fr/fr/asie-pacifique/20261128-%C3%A9lections-locales-%C3%A0-ta%C3%AFwan-le-kuomintang-conserve-la-mairie-de-taipei",
+          "imageUrl": "https://s.rfi.fr/media/display/3bbc450c-eb2d-11f1-a943-81bc2b1dcd65/w:1024/p:16x9/AP26332403707924.jpg",
+          "source": "RFI",
           "category": "geopolitique",
-          "publishedAt": "2026-11-27T15:13:16.000Z",
-          "fetchedAt": "2026-11-28T04:00:44.836Z"
+          "publishedAt": "2026-11-28T13:13:07.000Z",
+          "fetchedAt": "2026-11-29T04:00:33.107Z"
         }
       ]
     },
     {
-      "id": "cluster-11",
-      "topic": "Un essaim de drones qui attaque Ariane 6 ? Le Centre spatial guyanais « n’est pa",
+      "id": "cluster-1",
+      "topic": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
       "category": "tech",
-      "importance": 10,
-      "articles": [
-        {
-          "id": "2026-11-27-e43c2d99",
-          "title": "Un essaim de drones qui attaque Ariane 6 ? Le Centre spatial guyanais « n’est pas du tout paré », mais ne voit pas l’urgence de passer aux lasers",
-          "description": "Contrairement à Cap Canaveral, le Centre spatial guyanais ne prévoit pas d'abattre des drones au laser lors d'un vol de la fusée d'Ariane 6. Il compte sur un brouilleur militaire et sur une zone interdite de survol qui peut atteindre 4 fois la surface de la base. Face à un essaim, son responsable de la protection l'admet : « On n'est pas du tout paré à faire ça. »",
-          "url": "https://www.numerama.com/tech/2386469-un-essaim-de-drones-qui-attaque-ariane-6-le-centre-spatial-guyanais-nest-pas-du-tout-pare-mais-ne-voit-pas-lurgence-de-passer-aux-lasers.html",
-          "imageUrl": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/11/laser-drone.jpg?resize=1600,900&key=77fe4180",
-          "source": "Numerama",
-          "category": "tech",
-          "publishedAt": "2026-11-27T16:10:00.000Z",
-          "fetchedAt": "2026-11-28T04:00:48.992Z"
-        },
-        {
-          "id": "2026-11-27-58dde7d2",
-          "title": "« Tant qu’on en tire encore quelque chose » : un économiste propose de vendre Volkswagen à la Chine",
-          "description": "Un économiste allemand propose de vendre Volkswagen à des acheteurs chinois « tant qu'on peut encore en tirer quelque chose ». Personne n'a fait d'offre et aucune discussion de rachat n'a été rapportée, mais le propos interpelle dans le contexte actuel.",
-          "url": "https://www.numerama.com/vroom/2386261-tant-quon-en-tire-encore-quelque-chose-un-economiste-propose-de-vendre-volkswagen-a-la-chine.html",
-          "imageUrl": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/06/volkwagen-id-zwickau.jpg?resize=1600,900&key=084bd412",
-          "source": "Numerama",
-          "category": "tech",
-          "publishedAt": "2026-11-27T13:23:57.000Z",
-          "fetchedAt": "2026-11-28T04:00:48.992Z"
-        },
-        {
-          "id": "2026-11-27-61fda5a4",
-          "title": "Einstein, mécanique quantique et trous noirs : ce physicien propose une nouvelle théorie et GPT-6 Astra y est pour quelque chose",
-          "description": "Réconcilier la gravité d'Einstein et la mécanique quantique reste l'un des grands problèmes de la physique. Le 25 novembre, un physicien de Stanford a publié une nouvelle piste. Dans ses remerciements, il explique avoir développé une partie de ses démonstrations en discutant pendant des mois avec l'IA d'OpenAI.",
-          "url": "https://www.numerama.com/sciences/2385919-einstein-mecanique-quantique-et-trous-noirs-ce-physicien-propose-une-nouvelle-theorie-et-gpt-6-astra-y-est-pour-quelque-chose.html",
-          "imageUrl": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/11/1-23.png?resize=1600,900&key=49bb5217",
-          "source": "Numerama",
-          "category": "tech",
-          "publishedAt": "2026-11-27T10:16:30.000Z",
-          "fetchedAt": "2026-11-28T04:00:48.992Z"
-        },
-        {
-          "id": "2026-11-26-9abc8aa3",
-          "title": "L’Agence France-Presse dit avoir été visée par une cyberattaque qui paralyse l’une de ses plateformes de mise à disposition des dépêches et des images",
-          "description": "L’AFP a dit, jeudi soir, ne disposer « d’aucun élément sur l’identité des auteurs » de cette attaque. AFP Forum, l’un de ses principaux sites, est inaccessible.",
-          "url": "https://www.lemonde.fr/actualite-medias/article/2026/11/26/l-afp-dit-avoir-ete-visee-par-une-cyberattaque-qui-paralyse-l-une-de-ses-plateformes-de-mise-a-disposition-des-depeches-et-des-images_6815596_3236.html",
-          "imageUrl": null,
-          "source": "Le Monde - Pixels",
-          "category": "tech",
-          "publishedAt": "2026-11-26T19:38:05.000Z",
-          "fetchedAt": "2026-11-28T04:00:49.016Z"
-        }
-      ]
-    },
-    {
-      "id": "cluster-6",
-      "topic": "Le groupe d’experts sur le smic s’inquiète de la « smicardisation » de la France",
-      "category": "eco",
       "importance": 6,
       "articles": [
         {
-          "id": "2026-11-27-c5edcf8a",
-          "title": "Le groupe d’experts sur le smic s’inquiète de la « smicardisation » de la France",
-          "description": "Alors que le gouvernement a décidé d’augmenter le salaire minimum de 1,6 % le 1ᵉʳ décembre, le groupe estime qu’il vaut mieux privilégier les aides ciblées pour protéger le pouvoir d’achat, et recommande de revoir le système des allègements de cotisations.",
-          "url": "https://www.lemonde.fr/politique/article/2026/11/27/le-groupe-d-experts-sur-le-smic-s-inquiete-de-la-smicardisation-du-pays_6815906_823448.html",
-          "imageUrl": null,
-          "source": "Le Monde - Économie",
+          "id": "2026-11-28-59bb668c",
+          "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
+          "description": "Govee’s colorful strands are available in a multitude of size options, too. | Image: Govee\t\n\nIf you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125.99 ($54 off) for Black Friday, matching their lowest price to date. If you need a longer strand, the 100-foot string is down to $179.99 ($100 off) at Amazon, Walmart, and Govee, while the lengthier 150-foot strand is going for around $319.98 ($100 off) via the same retailers (Amazon / Govee).\nGovee Permanent Outdoor Lights 2\n\nWhere to Buy:\n\n $179.99 $125.99 at Amazon (50-foot)\n $279.99 $179.99 at Amazon (100-foot)\n $179.99 $125.99 at Govee (50-foot)\n\nGovee’s Matter-ready lights can display multiple colors at once, with 16 million colors to choose from, 100 preset lighting scenes, and a white light option rated at 40 lumens per bulb. You can decorate your roof or patio with red and green lights for the holidays, or get creative and design your own effects in Govee’s companion app. The app can also use AI to generate lighting designs from text, voice, or photo prompts, while a music mode lets the lights sync to your favorite holiday songs. You can even set timers so they turn off automatically at night, or control them using your voice via Amazon Alexa or Google Assistant.\nWhat’s nice, too, is that you don’t need to take the lights down after the holidays. They’re designed for year-round use, with an IP67 rating for the lights and an IP65-rated control box. That means you can switch from Christmas colors to softer lighting for Valentine’s Day, then pick a more colorful effect for a backyard shindig or Halloween.",
+          "url": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/govee.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "source": "The Verge",
+          "category": "tech",
+          "publishedAt": "2026-11-28T21:15:00.000Z",
+          "fetchedAt": "2026-11-29T04:00:38.485Z"
+        }
+      ]
+    },
+    {
+      "id": "cluster-3",
+      "topic": "Being scammed is 'such a challenge to overcome'",
+      "category": "eco",
+      "importance": 5,
+      "articles": [
+        {
+          "id": "2026-11-28-4e174352",
+          "title": "Being scammed is 'such a challenge to overcome'",
+          "description": "Ollie Griggs says he was scammed two years ago when someone phoned him pretending to be from a bank.",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2n8px3rko?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/186f/live/a1072c40-e8e6-11f1-8808-1d4222955d7e.jpg",
+          "source": "BBC Business",
           "category": "eco",
-          "publishedAt": "2026-11-27T17:00:05.000Z",
-          "fetchedAt": "2026-11-28T04:00:52.208Z"
+          "publishedAt": "2026-11-28T15:05:00.000Z",
+          "fetchedAt": "2026-11-29T04:00:43.770Z"
         }
       ]
     }
