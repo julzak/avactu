@@ -224,7 +224,7 @@ Génère la story au format JSON demandé. Assure-toi de croiser les perspective
       `synthesize cluster "${cluster.topic.slice(0, 30)}"`
     );
 
-    // Opus 5 : la reponse commence par un bloc thinking, le texte vient apres
+    // Opus 5.5 : la reponse commence par un bloc thinking, le texte vient apres
     const content = response.content.find((b) => b.type === 'text');
     if (!content || content.type !== 'text') {
       throw new Error(`No text block in response (stop_reason=${response.stop_reason}, output_tokens=${response.usage?.output_tokens})`);
@@ -471,7 +471,7 @@ ${articlesDetail}${buildFollowUpBlock(recentStories, 'pool')}`;
       `synthesize pool ${category}`
     );
 
-    // Opus 5 : la reponse commence par un bloc thinking, le texte vient apres
+    // Opus 5.5 : la reponse commence par un bloc thinking, le texte vient apres
     const content = response.content.find((b) => b.type === 'text');
     if (!content || content.type !== 'text') {
       throw new Error(`No text block in response (stop_reason=${response.stop_reason}, output_tokens=${response.usage?.output_tokens})`);
