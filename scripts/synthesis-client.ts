@@ -17,6 +17,15 @@ import { MODELS } from '../config/models.js';
 
 type CreateParams = Omit<Anthropic.MessageCreateParamsNonStreaming, 'model'>;
 
+/**
+ * Effort explicite : Opus 5.5 tourne par défaut en `medium`, un cran sous Opus 5
+ * (`high`). Moins de réflexion = risque de faits inventés (voir CLAUDE.md, leçon 16).
+ * Le SDK 0.71 ne type pas encore `output_config`, d'où le cast.
+ */
+function withModel(model: string, params: CreateParams): Anthropic.MessageCreateParamsNonStreaming {
+  return { model, ...params, output_config: { effort: 'high' } } as Anthropic.MessageCreateParamsNonStreaming;
+}
+
 export interface SynthesisClient {
   create(params: CreateParams, label: string): Promise<Anthropic.Message>;
   /** Message d'erreur du fournisseur primaire si la bascule a eu lieu, sinon null */
@@ -97,7 +106,7 @@ export function createSynthesisClient(
       if (!reason) {
         try {
           return await withRetry(
-            () => primary.messages.create({ model: MODELS.synthesis, ...params }),
+            () => primary.messages.create(withModel(MODELS.synthesis, params)),
             { label, baseDelay }
           );
         } catch (error) {
@@ -112,7 +121,7 @@ export function createSynthesisClient(
         }
       }
       return withRetry(
-        () => fallback!.messages.create({ model: MODELS.synthesisFallback, ...params }),
+        () => fallback!.messages.create(withModel(MODELS.synthesisFallback, params)),
         { label: `${label} [fallback]`, baseDelay }
       );
     },
