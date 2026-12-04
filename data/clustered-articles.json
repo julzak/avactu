@@ -1,202 +1,276 @@
 {
-  "generatedAt": "2026-12-03T04:01:17.175Z",
+  "generatedAt": "2026-12-04T01:11:24.816Z",
   "clusterCount": 5,
   "clusters": [
     {
-      "id": "cluster-3",
-      "topic": "En Une du «Time», Macron assure qu'il peut battre Le Pen s'il pouvait se représe",
+      "id": "cluster-1",
+      "topic": "Le militant écologiste et propalestinien suédois Andreas Malm interpellé à Paris",
       "category": "geopolitique",
       "importance": 10,
       "articles": [
         {
-          "id": "2026-12-03-97979b69",
-          "title": "En Une du «Time», Macron assure qu'il peut battre Le Pen s'il pouvait se représenter",
-          "description": "Dans une interview accordée au magazine Time, Emmanuel Macron déclare que s'il pouvait se représenter, il le ferait. Et qu'en cas de nouveau duel, il battrait Marine le Pen.",
-          "url": "https://www.rfi.fr/fr/france/20261203-en-une-du-time-macron-assure-qu-il-peut-battre-le-pen-s-il-pouvait-se-repr%C3%A9senter",
-          "imageUrl": "https://s.rfi.fr/media/display/9722bf4a-eeb4-11f1-8c33-abf6b28f8633/w:1024/p:16x9/AFP-20261202-D9B77ZR-v3-MidRes-FranceEuPoliticsDiplomacy.jpg",
-          "source": "RFI",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-03T03:33:36.000Z",
-          "fetchedAt": "2026-12-03T04:01:04.169Z"
-        },
-        {
-          "id": "2026-12-02-e1b13982",
-          "title": "En Guinée, une reprise en main de l'orpaillage pour mieux en capter les revenus",
-          "description": "En Guinée, les autorités veulent reprendre le contrôle de l'exploitation artisanale de l'or dans la région de Siguiri, dans le nord-est du pays. Une décision qui vise aussi à mieux capter les recettes de ce secteur largement informel, mais qui prive des milliers de personnes de leurs moyens de subsistance.",
-          "url": "https://www.rfi.fr/fr/podcasts/afrique-%C3%A9conomie/20261202-en-guin%C3%A9e-une-reprise-en-main-de-l-orpaillage-pour-mieux-en-capter-les-revenus",
-          "imageUrl": "https://s.rfi.fr/media/display/4e3826ba-ad39-11ec-99b7-005056a90284/w:1024/p:16x9/GettyImages-177595929.jpg",
-          "source": "RFI",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-02T23:03:42.000Z",
-          "fetchedAt": "2026-12-03T04:01:04.169Z"
-        },
-        {
-          "id": "2026-12-02-c76cdd64",
-          "title": "Aziz Akhannouch, l’ancien chef du gouvernement marocain, tire un trait sur la vie politique",
-          "description": "Après la défaite de son parti aux élections législatives de septembre, le milliardaire a annoncé, mercredi 2 décembre, qu’il démissionnait de son poste de maire de la ville d’Agadir.",
-          "url": "https://www.lemonde.fr/afrique/article/2026/12/02/au-maroc-l-ancien-chef-du-gouvernement-aziz-akhannouch-tire-un-trait-sur-la-vie-politique_6817595_3212.html",
+          "id": "2026-12-04-9bc2e29d",
+          "title": "Le militant écologiste et propalestinien suédois Andreas Malm interpellé à Paris",
+          "description": "Les motifs de l’interpellation de cet activiste controversé, qui a été placé en centre de rétention administrative selon « Le Parisien », sont inconnus pour l’heure. Il était censé donner une conférence à la Sorbonne, vendredi.",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/04/le-militant-ecologiste-et-propalestinien-suedois-andreas-malm-interpelle-a-paris_6818035_3224.html",
           "imageUrl": null,
           "source": "Le Monde - International",
           "category": "geopolitique",
-          "publishedAt": "2026-12-02T18:00:06.000Z",
-          "fetchedAt": "2026-12-03T04:01:03.898Z"
+          "publishedAt": "2026-12-04T00:51:09.000Z",
+          "fetchedAt": "2026-12-04T01:11:12.565Z"
         },
         {
-          "id": "2026-12-02-1cf20958",
-          "title": "Le gouvernement canadien visé par une cyberattaque dopée par IA",
-          "description": "Près de 125 000 documents volés, 4 600 organisations et personnes affectées, recrutement militaire compromis : une cyberattaque a ciblé des réseaux du gouvernement canadien. Le Premier ministre Mark Carney sonne l’alarme.",
-          "url": "https://www.courrierinternational.com/article/cybersecurite-le-gouvernement-canadien-vise-par-une-cyberattaque-dopee-par-ia_292292",
-          "imageUrl": null,
-          "source": "Courrier International",
+          "id": "2026-12-03-df8f68b3",
+          "title": "Présidentielle 2027: Marine Le Pen veut revenir sur la reconnaissance de l'État de Palestine par la France",
+          "description": "Assez peu bavarde jusque-là dans sa campagne sur les questions internationales et diplomatiques, Marine Le Pen, la candidate de l'extrême droite à la présidentielle de 2027, a convié la presse diplomatique jeudi 3 décembre pour faire une annonce : si elle est élue présidente, elle essayera de revenir sur la reconnaissance de la Palestine par la France. Mais cette promesse est très difficilement réalisable.",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261203-pr%C3%A9sidentielle-2027-marine-le-pen-veut-revenir-sur-la-reconnaissance-de-l-%C3%A9tat-de-palestine-par-la-france",
+          "imageUrl": "https://s.rfi.fr/media/display/340d59a8-ef52-11f1-8ffe-bb901a9e300d/w:1024/p:16x9/AP26336452804171.jpg",
+          "source": "RFI",
           "category": "geopolitique",
-          "publishedAt": "2026-12-02T17:35:02.000Z",
-          "fetchedAt": "2026-12-03T04:01:03.858Z"
-        },
-        {
-          "id": "2026-12-02-140b4921",
-          "title": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
-          "description": "Leticia Ocampos, wife of jailed former President Santiago Peña, denies being a co-perpetrator in the collapse which triggered a financial crisis.",
-          "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b31e/live/c76c66b0-ee5f-11f1-b48a-a788ca38e8ae.jpg",
-          "source": "BBC World",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-02T17:17:36.000Z",
-          "fetchedAt": "2026-12-03T04:01:08.007Z"
-        },
-        {
-          "id": "2026-12-02-d7c121a5",
-          "title": "Chili : les 14 Français accusés d’avoir dégradé un site archéologique lors d’une course dans le désert d’Atacama ont été relâchés",
-          "description": "Les Français devront verser une indemnisation totale de 50 millions de pesos (environ 45 000 euros) au Service national du patrimoine culturel et quitter immédiatement le pays, a précisé le juge.",
-          "url": "https://www.lemonde.fr/international/article/2026/12/02/au-chili-la-justice-remet-en-liberte-les-14-francais-accuses-d-avoir-degrade-un-site-archeologique_6817582_3210.html",
-          "imageUrl": null,
-          "source": "Le Monde - International",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-02T16:42:32.000Z",
-          "fetchedAt": "2026-12-03T04:01:03.898Z"
+          "publishedAt": "2026-12-03T21:26:47.000Z",
+          "fetchedAt": "2026-12-04T01:11:12.537Z"
         }
       ]
     },
     {
-      "id": "cluster-5",
-      "topic": "Affaire Nvidia : Alice Huang, la maîtresse de Jensen Huang, lui a demandé de l’e",
+      "id": "cluster-4",
+      "topic": "La Norvège autorise les Universités à imposer des quotas basés sur le genre et s",
       "category": "geopolitique",
       "importance": 10,
       "articles": [
         {
-          "id": "2026-12-03-947d297b",
-          "title": "Affaire Nvidia : Alice Huang, la maîtresse de Jensen Huang, lui a demandé de l’embaucher, révèle un député démocrate",
-          "description": "Après l’audition du patron de Nvidia, c’était au tour de Tim Teter, directeur juridique de l’entreprise, d’être entendu, mercredi, par les élus du Congrès américain. Les révélations issues de cet échange mettent dans l’embarras Jensen Huang, toujours plus embourbé dans ce scandale.",
-          "url": "https://www.lemonde.fr/international/article/2026/12/03/affaire-nvidia-alice-huang-la-maitresse-de-jensen-huang-lui-a-demande-de-l-embaucher-revele-un-depute-democrate_6817771_3210.html",
+          "id": "2026-12-03-2bc8076d",
+          "title": "La Norvège autorise les Universités à imposer des quotas basés sur le genre et suscite la polémique",
+          "description": "En Norvège, le gouvernement autorise l’instauration de quotas dans les universités pour tendre à plus de parité. Sauf que le projet, censé débuter en janvier, n'a été saisi que par des universités voulant instaurer des quotas masculins. Une « punition », aux yeux de certaines étudiantes.",
+          "url": "https://www.rfi.fr/fr/europe/20261203-la-norv%C3%A8ge-autorise-les-universit%C3%A9s-%C3%A0-imposer-des-quotas-bas%C3%A9s-sur-le-genre-et-suscite-la-pol%C3%A9mique",
+          "imageUrl": "https://s.rfi.fr/media/display/683d9200-ef71-11f1-b4c5-bb901a9e300d/w:1024/p:16x9/AFP-20110726-Par6414188-v1001-HighRes.jpg",
+          "source": "RFI",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-03T23:56:41.000Z",
+          "fetchedAt": "2026-12-04T01:11:12.537Z"
+        },
+        {
+          "id": "2026-12-03-33b18603",
+          "title": "Face à la menace russe, l’Irlande veut renforcer son armée et revenir sur sa neutralité garantie par l’ONU",
+          "description": "Alors que l'Irlande a détecté le passage de plusieurs navires russes près de ses côtés et à proximité de câbles sous-marins stratégiques, l'Irlande, le gouvernement veut renforcer son armée et faciliter la mobilisation militaire face à la menace russe. Pour ce faire, Dublin veut en finir avec le système de « triple verrou » garanti par l'ONU, remettant en cause la neutralité historique du pays, un principe très cher aux Irlandais et surtout à l'opposition.",
+          "url": "https://www.rfi.fr/fr/europe/20261203-face-%C3%A0-la-menace-russe-l-irlande-veut-renforcer-son-arm%C3%A9e-et-revenir-sur-sa-neutralit%C3%A9-garantie-par-l-onu",
+          "imageUrl": "https://s.rfi.fr/media/display/a87fac8e-ef69-11f1-820c-bb901a9e300d/w:1024/p:16x9/AP23103365773782.jpg",
+          "source": "RFI",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-03T22:39:50.000Z",
+          "fetchedAt": "2026-12-04T01:11:12.537Z"
+        },
+        {
+          "id": "2026-12-03-e039aeb6",
+          "title": "En Birmanie, la junte militaire continue de mener des frappes aériennes sans « se soucier des dommages infligés aux populations civiles »",
+          "description": "En dépit de sa condamnation par la Cour internationale de justice, qui reconnaît la responsabilité de l’Etat birman dans le génocide des Rohingya, le régime de Min Aung Hlaing poursuit sa campagne de bombardements sur les zones rebelles. Du 26 au 28 novembre, près de 80 civils ont été tués, d’après l’ONU.",
+          "url": "https://www.lemonde.fr/international/article/2026/12/03/en-birmanie-la-junte-militaire-continue-de-mener-des-frappes-aeriennes-sans-se-soucier-des-dommages-infliges-aux-populations-civiles_6817940_3210.html",
           "imageUrl": null,
           "source": "Le Monde - International",
           "category": "geopolitique",
-          "publishedAt": "2026-12-03T02:59:45.000Z",
-          "fetchedAt": "2026-12-03T04:01:03.898Z"
+          "publishedAt": "2026-12-03T19:00:09.000Z",
+          "fetchedAt": "2026-12-04T01:11:12.565Z"
         },
         {
-          "id": "2026-12-02-a87031c8",
-          "title": "La police belge retrace l’itinéraire d’un criminel sexuel récidiviste, qui s’est suicidé, et dont le profil ADN a été relié à quatre « cold cases »",
-          "description": "Jean-Claude Ledegen, mort en juillet, était connu de la justice depuis la fin des années 1980 pour des agressions sexuelles sur mineures qui lui avaient valu d’être interné à deux reprises, selon le parquet d’Anvers.",
-          "url": "https://www.lemonde.fr/international/article/2026/12/02/la-police-belge-cherche-a-retracer-l-itineraire-d-un-criminel-sexuel-recidiviste-relie-par-comparaisons-d-adn-a-des-cold-cases_6817603_3210.html",
-          "imageUrl": null,
-          "source": "Le Monde - International",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-02T19:06:52.000Z",
-          "fetchedAt": "2026-12-03T04:01:03.898Z"
-        },
-        {
-          "id": "2026-12-02-6b28c4dd",
-          "title": "Côte d'Ivoire : la Directrice exécutive de l'ONUSIDA en visite à Abidjan",
-          "description": "Abidjan a accueilli ce mardi la directrice exécutive de l'ONUSIDA. Au cœur des échanges, les obstacles financiers, juridiques et discriminatoires qui empêchent encore des millions de personnes d'accéder aux soins.",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261202-c%C3%B4te-d-ivoire-la-directrice-ex%C3%A9cutive-de-l-onusida-en-visite-%C3%A0-abidjan",
-          "imageUrl": "https://s.france24.com/media/display/b26ada50-ee7b-11f1-8d4d-39135063a4e7/w:1024/p:16x9/Cote-d-ivoire-Couverure.png",
+          "id": "2026-12-03-acfa479f",
+          "title": "Argentine : un gigantesque incendie et des explosions dans une usine pétrochimique",
+          "description": "En Argentine, un gigantesque incendie, suivi de plusieurs explosions, s'est déclaré mercredi 2 décembre, peu après 23 h, dans une usine de traitement chimique.  Une quinzaine d'unités de pompiers ont été mobilisées pour maîtriser les flammes, qui ont atteint jusqu'à 30 mètres de haut.",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261203-argentie-un-gigantesque-incendie-et-des-explosions-dans-une-usine-p%C3%A9trochimique",
+          "imageUrl": "https://s.france24.com/media/display/a8a77f12-ef3b-11f1-abb0-39135063a4e7/w:1024/p:16x9/ARGENTINE-Minia.jpg",
           "source": "France 24",
           "category": "geopolitique",
-          "publishedAt": "2026-12-02T18:34:22.000Z",
-          "fetchedAt": "2026-12-03T04:01:03.836Z"
+          "publishedAt": "2026-12-03T17:07:09.000Z",
+          "fetchedAt": "2026-12-04T01:11:12.518Z"
         },
         {
-          "id": "2026-12-02-c6b7270b",
-          "title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
-          "description": "Investigators believe some of the bodies had been cremated two years ago, but were subsequently discovered at the facility.",
-          "url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ff63/live/46050140-ee55-11f1-b874-cd6f22e3a956.jpg",
-          "source": "BBC World",
+          "id": "2026-12-03-def46d0c",
+          "title": "Agressions sexuelles : un rapport interne dénonce le silence de l'Église",
+          "description": "La commission du Vatican pour la protection des mineurs ⁠a critiqué, jeudi, la ​réponse de l'Église catholique à l'égard des victimes d'abus sexuels commis par des membres du clergé. Selon ce rapport interne, des autorités ecclésiastiques \"ont parfois dissimulé intentionnellement des agressions, manipulé les victimes\" et fait pression sur leurs familles.",
+          "url": "https://www.france24.com/fr/europe/20261203-agressions-sexuelles-rapport-interne-d%C3%A9nonce-silence-%C3%A9glise",
+          "imageUrl": "https://s.france24.com/media/display/692788f2-61ed-11ee-b81b-005056a90284/w:1024/p:16x9/000_33X32N2.jpg",
+          "source": "France 24",
           "category": "geopolitique",
-          "publishedAt": "2026-12-02T14:53:53.000Z",
-          "fetchedAt": "2026-12-03T04:01:08.007Z"
+          "publishedAt": "2026-12-03T16:47:13.000Z",
+          "fetchedAt": "2026-12-04T01:11:12.518Z"
+        },
+        {
+          "id": "2026-12-03-bb8fa7eb",
+          "title": "La Californie inaugure un gigantesque pont animalier, “un jour historique pour les pumas”",
+          "description": "Dans le sud de la Californie, les félins et d’autres espèces locales pourront désormais traverser l’autoroute en sécurité sur le passage Wallis-Annenberg, inauguré mercredi 2 décembre et présenté comme le plus grand pont à faune du monde. Une initiative appelée à sauver les pumas des monts Santa Monica et à inspirer d’autres projets similaires, y compris en Europe.",
+          "url": "https://www.courrierinternational.com/article/animaux-la-californie-inaugure-un-gigantesque-pont-animalier-un-jour-historique-pour-les-pumas_292449",
+          "imageUrl": null,
+          "source": "Courrier International",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-03T16:35:13.000Z",
+          "fetchedAt": "2026-12-04T01:11:12.670Z"
         }
       ]
     },
     {
-      "id": "cluster-11",
-      "topic": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, o",
+      "id": "cluster-10",
+      "topic": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
       "category": "geopolitique",
       "importance": 10,
       "articles": [
         {
-          "id": "2026-12-03-121a051e",
-          "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
-          "description": "Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\".",
-          "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg",
+          "id": "2026-12-03-8bc605da",
+          "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+          "description": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+          "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/635a/live/60a3e8c0-eefc-11f1-a5b4-fff2d6983830.jpg",
           "source": "BBC World",
           "category": "geopolitique",
-          "publishedAt": "2026-12-03T00:15:42.000Z",
-          "fetchedAt": "2026-12-03T04:01:08.007Z"
+          "publishedAt": "2026-12-03T22:21:29.000Z",
+          "fetchedAt": "2026-12-04T01:11:17.711Z"
         },
         {
-          "id": "2026-12-02-98c850ec",
-          "title": "Ukraine: 24 morts dans des frappes russes, l'ambassade allemande endommagée à Kiev",
-          "description": "Des frappes russes mercredi 2 décembre en pleine journée en Ukraine ont fait au moins 24 morts, dont dix à Kiev et six à Kharkiv, et ont endommagé l'ambassade d'Allemagne dans la capitale ukrainienne. Les frappes massives sont d'ordinaire effectuées de nuit pour compliquer le travail de la défense antiaérienne. « Pas de consensus » à l'Otan pour abattre des missiles russes au-dessus de l'Ukraine, affirme le secrétaire général Mark Rutte.",
-          "url": "https://www.rfi.fr/fr/europe/20261202-ukraine-17-morts-dans-des-frappes-russes-l-ambassade-allemande-endommag%C3%A9e-%C3%A0-kiev",
-          "imageUrl": "https://s.rfi.fr/media/display/3f8f579e-ee72-11f1-b02d-3d6b480227b1/w:1024/p:16x9/2026-12-02T152532Z-1142599850-RC2RZOAP1SH9-RTRMADP-3-UKRAINE-CRISIS-ATTACK-KYIV.jpg",
-          "source": "RFI",
+          "id": "2026-12-03-57d20507",
+          "title": "Chasse aux drones et missiles russes : quand la Pologne menace d'intervenir dans le ciel ukrainien",
+          "description": "La Pologne a défendu lors d'une réunion de l'Otan, mercredi, la possibilité d'abattre dans le ciel ukrainien des drones ou missiles russes qui se dirigeraient vers un pays de l'Alliance atlantique. Ce serait franchir ce qui était considéré jusqu'à présent comme une ligne rouge.",
+          "url": "https://www.france24.com/fr/europe/20261203-chasse-drones-missiles-russes-quand-pologne-menace-intervenir-ciel-ukrainien",
+          "imageUrl": "https://s.france24.com/media/display/634f1244-ef32-11f1-adcd-abf6b28f8633/w:1024/p:16x9/NatoVsMissile.png",
+          "source": "France 24",
           "category": "geopolitique",
-          "publishedAt": "2026-12-02T17:08:35.000Z",
-          "fetchedAt": "2026-12-03T04:01:04.169Z"
+          "publishedAt": "2026-12-03T17:31:26.000Z",
+          "fetchedAt": "2026-12-04T01:11:12.518Z"
         },
         {
-          "id": "2026-12-02-dd77cded",
-          "title": "Pour le Kremlin, Berlin est devenu “l’ennemi juré de la Russie”",
-          "description": "Depuis l’arrivée de Donald Trump à la Maison-Blanche, les critiques russes à l’égard des États-Unis se sont considérablement amoindries, assure le quotidien conservateur allemand “Frankfurter Allgemeine Zeitung”. Désormais, Moscou préfère fustiger une Allemagne qu’il accuse d’être nazie, impérialiste et profondément russophobe.",
-          "url": "https://www.courrierinternational.com/article/vu-d-allemagne-pour-le-kremlin-berlin-est-devenu-l-ennemi-jure-de-la-russie_292253",
+          "id": "2026-12-03-b02fd424",
+          "title": "Guerre en Ukraine : la Russie multiplie les frappes sur Kiev",
+          "description": "Au moins quatre personnes ont été tuées dans une frappe de drone russe jeudi 3 décembre sur un centre commercial à Kiev, visé depuis plusieurs jours par des attaques intensifiées de Moscou, ont indiqué les autorités.",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261203-guerre-en-ukraine-la-russie-multiplie-les-frappes-sur-kiev",
+          "imageUrl": "https://s.france24.com/media/display/ff42a9ea-ef3c-11f1-ab2b-39135063a4e7/w:1024/p:16x9/FR-20261203-150146-150336-CS-01.jpg",
+          "source": "France 24",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-03T17:17:27.000Z",
+          "fetchedAt": "2026-12-04T01:11:12.518Z"
+        },
+        {
+          "id": "2026-12-03-254ace7c",
+          "title": "Les images du centre commercial frappé par un drone russe, dans le nord de Kiev",
+          "description": "Une frappe a touché jeudi le toit d’un centre commercial d’Obolon, quartier du nord de la capitale ukrainienne, provoquant des destructions et un incendie dans le bâtiment, a annoncé sur Telegram le maire de Kiev, Vitali Klitschko.",
+          "url": "https://www.lemonde.fr/international/video/2026/12/03/kiev-ces-images-montrent-le-moment-ou-un-centre-commercial-a-ete-bombarde-par-un-drone-russe_6817890_3210.html",
           "imageUrl": null,
-          "source": "Courrier International",
+          "source": "Le Monde - International",
           "category": "geopolitique",
-          "publishedAt": "2026-12-02T14:45:07.000Z",
-          "fetchedAt": "2026-12-03T04:01:03.858Z"
-        },
-        {
-          "id": "2026-12-02-9d087fc1",
-          "title": "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack",
-          "description": "At least five people have died and more than 50 were injured in Ukraine after a major Russian attack on Tuesday, local authorities have said.",
-          "url": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f57a/live/a6d8d1b0-edef-11f1-a094-5fdc692f3e33.jpg",
-          "source": "BBC World",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-02T01:54:24.000Z",
-          "fetchedAt": "2026-12-03T04:01:08.007Z"
-        },
-        {
-          "id": "2026-12-02-c5a9678e",
-          "title": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
-          "description": "The UN estimates that some 70% of Ukraine's roofs contain asbestos, a deadly carcinogenic material.",
-          "url": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0c4b/live/0c58a390-e8e0-11f1-a3b9-79c60ec9ab33.jpg",
-          "source": "BBC World",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-02T00:23:36.000Z",
-          "fetchedAt": "2026-12-03T04:01:08.007Z"
+          "publishedAt": "2026-12-03T14:32:24.000Z",
+          "fetchedAt": "2026-12-04T01:11:12.565Z"
         }
       ]
     },
     {
-      "id": "cluster-3",
-      "topic": "'It used to be against my morals': The young defence entrepreneurs",
+      "id": "cluster-27",
+      "topic": "« Vagueposting » et chute du bitcoin : comment le patron de Cloudflare est deven",
+      "category": "tech",
+      "importance": 10,
+      "articles": [
+        {
+          "id": "2026-12-03-adb85cda",
+          "title": "« Vagueposting » et chute du bitcoin : comment le patron de Cloudflare est devenu l’ennemi public numéro un sur X",
+          "description": "Le bitcoin a perdu plus de 10 % ce jeudi 3 décembre et est passé sous les 53 000 dollars (environ 49 000 euros), après une alerte des autorités américaines sur la solidité de certains systèmes de chiffrement. Sur X, de nombreux internautes accusent Matthew Prince, le patron de Cloudflare, d'avoir alimenté la panique avec des messages aussi alarmants qu'évasifs.",
+          "url": "https://www.numerama.com/cyberguerre/2391479-vagueposting-et-chute-du-bitcoin-comment-le-patron-de-cloudflare-est-devenu-lennemi-public-numero-un-sur-x.html",
+          "imageUrl": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/banque-populaire-4.png?resize=1600,900&key=286dd0b0",
+          "source": "Numerama",
+          "category": "tech",
+          "publishedAt": "2026-12-03T16:47:23.000Z",
+          "fetchedAt": "2026-12-04T01:11:17.734Z"
+        },
+        {
+          "id": "2026-12-03-e62d9e7b",
+          "title": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
+          "description": "New chip models match old variants, with 100 MHz trimmed off the clock speed.",
+          "url": "https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/",
+          "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/AMD_Ryzen_8000_G-Series-Processors.png",
+          "source": "Ars Technica",
+          "category": "tech",
+          "publishedAt": "2026-12-03T12:15:38.000Z",
+          "fetchedAt": "2026-12-04T01:11:21.332Z"
+        },
+        {
+          "id": "2026-12-03-f932a061",
+          "title": "Publicités frauduleuses sur Facebook et Instagram : la Commission européenne dénonce une modération insuffisante de Meta",
+          "description": "Le groupe américain est régulièrement accusé de ne pas agir efficacement contre les millions de publicités trompeuses diffusées sur ses plateformes, parmi lesquelles figurent des arnaques financières.",
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/03/publicites-frauduleuses-sur-facebook-et-instagram-la-commission-europeenne-denonce-une-moderation-insuffisante-de-meta_6817862_4408996.html",
+          "imageUrl": null,
+          "source": "Le Monde - Pixels",
+          "category": "tech",
+          "publishedAt": "2026-12-03T11:00:01.000Z",
+          "fetchedAt": "2026-12-04T01:11:17.919Z"
+        },
+        {
+          "id": "2026-12-03-cf31c9b5",
+          "title": "Présidentielle 2027 : « Ce serait un recul démocratique que certains vidéastes, par crainte des sanctions de l’autorité de régulation des médias, renoncent à parler de politique »",
+          "description": "La décision de l’Arcom d’imposer le pluralisme politique aux créateurs de contenus numériques en amont du scrutin risque d’être contre-productive, car leur audience dépend avant tout d’algorithmes qu’il faudrait réguler, expliquent trois experts du débat public dans une tribune au « Monde ».",
+          "url": "https://www.lemonde.fr/idees/article/2026/12/03/presidentielle-2027-ce-serait-un-recul-democratique-que-certains-videastes-par-crainte-des-sanctions-de-l-autorite-de-regulation-des-medias-renoncent-a-parler-de-politique_6817855_3232.html",
+          "imageUrl": null,
+          "source": "Le Monde - Pixels",
+          "category": "tech",
+          "publishedAt": "2026-12-03T10:00:07.000Z",
+          "fetchedAt": "2026-12-04T01:11:17.919Z"
+        },
+        {
+          "id": "2026-12-03-8afc0554",
+          "title": "A Suzhou, l’essor des « One Person Company », des autoentrepreneurs s’appuyant sur l’IA, masque le chômage préoccupant des jeunes",
+          "description": "De plus en plus de municipalités chinoises misent sur l’IA générative et l’autoentrepreneuriat pour éloigner une jeunesse diplômée du spectre du chômage. Comme à Suzhou, qui finance le bureau, le lit et les « tokens » de ceux optant pour ce statut précaire.",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/03/a-suzhou-l-essor-des-one-person-company-ou-autoentrepreneurs-appuyes-par-l-ia-masque-le-chomage-preoccupant-des-jeunes_6817834_3234.html",
+          "imageUrl": null,
+          "source": "Le Monde - Pixels",
+          "category": "tech",
+          "publishedAt": "2026-12-03T07:00:04.000Z",
+          "fetchedAt": "2026-12-04T01:11:17.919Z"
+        }
+      ]
+    },
+    {
+      "id": "cluster-12",
+      "topic": "Le groupe de librairies Gibert se résout à ouvrir son capital quelques jours ava",
       "category": "eco",
       "importance": 10,
       "articles": [
+        {
+          "id": "2026-12-03-de373bdc",
+          "title": "Le groupe de librairies Gibert se résout à ouvrir son capital quelques jours avant la décision du tribunal",
+          "description": "Face aux difficultés financières accrues du groupe, un plan de cession devrait être décidé par le tribunal des affaires économiques lundi 7 décembre.",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/03/le-groupe-de-librairies-gibert-se-resout-a-ouvrir-son-capital-quelques-jours-avant-la-decision-du-tribunal_6817931_3234.html",
+          "imageUrl": null,
+          "source": "Le Monde - Économie",
+          "category": "eco",
+          "publishedAt": "2026-12-03T17:30:07.000Z",
+          "fetchedAt": "2026-12-04T01:11:21.460Z"
+        },
+        {
+          "id": "2026-12-03-b6e1bfc4",
+          "title": "Ces nouveaux congés qui pourraient être accordés aux salariés, liés au climat, aux règles douloureuses ou à la perte d’un animal",
+          "description": "Cinq propositions visant à instaurer des congés spécifiques, afin d’adapter le droit du travail aux évolutions sociétales, s’installent dans le débat.",
+          "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/03/ces-nouveaux-conges-qui-pourraient-etre-accordes-aux-salaries-lies-au-climat-aux-regles-douloureuses-ou-a-la-perte-d-un-animal_6817904_4355770.html",
+          "imageUrl": null,
+          "source": "Le Monde - Économie",
+          "category": "eco",
+          "publishedAt": "2026-12-03T16:00:07.000Z",
+          "fetchedAt": "2026-12-04T01:11:21.460Z"
+        },
+        {
+          "id": "2026-12-03-96f30385",
+          "title": "« L’Enquête pour harcèlement au travail » : un guide pour combler un « vide méthodologique »",
+          "description": "L’ouvrage de Jean-Christophe Villette et Philippe Zawieja revient avec minutie sur les différentes étapes de l’enquête pour harcèlement moral ou sexuel, et invite les entreprises à s’en saisir, non seulement pour traiter des situations individuelles, mais aussi pour faire évoluer le contexte organisationnel qui les a rendues possibles.",
+          "url": "https://www.lemonde.fr/vie-au-travail/article/2026/12/03/l-enquete-pour-harcelement-au-travail-un-guide-pour-combler-un-vide-methodologique_6817827_6768900.html",
+          "imageUrl": null,
+          "source": "Le Monde - Économie",
+          "category": "eco",
+          "publishedAt": "2026-12-03T05:00:57.000Z",
+          "fetchedAt": "2026-12-04T01:11:21.460Z"
+        },
+        {
+          "id": "2026-12-03-f01ed9ff",
+          "title": "Marché du timbre : « Une base de données solide, aussi bien pour le néophyte que pour le philatéliste chevronné »",
+          "description": "La seconde édition attendue du « Catalogue mondial de cotation. Terres australes & antarctiques françaises. Territoire antarctique australien & britannique, Falkland » est parue, avec de nouvelles rubriques et des réajustements de cotes significatifs",
+          "url": "https://www.lemonde.fr/argent/article/2026/12/03/marche-du-timbre-une-base-de-donnees-solide-aussi-bien-pour-le-neophyte-que-pour-le-philateliste-chevronne_6817816_1657007.html",
+          "imageUrl": null,
+          "source": "Le Monde - Économie",
+          "category": "eco",
+          "publishedAt": "2026-12-03T05:00:15.000Z",
+          "fetchedAt": "2026-12-04T01:11:21.460Z"
+        },
         {
           "id": "2026-12-03-e8e679ef",
           "title": "'It used to be against my morals': The young defence entrepreneurs",
@@ -206,70 +280,18 @@
           "source": "BBC Business",
           "category": "eco",
           "publishedAt": "2026-12-03T00:08:05.000Z",
-          "fetchedAt": "2026-12-03T04:01:13.462Z"
+          "fetchedAt": "2026-12-04T01:11:21.328Z"
         },
         {
-          "id": "2026-12-02-cc167201",
-          "title": "Les dépenses fiscales pour l’agriculture doivent être mieux orientées, estime un rapport remis au premier ministre",
-          "description": "A la demande de Sébastien Lecornu, deux députés ont passé à la loupe les plus de 3 milliards d’aides fiscales pour les agriculteurs.",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/02/les-depenses-fiscales-pour-l-agriculture-doivent-etre-mieux-orientees-estime-un-rapport-remis-au-premier-ministre_6817588_3234.html",
-          "imageUrl": null,
-          "source": "Le Monde - Économie",
-          "category": "eco",
-          "publishedAt": "2026-12-02T17:10:45.000Z",
-          "fetchedAt": "2026-12-03T04:01:13.399Z"
-        },
-        {
-          "id": "2026-12-02-801e66d2",
-          "title": "SCPI et SCI en assurance-vie : quels placements privilégier dans un marché incertain ?",
-          "description": "Bousculées par les incertitudes du marché immobilier et confrontées à de nouvelles exigences réglementaires, les SCPI et les SCI restent des outils de diversification patrimoniale. Mais leur sélection exige désormais une vigilance accrue.",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/02/scpi-et-sci-en-assurance-vie-quels-placements-privilegier-dans-un-marche-incertain_6817561_3234.html",
-          "imageUrl": null,
-          "source": "Le Monde - Économie",
-          "category": "eco",
-          "publishedAt": "2026-12-02T14:30:14.000Z",
-          "fetchedAt": "2026-12-03T04:01:13.399Z"
-        },
-        {
-          "id": "2026-12-02-095beae1",
-          "title": "Catherine MacGregor, directrice générale d’Engie : « Ne plus dépendre d’un seul partenaire est la priorité numéro un, dans l’énergie comme pour les métaux rares ou l’intelligence artificielle »",
-          "description": "Invitée d’« Un Monde d’avance », le nouveau rendez-vous entre des dirigeants de grandes entreprises, des journalistes du « Monde » et des jeunes, la directrice générale d’Engie appelle à une transition énergétique qui repose sur une complémentarité entre le nucléaire, les renouvelables et les gaz verts.",
-          "url": "https://www.lemonde.fr/economie/video/2026/12/02/catherine-macgregor-directrice-generale-d-engie-ne-plus-dependre-d-un-partenaire-est-la-priorite-numero-un-dans-l-energie-comme-pour-les-metaux-rares-ou-l-intelligence-artificielle_6817511_3234.html",
-          "imageUrl": null,
-          "source": "Le Monde - Économie",
-          "category": "eco",
-          "publishedAt": "2026-12-02T08:35:32.000Z",
-          "fetchedAt": "2026-12-03T04:01:13.399Z"
-        },
-        {
-          "id": "2026-12-02-dd251603",
-          "title": "L'Indonésie, une destination de plus en plus importante pour les producteurs d'aluminium chinois",
-          "description": "Selon les informations de Bloomberg, le géant sidérurgique chinois s'apprête à vendre la majeure partie de sa participation dans une importante fonderie d'aluminium indonésienne à un autre groupe industriel chinois. Que signifie cette opération et d'abord de quelles entreprises s'agit-il ?",
-          "url": "https://www.rfi.fr/fr/podcasts/chronique-des-mati%C3%A8res-premi%C3%A8res/20261202-l-indon%C3%A9sie-une-destination-de-plus-en-plus-importante-pour-les-producteurs-d-aluminium-chinois",
-          "imageUrl": "https://s.rfi.fr/media/display/e49bbcd6-edbf-11f1-b51b-2196f73d5710/w:1024/p:16x9/AFP-20170305-LZ2XI-v1-HighRes-IndonesiaMiningEconomy.jpg",
+          "id": "2026-12-02-e1b13982",
+          "title": "En Guinée, une reprise en main de l'orpaillage pour mieux en capter les revenus",
+          "description": "En Guinée, les autorités veulent reprendre le contrôle de l'exploitation artisanale de l'or dans la région de Siguiri, dans le nord-est du pays. Une décision qui vise aussi à mieux capter les recettes de ce secteur largement informel, mais qui prive des milliers de personnes de leurs moyens de subsistance.",
+          "url": "https://www.rfi.fr/fr/podcasts/afrique-%C3%A9conomie/20261202-en-guin%C3%A9e-une-reprise-en-main-de-l-orpaillage-pour-mieux-en-capter-les-revenus",
+          "imageUrl": "https://s.rfi.fr/media/display/4e3826ba-ad39-11ec-99b7-005056a90284/w:1024/p:16x9/GettyImages-177595929.jpg",
           "source": "RFI - Économie",
           "category": "eco",
-          "publishedAt": "2026-12-02T06:08:28.000Z",
-          "fetchedAt": "2026-12-03T04:01:13.524Z"
-        }
-      ]
-    },
-    {
-      "id": "cluster-2",
-      "topic": "Here's what we know about China's recent test of a space weapon",
-      "category": "tech",
-      "importance": 7,
-      "articles": [
-        {
-          "id": "2026-12-03-1538b60c",
-          "title": "Here's what we know about China's recent test of a space weapon",
-          "description": "The test unfolded several hundred miles above Earth in late October.",
-          "url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
-          "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2268527287-1152x648.jpg",
-          "source": "Ars Technica",
-          "category": "tech",
-          "publishedAt": "2026-12-03T00:54:35.000Z",
-          "fetchedAt": "2026-12-03T04:01:13.467Z"
+          "publishedAt": "2026-12-02T23:03:42.000Z",
+          "fetchedAt": "2026-12-04T01:11:21.400Z"
         }
       ]
     }
