@@ -1,297 +1,220 @@
 {
-  "generatedAt": "2026-12-04T01:11:24.816Z",
+  "generatedAt": "2026-12-05T04:00:54.328Z",
   "clusterCount": 5,
   "clusters": [
     {
-      "id": "cluster-1",
-      "topic": "Le militant écologiste et propalestinien suédois Andreas Malm interpellé à Paris",
+      "id": "cluster-3",
+      "topic": "L’ICE, la police de l’immigration américaine, blesse grièvement par balle un hom",
       "category": "geopolitique",
       "importance": 10,
       "articles": [
         {
-          "id": "2026-12-04-9bc2e29d",
-          "title": "Le militant écologiste et propalestinien suédois Andreas Malm interpellé à Paris",
-          "description": "Les motifs de l’interpellation de cet activiste controversé, qui a été placé en centre de rétention administrative selon « Le Parisien », sont inconnus pour l’heure. Il était censé donner une conférence à la Sorbonne, vendredi.",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/04/le-militant-ecologiste-et-propalestinien-suedois-andreas-malm-interpelle-a-paris_6818035_3224.html",
+          "id": "2026-12-05-f7f9dfa8",
+          "title": "L’ICE, la police de l’immigration américaine, blesse grièvement par balle un homme au Texas",
+          "description": "L’homme, dont l’identité n’a pas été précisée dans l’immédiat, aurait été « transporté à l’hôpital dans un état critique » afin d’y être opéré, selon le chef de la police de San Antonio, où se sont produits les faits.",
+          "url": "https://www.lemonde.fr/international/article/2026/12/05/l-ice-la-police-de-l-immigration-americaine-blesse-grievement-par-balle-un-homme-au-texas_6818431_3210.html",
           "imageUrl": null,
           "source": "Le Monde - International",
           "category": "geopolitique",
-          "publishedAt": "2026-12-04T00:51:09.000Z",
-          "fetchedAt": "2026-12-04T01:11:12.565Z"
+          "publishedAt": "2026-12-05T02:33:45.000Z",
+          "fetchedAt": "2026-12-05T04:00:43.218Z"
         },
         {
-          "id": "2026-12-03-df8f68b3",
-          "title": "Présidentielle 2027: Marine Le Pen veut revenir sur la reconnaissance de l'État de Palestine par la France",
-          "description": "Assez peu bavarde jusque-là dans sa campagne sur les questions internationales et diplomatiques, Marine Le Pen, la candidate de l'extrême droite à la présidentielle de 2027, a convié la presse diplomatique jeudi 3 décembre pour faire une annonce : si elle est élue présidente, elle essayera de revenir sur la reconnaissance de la Palestine par la France. Mais cette promesse est très difficilement réalisable.",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261203-pr%C3%A9sidentielle-2027-marine-le-pen-veut-revenir-sur-la-reconnaissance-de-l-%C3%A9tat-de-palestine-par-la-france",
-          "imageUrl": "https://s.rfi.fr/media/display/340d59a8-ef52-11f1-8ffe-bb901a9e300d/w:1024/p:16x9/AP26336452804171.jpg",
+          "id": "2026-12-04-81b09d90",
+          "title": "États-Unis: John Bolton, ex-conseiller de Donald Trump devenu son adversaire, condamné à six mois de prison ferme",
+          "description": "Ex-ambassadeur des États-Unis à l'ONU et ancien conseiller à la sécurité nationale du président étatsunien Donald Trump lors de son premier mandat, John Bolton a été condamné vendredi 4 décembre à six mois de prison ferme pour rétention de documents relevant de la défense nationale. John Bolton est devenu ensuite un des plus farouches détracteurs de Donald Trump, qui s’est réjoui de sa condamnation.",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261204-%C3%A9tats-unis-john-bolton-ex-conseiller-de-donald-trump-devenu-son-adversaire-condamn%C3%A9-%C3%A0-six-mois-de-prison-ferme",
+          "imageUrl": "https://s.rfi.fr/media/display/03e43262-f036-11f1-94b7-39135063a4e7/w:1024/p:16x9/2026-12-04T192108Z-1656401994-RC261PAHD5W3-RTRMADP-3-USA-TRUMP-BOLTON.jpg",
           "source": "RFI",
           "category": "geopolitique",
-          "publishedAt": "2026-12-03T21:26:47.000Z",
-          "fetchedAt": "2026-12-04T01:11:12.537Z"
+          "publishedAt": "2026-12-04T22:57:16.000Z",
+          "fetchedAt": "2026-12-05T04:00:43.372Z"
+        },
+        {
+          "id": "2026-12-04-6c23d939",
+          "title": "Ava DuVernay, réalisatrice de « 14th » : « L’administration Trump essaie d’installer une hiérarchie entre groupes à l’intérieur des Etats-Unis »",
+          "description": "Au lendemain des midterms, la réalisatrice américaine raconte la naissance de son documentaire, chronique des attaques du camp MAGA contre l’égalité instituée par le 14ᵉ amendement.",
+          "url": "https://www.lemonde.fr/culture/article/2026/12/04/ava-duvernay-realisatrice-de-14th-l-administration-trump-essaie-d-installer-une-hierarchie-entre-groupes-a-l-interieur-des-etats-unis_6818286_3246.html",
+          "imageUrl": null,
+          "source": "Le Monde - International",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-04T17:40:02.000Z",
+          "fetchedAt": "2026-12-05T04:00:43.218Z"
+        },
+        {
+          "id": "2026-12-04-311f6245",
+          "title": "Génocide des Rohingya : « Pour la Cour internationale de justice, une menace armée ou terroriste “n’exclut pas” l’intention génocidaire »",
+          "description": "En reconnaissant la Birmanie coupable d’un génocide, la CIJ a rendu un arrêt qui pourra appuyer les incriminations envers Israël dans la guerre menée contre le Hamas dans la bande de Gaza, expliquent, dans une tribune au « Monde », Julien Seroussi et Leïla Bourguiba, spécialistes de droit international.",
+          "url": "https://www.lemonde.fr/idees/article/2026/12/04/genocide-des-rohingya-pour-la-cour-internationale-de-justice-une-menace-armee-ou-terroriste-n-exclut-pas-l-intention-genocidaire_6818257_3232.html",
+          "imageUrl": null,
+          "source": "Le Monde - International",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-04T15:00:08.000Z",
+          "fetchedAt": "2026-12-05T04:00:43.218Z"
         }
       ]
     },
     {
       "id": "cluster-4",
-      "topic": "La Norvège autorise les Universités à imposer des quotas basés sur le genre et s",
+      "topic": "A la Havane, derrière le survol d’un petit avion appelant à l’« indépendance du ",
       "category": "geopolitique",
       "importance": 10,
       "articles": [
         {
-          "id": "2026-12-03-2bc8076d",
-          "title": "La Norvège autorise les Universités à imposer des quotas basés sur le genre et suscite la polémique",
-          "description": "En Norvège, le gouvernement autorise l’instauration de quotas dans les universités pour tendre à plus de parité. Sauf que le projet, censé débuter en janvier, n'a été saisi que par des universités voulant instaurer des quotas masculins. Une « punition », aux yeux de certaines étudiantes.",
-          "url": "https://www.rfi.fr/fr/europe/20261203-la-norv%C3%A8ge-autorise-les-universit%C3%A9s-%C3%A0-imposer-des-quotas-bas%C3%A9s-sur-le-genre-et-suscite-la-pol%C3%A9mique",
-          "imageUrl": "https://s.rfi.fr/media/display/683d9200-ef71-11f1-b4c5-bb901a9e300d/w:1024/p:16x9/AFP-20110726-Par6414188-v1001-HighRes.jpg",
-          "source": "RFI",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-03T23:56:41.000Z",
-          "fetchedAt": "2026-12-04T01:11:12.537Z"
-        },
-        {
-          "id": "2026-12-03-33b18603",
-          "title": "Face à la menace russe, l’Irlande veut renforcer son armée et revenir sur sa neutralité garantie par l’ONU",
-          "description": "Alors que l'Irlande a détecté le passage de plusieurs navires russes près de ses côtés et à proximité de câbles sous-marins stratégiques, l'Irlande, le gouvernement veut renforcer son armée et faciliter la mobilisation militaire face à la menace russe. Pour ce faire, Dublin veut en finir avec le système de « triple verrou » garanti par l'ONU, remettant en cause la neutralité historique du pays, un principe très cher aux Irlandais et surtout à l'opposition.",
-          "url": "https://www.rfi.fr/fr/europe/20261203-face-%C3%A0-la-menace-russe-l-irlande-veut-renforcer-son-arm%C3%A9e-et-revenir-sur-sa-neutralit%C3%A9-garantie-par-l-onu",
-          "imageUrl": "https://s.rfi.fr/media/display/a87fac8e-ef69-11f1-820c-bb901a9e300d/w:1024/p:16x9/AP23103365773782.jpg",
-          "source": "RFI",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-03T22:39:50.000Z",
-          "fetchedAt": "2026-12-04T01:11:12.537Z"
-        },
-        {
-          "id": "2026-12-03-e039aeb6",
-          "title": "En Birmanie, la junte militaire continue de mener des frappes aériennes sans « se soucier des dommages infligés aux populations civiles »",
-          "description": "En dépit de sa condamnation par la Cour internationale de justice, qui reconnaît la responsabilité de l’Etat birman dans le génocide des Rohingya, le régime de Min Aung Hlaing poursuit sa campagne de bombardements sur les zones rebelles. Du 26 au 28 novembre, près de 80 civils ont été tués, d’après l’ONU.",
-          "url": "https://www.lemonde.fr/international/article/2026/12/03/en-birmanie-la-junte-militaire-continue-de-mener-des-frappes-aeriennes-sans-se-soucier-des-dommages-infliges-aux-populations-civiles_6817940_3210.html",
+          "id": "2026-12-05-aa494fdb",
+          "title": "A la Havane, derrière le survol d’un petit avion appelant à l’« indépendance du peuple cubain », la piste d’une initiative individuelle",
+          "description": "Le président Miguel Diaz-Canel a dénoncé une « provocation contre-révolutionnaire », au moment où les relations entre La Havane et Washington connaissent un regain de tensions. Mais, selon des autorités américaines, le pilote, parti depuis la Floride pour lancer des tracts, est un Canadien de 37 ans.",
+          "url": "https://www.lemonde.fr/international/article/2026/12/05/a-cuba-derriere-le-survol-d-un-petit-avion-appelant-a-l-independance-du-peuple-cubain-la-piste-d-une-initiative-individuelle_6818297_3211.html",
           "imageUrl": null,
           "source": "Le Monde - International",
           "category": "geopolitique",
-          "publishedAt": "2026-12-03T19:00:09.000Z",
-          "fetchedAt": "2026-12-04T01:11:12.565Z"
+          "publishedAt": "2026-12-05T02:32:18.000Z",
+          "fetchedAt": "2026-12-05T04:00:43.218Z"
         },
         {
-          "id": "2026-12-03-acfa479f",
-          "title": "Argentine : un gigantesque incendie et des explosions dans une usine pétrochimique",
-          "description": "En Argentine, un gigantesque incendie, suivi de plusieurs explosions, s'est déclaré mercredi 2 décembre, peu après 23 h, dans une usine de traitement chimique.  Une quinzaine d'unités de pompiers ont été mobilisées pour maîtriser les flammes, qui ont atteint jusqu'à 30 mètres de haut.",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261203-argentie-un-gigantesque-incendie-et-des-explosions-dans-une-usine-p%C3%A9trochimique",
-          "imageUrl": "https://s.france24.com/media/display/a8a77f12-ef3b-11f1-abb0-39135063a4e7/w:1024/p:16x9/ARGENTINE-Minia.jpg",
-          "source": "France 24",
+          "id": "2026-12-04-571faf69",
+          "title": "Royaume-Uni: vers une taxe des plateformes de streaming pour financer l'audiovisuel public?",
+          "description": "Comment financer l’audiovisuel public, dans un contexte de tensions budgétaires ? Pour continuer de faire tourner la BBC, institution centenaire du paysage médiatique au Royaume-Uni, aux dizaines de chaînes de télévision et de radio, le gouvernement envisage une refonte de la redevance qui viserait les plateformes de streaming.",
+          "url": "https://www.rfi.fr/fr/europe/20261204-royaume-uni-vers-une-taxe-des-plateformes-de-streaming-pour-financer-l-audiovisuel-public",
+          "imageUrl": "https://s.rfi.fr/media/display/d511e53a-f02e-11f1-9d0f-bb901a9e300d/w:1024/p:16x9/AP25190445114548.jpg",
+          "source": "RFI",
           "category": "geopolitique",
-          "publishedAt": "2026-12-03T17:07:09.000Z",
-          "fetchedAt": "2026-12-04T01:11:12.518Z"
+          "publishedAt": "2026-12-04T23:05:57.000Z",
+          "fetchedAt": "2026-12-05T04:00:43.372Z"
         },
         {
-          "id": "2026-12-03-def46d0c",
-          "title": "Agressions sexuelles : un rapport interne dénonce le silence de l'Église",
-          "description": "La commission du Vatican pour la protection des mineurs ⁠a critiqué, jeudi, la ​réponse de l'Église catholique à l'égard des victimes d'abus sexuels commis par des membres du clergé. Selon ce rapport interne, des autorités ecclésiastiques \"ont parfois dissimulé intentionnellement des agressions, manipulé les victimes\" et fait pression sur leurs familles.",
-          "url": "https://www.france24.com/fr/europe/20261203-agressions-sexuelles-rapport-interne-d%C3%A9nonce-silence-%C3%A9glise",
-          "imageUrl": "https://s.france24.com/media/display/692788f2-61ed-11ee-b81b-005056a90284/w:1024/p:16x9/000_33X32N2.jpg",
-          "source": "France 24",
+          "id": "2026-12-04-ee6b7b3a",
+          "title": "Droits d'auteur: des pays européens appellent à rémunérer les médias et artistes utilisés par l'IA",
+          "description": "Treize pays européens appellent à respecter les droits d'auteur à l'ère de l'intelligence artificielle en rémunérant les créateurs.",
+          "url": "https://www.rfi.fr/fr/podcasts/chronique-des-m%C3%A9dias/20261204-droits-d-auteur-des-pays-europ%C3%A9ens-appellent-%C3%A0-r%C3%A9mun%C3%A9rer-les-m%C3%A9dias-et-artistes-utilis%C3%A9s-par-l-ia",
+          "imageUrl": "https://s.rfi.fr/media/display/e4b029c8-c1e9-11ee-a1a1-005056a90284/w:1024/p:16x9/2024-01-31T194703Z_1068166437_RC2J15AY2ZFC_RTRMADP_3_AI-EUROPE.JPG",
+          "source": "RFI",
           "category": "geopolitique",
-          "publishedAt": "2026-12-03T16:47:13.000Z",
-          "fetchedAt": "2026-12-04T01:11:12.518Z"
+          "publishedAt": "2026-12-04T23:00:42.000Z",
+          "fetchedAt": "2026-12-05T04:00:43.372Z"
         },
         {
-          "id": "2026-12-03-bb8fa7eb",
-          "title": "La Californie inaugure un gigantesque pont animalier, “un jour historique pour les pumas”",
-          "description": "Dans le sud de la Californie, les félins et d’autres espèces locales pourront désormais traverser l’autoroute en sécurité sur le passage Wallis-Annenberg, inauguré mercredi 2 décembre et présenté comme le plus grand pont à faune du monde. Une initiative appelée à sauver les pumas des monts Santa Monica et à inspirer d’autres projets similaires, y compris en Europe.",
-          "url": "https://www.courrierinternational.com/article/animaux-la-californie-inaugure-un-gigantesque-pont-animalier-un-jour-historique-pour-les-pumas_292449",
+          "id": "2026-12-04-2e60356f",
+          "title": "Cuba: un avion survole La Havane et largue des tracts appelant à des élection transparentes",
+          "description": "Le président cubain Miguel Diaz-Canel a dénoncé « une violation flagrante de l'espace aérien » et « une provocation contre-révolutionnaire manifeste », après le largage vendredi 4 décembre de mystérieux tracts dans le ciel de la capitale La Havane. Le document appelle à « l'indépendance du peuple cubain ».",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261204-cuba-un-avion-survole-la-havane-et-largue-des-tracts-appelant-%C3%A0-des-%C3%A9lection-transparentes",
+          "imageUrl": "https://s.rfi.fr/media/display/9b872fe0-f02f-11f1-a6fe-bb901a9e300d/w:1024/p:16x9/2026-12-04T170000Z-1717818235-RC251PAV2T6W-RTRMADP-3-CUBA-FLIGHT.jpg",
+          "source": "RFI",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-04T22:17:25.000Z",
+          "fetchedAt": "2026-12-05T04:00:43.372Z"
+        },
+        {
+          "id": "2026-12-04-ae5671fc",
+          "title": "«J’ai été un objet que l’on possédait»: à son procès en France, une Ivoirienne raconte huit ans d'esclavage moderne",
+          "description": "Un procès pour traite des êtres humains s’est ouvert vendredi 4 décembre au tribunal correctionnel de Bobigny, à côté de Paris. Mme A.K., aujourd’hui âgée d’une trentaine d’années, affirme avoir été exploitée dès l’âge de 10 ans par une famille ivoirienne aisée, à Abidjan, Paris et dans plusieurs villes européennes. Les faits remontent à 1999. Après une longue procédure et plusieurs reports, l’audience s’est donc ouverte ce vendredi.",
+          "url": "https://www.rfi.fr/fr/france/20261204-j-ai-%C3%A9t%C3%A9-un-objet-que-l-on-poss%C3%A9dait-%C3%A0-son-proc%C3%A8s-en-france-une-ivoirienne-raconte-huit-ans-d-esclavage-moderne",
+          "imageUrl": "https://s.rfi.fr/media/display/66ebf2e2-f026-11f1-a60a-39135063a4e7/w:1024/p:16x9/AP25310681147058.jpg",
+          "source": "RFI",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-04T21:08:13.000Z",
+          "fetchedAt": "2026-12-05T04:00:43.372Z"
+        },
+        {
+          "id": "2026-12-04-16e7a2fe",
+          "title": "L’Etat de New York attaque l’ICE pour empêcher l’ouverture d’un centre de rétention près de Buffalo",
+          "description": "A l’approche de l’hiver, la procureure générale s’inquiète notamment du manque de garanties sanitaires et logistiques pour les migrants.",
+          "url": "https://www.lemonde.fr/international/article/2026/12/04/l-etat-de-new-york-attaque-l-ice-pour-empecher-l-ouverture-d-un-centre-de-retention-pres-de-buffalo_6818303_3210.html",
           "imageUrl": null,
-          "source": "Courrier International",
+          "source": "Le Monde - International",
           "category": "geopolitique",
-          "publishedAt": "2026-12-03T16:35:13.000Z",
-          "fetchedAt": "2026-12-04T01:11:12.670Z"
+          "publishedAt": "2026-12-04T20:41:57.000Z",
+          "fetchedAt": "2026-12-05T04:00:43.218Z"
         }
       ]
     },
     {
-      "id": "cluster-10",
-      "topic": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "id": "cluster-6",
+      "topic": "Billie Holiday, légende du jazz condamnée pour drogue dans les années 1940, grac",
       "category": "geopolitique",
       "importance": 10,
       "articles": [
         {
-          "id": "2026-12-03-8bc605da",
-          "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-          "description": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
-          "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/635a/live/60a3e8c0-eefc-11f1-a5b4-fff2d6983830.jpg",
+          "id": "2026-12-05-f12a6d14",
+          "title": "Billie Holiday, légende du jazz condamnée pour drogue dans les années 1940, graciée à titre posthume par Donald Trump",
+          "description": "Considérée comme l’une des plus grandes voix américaines du XXᵉ siècle, l’artiste, en proie à la toxicomanie, avait été condamnée en 1947 à une peine de prison d’un an et un jour en Pennsylvanie, pour détention de stupéfiants.",
+          "url": "https://www.lemonde.fr/international/article/2026/12/05/billie-holiday-legende-du-jazz-condamne-pour-drogue-dans-les-annees-1940-graciee-a-titre-posthume-par-donald-trump_6818398_3210.html",
+          "imageUrl": null,
+          "source": "Le Monde - International",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-05T01:48:08.000Z",
+          "fetchedAt": "2026-12-05T04:00:43.218Z"
+        },
+        {
+          "id": "2026-12-05-1f3ee551",
+          "title": "Affaire Nvidia : le groupe reconnaît des « faiblesses importantes » dans ses contrôles internes ; Donald Trump continue de soutenir Jensen Huang",
+          "description": "Le patron du géant américain des puces d’intelligence artificielle doit de nouveau être entendu par des parlementaires américains, le 10 décembre, lors d’une audition à huis clos, devant la commission du renseignement de la Chambre des représentants.",
+          "url": "https://www.lemonde.fr/international/article/2026/12/05/affaire-nvidia-le-groupe-reconnait-des-faiblesses-importantes-dans-ses-controles-internes-donald-trump-continue-de-soutenir-jensen-huang_6818332_3210.html",
+          "imageUrl": null,
+          "source": "Le Monde - International",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-05T00:42:11.000Z",
+          "fetchedAt": "2026-12-05T04:00:43.218Z"
+        },
+        {
+          "id": "2026-12-04-7782e837",
+          "title": "Trump posthumously pardons jazz legend Billie Holiday",
+          "description": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
+          "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7894/live/bc05e610-f027-11f1-baaf-215dc37ff506.jpg",
           "source": "BBC World",
           "category": "geopolitique",
-          "publishedAt": "2026-12-03T22:21:29.000Z",
-          "fetchedAt": "2026-12-04T01:11:17.711Z"
+          "publishedAt": "2026-12-04T21:55:57.000Z",
+          "fetchedAt": "2026-12-05T04:00:46.256Z"
         },
         {
-          "id": "2026-12-03-57d20507",
-          "title": "Chasse aux drones et missiles russes : quand la Pologne menace d'intervenir dans le ciel ukrainien",
-          "description": "La Pologne a défendu lors d'une réunion de l'Otan, mercredi, la possibilité d'abattre dans le ciel ukrainien des drones ou missiles russes qui se dirigeraient vers un pays de l'Alliance atlantique. Ce serait franchir ce qui était considéré jusqu'à présent comme une ligne rouge.",
-          "url": "https://www.france24.com/fr/europe/20261203-chasse-drones-missiles-russes-quand-pologne-menace-intervenir-ciel-ukrainien",
-          "imageUrl": "https://s.france24.com/media/display/634f1244-ef32-11f1-adcd-abf6b28f8633/w:1024/p:16x9/NatoVsMissile.png",
-          "source": "France 24",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-03T17:31:26.000Z",
-          "fetchedAt": "2026-12-04T01:11:12.518Z"
-        },
-        {
-          "id": "2026-12-03-b02fd424",
-          "title": "Guerre en Ukraine : la Russie multiplie les frappes sur Kiev",
-          "description": "Au moins quatre personnes ont été tuées dans une frappe de drone russe jeudi 3 décembre sur un centre commercial à Kiev, visé depuis plusieurs jours par des attaques intensifiées de Moscou, ont indiqué les autorités.",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261203-guerre-en-ukraine-la-russie-multiplie-les-frappes-sur-kiev",
-          "imageUrl": "https://s.france24.com/media/display/ff42a9ea-ef3c-11f1-ab2b-39135063a4e7/w:1024/p:16x9/FR-20261203-150146-150336-CS-01.jpg",
-          "source": "France 24",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-03T17:17:27.000Z",
-          "fetchedAt": "2026-12-04T01:11:12.518Z"
-        },
-        {
-          "id": "2026-12-03-254ace7c",
-          "title": "Les images du centre commercial frappé par un drone russe, dans le nord de Kiev",
-          "description": "Une frappe a touché jeudi le toit d’un centre commercial d’Obolon, quartier du nord de la capitale ukrainienne, provoquant des destructions et un incendie dans le bâtiment, a annoncé sur Telegram le maire de Kiev, Vitali Klitschko.",
-          "url": "https://www.lemonde.fr/international/video/2026/12/03/kiev-ces-images-montrent-le-moment-ou-un-centre-commercial-a-ete-bombarde-par-un-drone-russe_6817890_3210.html",
+          "id": "2026-12-04-b89c14b6",
+          "title": "Aux Etats-Unis, le solde migratoire négatif contribue à la baisse du chômage",
+          "description": "En novembre, le chômage a baissé outre-Atlantique pour s’établir à 4 %, malgré la destruction de 6 000 emplois, selon le bureau des statistiques du travail.",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/04/aux-etats-unis-le-solde-migratoire-negatif-contribue-a-la-baisse-du-chomage_6818296_3234.html",
           "imageUrl": null,
           "source": "Le Monde - International",
           "category": "geopolitique",
-          "publishedAt": "2026-12-03T14:32:24.000Z",
-          "fetchedAt": "2026-12-04T01:11:12.565Z"
+          "publishedAt": "2026-12-04T18:30:17.000Z",
+          "fetchedAt": "2026-12-05T04:00:43.218Z"
         }
       ]
     },
     {
-      "id": "cluster-27",
-      "topic": "« Vagueposting » et chute du bitcoin : comment le patron de Cloudflare est deven",
+      "id": "cluster-1",
+      "topic": "Chamberlain is giving itself a permanent license to your data and may use it to ",
       "category": "tech",
-      "importance": 10,
+      "importance": 7,
       "articles": [
         {
-          "id": "2026-12-03-adb85cda",
-          "title": "« Vagueposting » et chute du bitcoin : comment le patron de Cloudflare est devenu l’ennemi public numéro un sur X",
-          "description": "Le bitcoin a perdu plus de 10 % ce jeudi 3 décembre et est passé sous les 53 000 dollars (environ 49 000 euros), après une alerte des autorités américaines sur la solidité de certains systèmes de chiffrement. Sur X, de nombreux internautes accusent Matthew Prince, le patron de Cloudflare, d'avoir alimenté la panique avec des messages aussi alarmants qu'évasifs.",
-          "url": "https://www.numerama.com/cyberguerre/2391479-vagueposting-et-chute-du-bitcoin-comment-le-patron-de-cloudflare-est-devenu-lennemi-public-numero-un-sur-x.html",
-          "imageUrl": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/banque-populaire-4.png?resize=1600,900&key=286dd0b0",
-          "source": "Numerama",
+          "id": "2026-12-04-c8b18590",
+          "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+          "description": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. \nOn January 6th, 2027, it's overhauling its Terms of Service to give itself full, unfettered, permanent access to any data - including video - that its MyQ smart home devices touch.\nWhat's more, the document suggests that Chamberlain will begin using your video to train AI, and that it will launch a new feature that \"uses AI and machine learning to attempt to recognize patterns in when a …\nRead the full story at The Verge.",
+          "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "source": "The Verge",
           "category": "tech",
-          "publishedAt": "2026-12-03T16:47:23.000Z",
-          "fetchedAt": "2026-12-04T01:11:17.734Z"
-        },
-        {
-          "id": "2026-12-03-e62d9e7b",
-          "title": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
-          "description": "New chip models match old variants, with 100 MHz trimmed off the clock speed.",
-          "url": "https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/",
-          "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/AMD_Ryzen_8000_G-Series-Processors.png",
-          "source": "Ars Technica",
-          "category": "tech",
-          "publishedAt": "2026-12-03T12:15:38.000Z",
-          "fetchedAt": "2026-12-04T01:11:21.332Z"
-        },
-        {
-          "id": "2026-12-03-f932a061",
-          "title": "Publicités frauduleuses sur Facebook et Instagram : la Commission européenne dénonce une modération insuffisante de Meta",
-          "description": "Le groupe américain est régulièrement accusé de ne pas agir efficacement contre les millions de publicités trompeuses diffusées sur ses plateformes, parmi lesquelles figurent des arnaques financières.",
-          "url": "https://www.lemonde.fr/pixels/article/2026/12/03/publicites-frauduleuses-sur-facebook-et-instagram-la-commission-europeenne-denonce-une-moderation-insuffisante-de-meta_6817862_4408996.html",
-          "imageUrl": null,
-          "source": "Le Monde - Pixels",
-          "category": "tech",
-          "publishedAt": "2026-12-03T11:00:01.000Z",
-          "fetchedAt": "2026-12-04T01:11:17.919Z"
-        },
-        {
-          "id": "2026-12-03-cf31c9b5",
-          "title": "Présidentielle 2027 : « Ce serait un recul démocratique que certains vidéastes, par crainte des sanctions de l’autorité de régulation des médias, renoncent à parler de politique »",
-          "description": "La décision de l’Arcom d’imposer le pluralisme politique aux créateurs de contenus numériques en amont du scrutin risque d’être contre-productive, car leur audience dépend avant tout d’algorithmes qu’il faudrait réguler, expliquent trois experts du débat public dans une tribune au « Monde ».",
-          "url": "https://www.lemonde.fr/idees/article/2026/12/03/presidentielle-2027-ce-serait-un-recul-democratique-que-certains-videastes-par-crainte-des-sanctions-de-l-autorite-de-regulation-des-medias-renoncent-a-parler-de-politique_6817855_3232.html",
-          "imageUrl": null,
-          "source": "Le Monde - Pixels",
-          "category": "tech",
-          "publishedAt": "2026-12-03T10:00:07.000Z",
-          "fetchedAt": "2026-12-04T01:11:17.919Z"
-        },
-        {
-          "id": "2026-12-03-8afc0554",
-          "title": "A Suzhou, l’essor des « One Person Company », des autoentrepreneurs s’appuyant sur l’IA, masque le chômage préoccupant des jeunes",
-          "description": "De plus en plus de municipalités chinoises misent sur l’IA générative et l’autoentrepreneuriat pour éloigner une jeunesse diplômée du spectre du chômage. Comme à Suzhou, qui finance le bureau, le lit et les « tokens » de ceux optant pour ce statut précaire.",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/03/a-suzhou-l-essor-des-one-person-company-ou-autoentrepreneurs-appuyes-par-l-ia-masque-le-chomage-preoccupant-des-jeunes_6817834_3234.html",
-          "imageUrl": null,
-          "source": "Le Monde - Pixels",
-          "category": "tech",
-          "publishedAt": "2026-12-03T07:00:04.000Z",
-          "fetchedAt": "2026-12-04T01:11:17.919Z"
+          "publishedAt": "2026-12-04T23:32:35.000Z",
+          "fetchedAt": "2026-12-05T04:00:46.360Z"
         }
       ]
     },
     {
-      "id": "cluster-12",
-      "topic": "Le groupe de librairies Gibert se résout à ouvrir son capital quelques jours ava",
+      "id": "cluster-2",
+      "topic": "Warren Buffett made billions - here's what you can learn from his approach to mo",
       "category": "eco",
-      "importance": 10,
+      "importance": 7,
       "articles": [
         {
-          "id": "2026-12-03-de373bdc",
-          "title": "Le groupe de librairies Gibert se résout à ouvrir son capital quelques jours avant la décision du tribunal",
-          "description": "Face aux difficultés financières accrues du groupe, un plan de cession devrait être décidé par le tribunal des affaires économiques lundi 7 décembre.",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/03/le-groupe-de-librairies-gibert-se-resout-a-ouvrir-son-capital-quelques-jours-avant-la-decision-du-tribunal_6817931_3234.html",
-          "imageUrl": null,
-          "source": "Le Monde - Économie",
-          "category": "eco",
-          "publishedAt": "2026-12-03T17:30:07.000Z",
-          "fetchedAt": "2026-12-04T01:11:21.460Z"
-        },
-        {
-          "id": "2026-12-03-b6e1bfc4",
-          "title": "Ces nouveaux congés qui pourraient être accordés aux salariés, liés au climat, aux règles douloureuses ou à la perte d’un animal",
-          "description": "Cinq propositions visant à instaurer des congés spécifiques, afin d’adapter le droit du travail aux évolutions sociétales, s’installent dans le débat.",
-          "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/03/ces-nouveaux-conges-qui-pourraient-etre-accordes-aux-salaries-lies-au-climat-aux-regles-douloureuses-ou-a-la-perte-d-un-animal_6817904_4355770.html",
-          "imageUrl": null,
-          "source": "Le Monde - Économie",
-          "category": "eco",
-          "publishedAt": "2026-12-03T16:00:07.000Z",
-          "fetchedAt": "2026-12-04T01:11:21.460Z"
-        },
-        {
-          "id": "2026-12-03-96f30385",
-          "title": "« L’Enquête pour harcèlement au travail » : un guide pour combler un « vide méthodologique »",
-          "description": "L’ouvrage de Jean-Christophe Villette et Philippe Zawieja revient avec minutie sur les différentes étapes de l’enquête pour harcèlement moral ou sexuel, et invite les entreprises à s’en saisir, non seulement pour traiter des situations individuelles, mais aussi pour faire évoluer le contexte organisationnel qui les a rendues possibles.",
-          "url": "https://www.lemonde.fr/vie-au-travail/article/2026/12/03/l-enquete-pour-harcelement-au-travail-un-guide-pour-combler-un-vide-methodologique_6817827_6768900.html",
-          "imageUrl": null,
-          "source": "Le Monde - Économie",
-          "category": "eco",
-          "publishedAt": "2026-12-03T05:00:57.000Z",
-          "fetchedAt": "2026-12-04T01:11:21.460Z"
-        },
-        {
-          "id": "2026-12-03-f01ed9ff",
-          "title": "Marché du timbre : « Une base de données solide, aussi bien pour le néophyte que pour le philatéliste chevronné »",
-          "description": "La seconde édition attendue du « Catalogue mondial de cotation. Terres australes & antarctiques françaises. Territoire antarctique australien & britannique, Falkland » est parue, avec de nouvelles rubriques et des réajustements de cotes significatifs",
-          "url": "https://www.lemonde.fr/argent/article/2026/12/03/marche-du-timbre-une-base-de-donnees-solide-aussi-bien-pour-le-neophyte-que-pour-le-philateliste-chevronne_6817816_1657007.html",
-          "imageUrl": null,
-          "source": "Le Monde - Économie",
-          "category": "eco",
-          "publishedAt": "2026-12-03T05:00:15.000Z",
-          "fetchedAt": "2026-12-04T01:11:21.460Z"
-        },
-        {
-          "id": "2026-12-03-e8e679ef",
-          "title": "'It used to be against my morals': The young defence entrepreneurs",
-          "description": "The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.",
-          "url": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/11ef/live/46ae1df0-ed62-11f1-99b6-a35a62fa4264.jpg",
+          "id": "2026-12-05-e34e03f9",
+          "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+          "description": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
+          "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e3fc/live/9fe6d8b0-eff8-11f1-94e8-f5fc2bd6120d.jpg",
           "source": "BBC Business",
           "category": "eco",
-          "publishedAt": "2026-12-03T00:08:05.000Z",
-          "fetchedAt": "2026-12-04T01:11:21.328Z"
-        },
-        {
-          "id": "2026-12-02-e1b13982",
-          "title": "En Guinée, une reprise en main de l'orpaillage pour mieux en capter les revenus",
-          "description": "En Guinée, les autorités veulent reprendre le contrôle de l'exploitation artisanale de l'or dans la région de Siguiri, dans le nord-est du pays. Une décision qui vise aussi à mieux capter les recettes de ce secteur largement informel, mais qui prive des milliers de personnes de leurs moyens de subsistance.",
-          "url": "https://www.rfi.fr/fr/podcasts/afrique-%C3%A9conomie/20261202-en-guin%C3%A9e-une-reprise-en-main-de-l-orpaillage-pour-mieux-en-capter-les-revenus",
-          "imageUrl": "https://s.rfi.fr/media/display/4e3826ba-ad39-11ec-99b7-005056a90284/w:1024/p:16x9/GettyImages-177595929.jpg",
-          "source": "RFI - Économie",
-          "category": "eco",
-          "publishedAt": "2026-12-02T23:03:42.000Z",
-          "fetchedAt": "2026-12-04T01:11:21.400Z"
+          "publishedAt": "2026-12-05T01:32:28.000Z",
+          "fetchedAt": "2026-12-05T04:00:50.029Z"
         }
       ]
     }
