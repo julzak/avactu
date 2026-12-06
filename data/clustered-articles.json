@@ -1,220 +1,242 @@
 {
-  "generatedAt": "2026-12-05T04:00:54.328Z",
+  "generatedAt": "2026-12-06T04:00:48.183Z",
   "clusterCount": 5,
   "clusters": [
     {
-      "id": "cluster-3",
-      "topic": "L’ICE, la police de l’immigration américaine, blesse grièvement par balle un hom",
+      "id": "cluster-14",
+      "topic": "EN DIRECT, guerre en Ukraine : les dernières informations",
       "category": "geopolitique",
       "importance": 10,
       "articles": [
         {
-          "id": "2026-12-05-f7f9dfa8",
-          "title": "L’ICE, la police de l’immigration américaine, blesse grièvement par balle un homme au Texas",
-          "description": "L’homme, dont l’identité n’a pas été précisée dans l’immédiat, aurait été « transporté à l’hôpital dans un état critique » afin d’y être opéré, selon le chef de la police de San Antonio, où se sont produits les faits.",
-          "url": "https://www.lemonde.fr/international/article/2026/12/05/l-ice-la-police-de-l-immigration-americaine-blesse-grievement-par-balle-un-homme-au-texas_6818431_3210.html",
+          "id": "2026-12-05-a116df71",
+          "title": "EN DIRECT, guerre en Ukraine : les dernières informations",
+          "description": "En visite en Estonie, le ministre des affaires étrangères Jean-Noël Barrot a annoncé, samedi, que le nombre de visas de touristes délivrés par la France aux ressortissants russes va baisser de 50 % en 2027 par rapport à 2025.",
+          "url": "https://www.lemonde.fr/international/live/2026/12/05/en-direct-guerre-en-ukraine-les-dernieres-informations_6816226_3210.html",
           "imageUrl": null,
           "source": "Le Monde - International",
           "category": "geopolitique",
-          "publishedAt": "2026-12-05T02:33:45.000Z",
-          "fetchedAt": "2026-12-05T04:00:43.218Z"
+          "publishedAt": "2026-12-05T21:51:08.000Z",
+          "fetchedAt": "2026-12-06T04:00:31.308Z"
         },
         {
-          "id": "2026-12-04-81b09d90",
-          "title": "États-Unis: John Bolton, ex-conseiller de Donald Trump devenu son adversaire, condamné à six mois de prison ferme",
-          "description": "Ex-ambassadeur des États-Unis à l'ONU et ancien conseiller à la sécurité nationale du président étatsunien Donald Trump lors de son premier mandat, John Bolton a été condamné vendredi 4 décembre à six mois de prison ferme pour rétention de documents relevant de la défense nationale. John Bolton est devenu ensuite un des plus farouches détracteurs de Donald Trump, qui s’est réjoui de sa condamnation.",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261204-%C3%A9tats-unis-john-bolton-ex-conseiller-de-donald-trump-devenu-son-adversaire-condamn%C3%A9-%C3%A0-six-mois-de-prison-ferme",
-          "imageUrl": "https://s.rfi.fr/media/display/03e43262-f036-11f1-94b7-39135063a4e7/w:1024/p:16x9/2026-12-04T192108Z-1656401994-RC261PAHD5W3-RTRMADP-3-USA-TRUMP-BOLTON.jpg",
-          "source": "RFI",
+          "id": "2026-12-05-6dfcaac1",
+          "title": "Guerre en Ukraine : Moscou accentue la déstabilisation",
+          "description": "L'armée russe a lancé une attaque contre Kiev la nuit dernière, à l'aide de missiles balistiques, faisant deux morts. La pression militaire russe s'exerce quotidiennement sur l'Ukraine. Parmi les pays frontaliers particulièrement préoccupés par cette menace figure l'Estonie.\n \nNotre envoyée spéciale, Elena Volochine, a assisté ce samedi 5 décembre à des exercices militaires conjoints. Elle a notamment rencontré Jean-Noël Barrot pour une interview.\n \nNous en parlons également en plateau avec notre invité, Patrick Martin-Genier, enseignant à Sciences Po et spécialiste des questions européennes.",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261205-guerre-en-ukraine-moscou-accentue-la-d%C3%A9stabilisation",
+          "imageUrl": "https://s.france24.com/media/display/f20817cc-f0ba-11f1-966d-6f4f4903fd92/w:1024/p:16x9/FR-20261205-130105-131755-CS.jpg",
+          "source": "France 24",
           "category": "geopolitique",
-          "publishedAt": "2026-12-04T22:57:16.000Z",
-          "fetchedAt": "2026-12-05T04:00:43.372Z"
+          "publishedAt": "2026-12-05T16:14:06.000Z",
+          "fetchedAt": "2026-12-06T04:00:31.163Z"
         },
         {
-          "id": "2026-12-04-6c23d939",
-          "title": "Ava DuVernay, réalisatrice de « 14th » : « L’administration Trump essaie d’installer une hiérarchie entre groupes à l’intérieur des Etats-Unis »",
-          "description": "Au lendemain des midterms, la réalisatrice américaine raconte la naissance de son documentaire, chronique des attaques du camp MAGA contre l’égalité instituée par le 14ᵉ amendement.",
-          "url": "https://www.lemonde.fr/culture/article/2026/12/04/ava-duvernay-realisatrice-de-14th-l-administration-trump-essaie-d-installer-une-hierarchie-entre-groupes-a-l-interieur-des-etats-unis_6818286_3246.html",
+          "id": "2026-12-05-1c0712e7",
+          "title": "Sur le front ukrainien, des agentes du renseignement sauvent des soldats : « Nous savons presque toujours où les bombes russes vont tomber »",
+          "description": "Deux membres du renseignement de combat œuvrant dans la région de Donetsk racontent comment elles exploitent les failles de la sécurité opérationnelle russe pour récupérer des informations vitales. Si l’usage de l’IA s’est généralisé, la dimension humaine reste déterminante.",
+          "url": "https://www.lemonde.fr/international/article/2026/12/05/sur-le-front-ukrainien-des-agentes-du-renseignement-sauvent-des-soldats-nous-savons-presque-toujours-ou-les-bombes-russes-vont-tomber_6818569_3210.html",
           "imageUrl": null,
           "source": "Le Monde - International",
           "category": "geopolitique",
-          "publishedAt": "2026-12-04T17:40:02.000Z",
-          "fetchedAt": "2026-12-05T04:00:43.218Z"
+          "publishedAt": "2026-12-05T15:00:06.000Z",
+          "fetchedAt": "2026-12-06T04:00:31.308Z"
         },
         {
-          "id": "2026-12-04-311f6245",
-          "title": "Génocide des Rohingya : « Pour la Cour internationale de justice, une menace armée ou terroriste “n’exclut pas” l’intention génocidaire »",
-          "description": "En reconnaissant la Birmanie coupable d’un génocide, la CIJ a rendu un arrêt qui pourra appuyer les incriminations envers Israël dans la guerre menée contre le Hamas dans la bande de Gaza, expliquent, dans une tribune au « Monde », Julien Seroussi et Leïla Bourguiba, spécialistes de droit international.",
-          "url": "https://www.lemonde.fr/idees/article/2026/12/04/genocide-des-rohingya-pour-la-cour-internationale-de-justice-une-menace-armee-ou-terroriste-n-exclut-pas-l-intention-genocidaire_6818257_3232.html",
+          "id": "2026-12-05-f662d81d",
+          "title": "Comment l’Ukraine pourchasse les Russes jusqu’en Afrique",
+          "description": "L’attaque de Benghazi, en Libye, a confirmé l’extension en Afrique du conflit entre la Russie et l’Ukraine. Depuis 2023, d’abord au Soudan, ensuite au Mali ou encore au Nigeria, Kiev est à la manœuvre pour combattre les bras armés du Kremlin, Wagner puis Africa Corps. Parallèlement, il mène une offensive diplomatique pour sensibiliser les pays du continent à sa cause.",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/05/cinq-ans-apres-son-invasion-l-ukraine-pourchasse-les-russes-jusqu-en-afrique_6818508_3212.html",
           "imageUrl": null,
           "source": "Le Monde - International",
           "category": "geopolitique",
-          "publishedAt": "2026-12-04T15:00:08.000Z",
-          "fetchedAt": "2026-12-05T04:00:43.218Z"
+          "publishedAt": "2026-12-05T05:00:21.000Z",
+          "fetchedAt": "2026-12-06T04:00:31.308Z"
         }
       ]
     },
     {
-      "id": "cluster-4",
-      "topic": "A la Havane, derrière le survol d’un petit avion appelant à l’« indépendance du ",
+      "id": "cluster-15",
+      "topic": "Présidentielle en France: en meeting au Havre, Jean-Luc Mélenchon s'attaque aux ",
       "category": "geopolitique",
       "importance": 10,
       "articles": [
         {
-          "id": "2026-12-05-aa494fdb",
-          "title": "A la Havane, derrière le survol d’un petit avion appelant à l’« indépendance du peuple cubain », la piste d’une initiative individuelle",
-          "description": "Le président Miguel Diaz-Canel a dénoncé une « provocation contre-révolutionnaire », au moment où les relations entre La Havane et Washington connaissent un regain de tensions. Mais, selon des autorités américaines, le pilote, parti depuis la Floride pour lancer des tracts, est un Canadien de 37 ans.",
-          "url": "https://www.lemonde.fr/international/article/2026/12/05/a-cuba-derriere-le-survol-d-un-petit-avion-appelant-a-l-independance-du-peuple-cubain-la-piste-d-une-initiative-individuelle_6818297_3211.html",
+          "id": "2026-12-05-ca7d71a2",
+          "title": "Présidentielle en France: en meeting au Havre, Jean-Luc Mélenchon s'attaque aux polémiques et à David Lisnard",
+          "description": "En meeting samedi 5 décembre au Havre, le candidat des Insoumis Jean-Luc Mélenchon a balayé les polémiques du moment et s'est attaqué pour la première fois à David Lisnard, candidat de la droite en pleine ascension dans les sondages. Il a critiqué ses positions ultralibérales et ses accointances avec l'extrême droite. Le candidat de gauche favori à la présidentielle a toutefois prévenu que son parti doit « impérativement élargir » sa « base électorale ».",
+          "url": "https://www.rfi.fr/fr/france/20261205-pr%C3%A9sidentielle-en-france-en-meeting-au-havre-jean-luc-m%C3%A9lenchon-s-attaque-aux-pol%C3%A9miques-et-%C3%A0-david-lisnard",
+          "imageUrl": "https://s.rfi.fr/media/display/735919f4-f0e6-11f1-b3ea-bb901a9e300d/w:1024/p:16x9/2026-12-05T151500Z-860516287-RC2R1PAL538P-RTRMADP-3-FRANCE-POLITICS.jpg",
+          "source": "RFI",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-05T21:49:09.000Z",
+          "fetchedAt": "2026-12-06T04:00:31.334Z"
+        },
+        {
+          "id": "2026-12-05-f63d9286",
+          "title": "Présidentielle 2027 : au Havre, Jean-Luc Mélenchon appelle à \"élargir\" sa base électorale",
+          "description": "Lors d'un meeting au Havre samedi, le leader de la France insoumise et candidat à l'élection présidentielle, a appelé à élargir la base électorale du parti pour s'assurer une place au second tour, alors que David Lisnard le talonne dans les sondages.",
+          "url": "https://www.france24.com/fr/europe/20261205-pr%C3%A9sidentielle-2027-au-havre-jean-luc-m%C3%A9lenchon-appelle-%C3%A0-%C3%A9largir-sa-base-%C3%A9lectorale",
+          "imageUrl": "https://s.france24.com/media/display/84f7cc64-f0dc-11f1-ba89-bb901a9e300d/w:1024/p:16x9/AFP-20261205-D9L93NQ-v1-HighRes-France2027PoliticsElection.jpg",
+          "source": "France 24",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-05T18:52:56.000Z",
+          "fetchedAt": "2026-12-06T04:00:31.163Z"
+        },
+        {
+          "id": "2026-12-05-133bf38a",
+          "title": "« Plus rien qui rentre, plus rien qui sort » : la grève des marins remorqueurs français reconduite dans les principaux ports",
+          "description": "« Ça ne nous fait pas plaisir d’être en grève, on sait que cela a un impact négatif sur beaucoup d’entreprises. Mais on n’a que ça pour se faire entendre », prévient un délégué syndical CGT chez Boluda à Marseille.",
+          "url": "https://www.lemonde.fr/economie-francaise/article/2026/12/05/plus-rien-qui-rentre-plus-rien-qui-sort-la-greve-des-marins-remorqueurs-francais-reconduite-dans-les-principaux-ports_6818580_1656968.html",
           "imageUrl": null,
           "source": "Le Monde - International",
           "category": "geopolitique",
-          "publishedAt": "2026-12-05T02:32:18.000Z",
-          "fetchedAt": "2026-12-05T04:00:43.218Z"
+          "publishedAt": "2026-12-05T17:10:42.000Z",
+          "fetchedAt": "2026-12-06T04:00:31.308Z"
         },
         {
-          "id": "2026-12-04-571faf69",
-          "title": "Royaume-Uni: vers une taxe des plateformes de streaming pour financer l'audiovisuel public?",
-          "description": "Comment financer l’audiovisuel public, dans un contexte de tensions budgétaires ? Pour continuer de faire tourner la BBC, institution centenaire du paysage médiatique au Royaume-Uni, aux dizaines de chaînes de télévision et de radio, le gouvernement envisage une refonte de la redevance qui viserait les plateformes de streaming.",
-          "url": "https://www.rfi.fr/fr/europe/20261204-royaume-uni-vers-une-taxe-des-plateformes-de-streaming-pour-financer-l-audiovisuel-public",
-          "imageUrl": "https://s.rfi.fr/media/display/d511e53a-f02e-11f1-9d0f-bb901a9e300d/w:1024/p:16x9/AP25190445114548.jpg",
-          "source": "RFI",
+          "id": "2026-12-05-9c6089c9",
+          "title": "La France va diviser par deux le nombre de visas touristiques accordés aux Russes",
+          "description": "Paris va diviser par deux le nombre de visas touristiques délivrés aux ressortissants russes en 2027, a annoncé samedi le chef de la diplomatie française lors d'un déplacement en Estonie. Malgré une chute du tourisme russe depuis 2019, la France est restée une terre d'accueil pour de nombreux touristes russes huppés, en dépit de l'absence de vol direct entre Paris et Moscou.",
+          "url": "https://www.france24.com/fr/europe/20261205-france-va-diviser-nombre-visas-touristiques-accord%C3%A9s-russes",
+          "imageUrl": "https://s.france24.com/media/display/edcb9174-f0bb-11f1-96cd-bb901a9e300d/w:1024/p:16x9/911cc2549fe8f5298fc29f3146fb645a9907174f.jpg",
+          "source": "France 24",
           "category": "geopolitique",
-          "publishedAt": "2026-12-04T23:05:57.000Z",
-          "fetchedAt": "2026-12-05T04:00:43.372Z"
+          "publishedAt": "2026-12-05T15:08:11.000Z",
+          "fetchedAt": "2026-12-06T04:00:31.163Z"
         },
         {
-          "id": "2026-12-04-ee6b7b3a",
-          "title": "Droits d'auteur: des pays européens appellent à rémunérer les médias et artistes utilisés par l'IA",
-          "description": "Treize pays européens appellent à respecter les droits d'auteur à l'ère de l'intelligence artificielle en rémunérant les créateurs.",
-          "url": "https://www.rfi.fr/fr/podcasts/chronique-des-m%C3%A9dias/20261204-droits-d-auteur-des-pays-europ%C3%A9ens-appellent-%C3%A0-r%C3%A9mun%C3%A9rer-les-m%C3%A9dias-et-artistes-utilis%C3%A9s-par-l-ia",
-          "imageUrl": "https://s.rfi.fr/media/display/e4b029c8-c1e9-11ee-a1a1-005056a90284/w:1024/p:16x9/2024-01-31T194703Z_1068166437_RC2J15AY2ZFC_RTRMADP_3_AI-EUROPE.JPG",
-          "source": "RFI",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-04T23:00:42.000Z",
-          "fetchedAt": "2026-12-05T04:00:43.372Z"
-        },
-        {
-          "id": "2026-12-04-2e60356f",
-          "title": "Cuba: un avion survole La Havane et largue des tracts appelant à des élection transparentes",
-          "description": "Le président cubain Miguel Diaz-Canel a dénoncé « une violation flagrante de l'espace aérien » et « une provocation contre-révolutionnaire manifeste », après le largage vendredi 4 décembre de mystérieux tracts dans le ciel de la capitale La Havane. Le document appelle à « l'indépendance du peuple cubain ».",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261204-cuba-un-avion-survole-la-havane-et-largue-des-tracts-appelant-%C3%A0-des-%C3%A9lection-transparentes",
-          "imageUrl": "https://s.rfi.fr/media/display/9b872fe0-f02f-11f1-a6fe-bb901a9e300d/w:1024/p:16x9/2026-12-04T170000Z-1717818235-RC251PAV2T6W-RTRMADP-3-CUBA-FLIGHT.jpg",
-          "source": "RFI",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-04T22:17:25.000Z",
-          "fetchedAt": "2026-12-05T04:00:43.372Z"
-        },
-        {
-          "id": "2026-12-04-ae5671fc",
-          "title": "«J’ai été un objet que l’on possédait»: à son procès en France, une Ivoirienne raconte huit ans d'esclavage moderne",
-          "description": "Un procès pour traite des êtres humains s’est ouvert vendredi 4 décembre au tribunal correctionnel de Bobigny, à côté de Paris. Mme A.K., aujourd’hui âgée d’une trentaine d’années, affirme avoir été exploitée dès l’âge de 10 ans par une famille ivoirienne aisée, à Abidjan, Paris et dans plusieurs villes européennes. Les faits remontent à 1999. Après une longue procédure et plusieurs reports, l’audience s’est donc ouverte ce vendredi.",
-          "url": "https://www.rfi.fr/fr/france/20261204-j-ai-%C3%A9t%C3%A9-un-objet-que-l-on-poss%C3%A9dait-%C3%A0-son-proc%C3%A8s-en-france-une-ivoirienne-raconte-huit-ans-d-esclavage-moderne",
-          "imageUrl": "https://s.rfi.fr/media/display/66ebf2e2-f026-11f1-a60a-39135063a4e7/w:1024/p:16x9/AP25310681147058.jpg",
-          "source": "RFI",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-04T21:08:13.000Z",
-          "fetchedAt": "2026-12-05T04:00:43.372Z"
-        },
-        {
-          "id": "2026-12-04-16e7a2fe",
-          "title": "L’Etat de New York attaque l’ICE pour empêcher l’ouverture d’un centre de rétention près de Buffalo",
-          "description": "A l’approche de l’hiver, la procureure générale s’inquiète notamment du manque de garanties sanitaires et logistiques pour les migrants.",
-          "url": "https://www.lemonde.fr/international/article/2026/12/04/l-etat-de-new-york-attaque-l-ice-pour-empecher-l-ouverture-d-un-centre-de-retention-pres-de-buffalo_6818303_3210.html",
+          "id": "2026-12-05-42f0bb34",
+          "title": "« La coopération scientifique et la compréhension mutuelle entre la France et l’Allemagne ne sont pas des suppléments d’âme »",
+          "description": "A l’heure où l’Europe fait face à des défis majeurs, les réductions budgétaires qui touchent la coopération scientifique entre Paris et Berlin sont inquiétantes, alertent, dans une tribune au « Monde », des responsables d’université ainsi que des acteurs de la recherche et de l’enseignement supérieur franco-allemands.",
+          "url": "https://www.lemonde.fr/idees/article/2026/12/05/la-cooperation-scientifique-et-la-comprehension-mutuelle-entre-la-france-et-l-allemagne-ne-sont-pas-des-supplements-d-ame_6818566_3232.html",
           "imageUrl": null,
           "source": "Le Monde - International",
           "category": "geopolitique",
-          "publishedAt": "2026-12-04T20:41:57.000Z",
-          "fetchedAt": "2026-12-05T04:00:43.218Z"
+          "publishedAt": "2026-12-05T14:30:06.000Z",
+          "fetchedAt": "2026-12-06T04:00:31.308Z"
+        },
+        {
+          "id": "2026-12-05-5b3786a5",
+          "title": "“Au revoir”, ou plutôt “adieu”, la langue française",
+          "description": "Alors que se tenait au Cambodge le mois dernier le 20e sommet de l’Organisation internationale de la francophonie, un chroniqueur britannique dresse dans les colonnes du “Spectator” un constat cynique. La langue de Molière est lentement mais sûrement en voie de disparition dans le monde, et les Français ne peuvent s’en prendre qu’à eux-mêmes.",
+          "url": "https://www.courrierinternational.com/article/vu-du-royaume-uni-au-revoir-ou-plutot-adieu-la-langue-francaise_289912",
+          "imageUrl": null,
+          "source": "Courrier International",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-05T04:36:03.000Z",
+          "fetchedAt": "2026-12-06T04:00:31.258Z"
         }
       ]
     },
     {
-      "id": "cluster-6",
-      "topic": "Billie Holiday, légende du jazz condamnée pour drogue dans les années 1940, grac",
+      "id": "cluster-17",
+      "topic": "Présidentielle en Gambie: après un vote dans le calme et marqué par l’affluence,",
       "category": "geopolitique",
       "importance": 10,
       "articles": [
         {
-          "id": "2026-12-05-f12a6d14",
-          "title": "Billie Holiday, légende du jazz condamnée pour drogue dans les années 1940, graciée à titre posthume par Donald Trump",
-          "description": "Considérée comme l’une des plus grandes voix américaines du XXᵉ siècle, l’artiste, en proie à la toxicomanie, avait été condamnée en 1947 à une peine de prison d’un an et un jour en Pennsylvanie, pour détention de stupéfiants.",
-          "url": "https://www.lemonde.fr/international/article/2026/12/05/billie-holiday-legende-du-jazz-condamne-pour-drogue-dans-les-annees-1940-graciee-a-titre-posthume-par-donald-trump_6818398_3210.html",
-          "imageUrl": null,
-          "source": "Le Monde - International",
+          "id": "2026-12-05-5bc51850",
+          "title": "Présidentielle en Gambie: après un vote dans le calme et marqué par l’affluence, place au décompte",
+          "description": "Les Gambiens étaient appelés aux urnes samedi 5 décembre pour désigner leur président pour cinq ans. Ils devaient choisir entre sept candidats, dont le président sortant Adama Barrow, qui brigue un troisième mandat, mais aussi notamment Ousainou Darboe, 78 ans, candidat pour la sixième fois, et Talib Ahmed Bensouda, 40 ans, ex-maire et plus jeune candidat. Le vote, qui a valeur de test dans ce pays ouest-africain qui n'a connu que 3 présidents depuis son indépendance en 1965, s’est déroulé dans le calme.",
+          "url": "https://www.rfi.fr/fr/afrique/20261205-pr%C3%A9sidentielle-en-gambie-apr%C3%A8s-un-vote-dans-le-calme-et-marqu%C3%A9-par-l-affluence-place-au-d%C3%A9compte",
+          "imageUrl": "https://s.rfi.fr/media/display/3103358e-f0f1-11f1-b2c0-bb901a9e300d/w:1024/p:16x9/11c27e02-5c8f-4041-a357-e4b26a00d14f.jpg",
+          "source": "RFI",
           "category": "geopolitique",
-          "publishedAt": "2026-12-05T01:48:08.000Z",
-          "fetchedAt": "2026-12-05T04:00:43.218Z"
+          "publishedAt": "2026-12-05T21:28:12.000Z",
+          "fetchedAt": "2026-12-06T04:00:31.334Z"
         },
         {
-          "id": "2026-12-05-1f3ee551",
-          "title": "Affaire Nvidia : le groupe reconnaît des « faiblesses importantes » dans ses contrôles internes ; Donald Trump continue de soutenir Jensen Huang",
-          "description": "Le patron du géant américain des puces d’intelligence artificielle doit de nouveau être entendu par des parlementaires américains, le 10 décembre, lors d’une audition à huis clos, devant la commission du renseignement de la Chambre des représentants.",
-          "url": "https://www.lemonde.fr/international/article/2026/12/05/affaire-nvidia-le-groupe-reconnait-des-faiblesses-importantes-dans-ses-controles-internes-donald-trump-continue-de-soutenir-jensen-huang_6818332_3210.html",
-          "imageUrl": null,
-          "source": "Le Monde - International",
+          "id": "2026-12-05-cd8daf55",
+          "title": "Royaume-Uni : trois migrants sont morts en deux jours, lors de tentatives de traversées de la Manche",
+          "description": "Deux hommes ont été retrouvés morts après avoir tenté de rallier le Royaume-Uni à l'aide d'une petite embarcation, a fait savoir la police britannique, au lendemain du décès d'une fillette.",
+          "url": "https://www.france24.com/fr/france/20261205-royaume-uni-trois-migrants-sont-morts-en-deux-jours-lors-de-tentatives-de-travers%C3%A9es-de-la-manche",
+          "imageUrl": "https://s.france24.com/media/display/9085a3b6-f0e7-11f1-9ae5-39135063a4e7/w:1024/p:16x9/AFP-20261204-D9HK4ZT-v2-HighRes-FranceBritainEuMigrants.jpg",
+          "source": "France 24",
           "category": "geopolitique",
-          "publishedAt": "2026-12-05T00:42:11.000Z",
-          "fetchedAt": "2026-12-05T04:00:43.218Z"
+          "publishedAt": "2026-12-05T20:17:25.000Z",
+          "fetchedAt": "2026-12-06T04:00:31.163Z"
         },
         {
-          "id": "2026-12-04-7782e837",
-          "title": "Trump posthumously pardons jazz legend Billie Holiday",
-          "description": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
-          "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7894/live/bc05e610-f027-11f1-baaf-215dc37ff506.jpg",
-          "source": "BBC World",
+          "id": "2026-12-05-b16dd0dc",
+          "title": "États-Unis: l'auteur de la tuerie de la base de Fort Hood a été exécuté par un peloton de l'armée, une première depuis 1945",
+          "description": "L'auteur d'un attentat mortel contre des soldats étatsuniens sur une base militaire du Texas en 2009 a été exécuté samedi 5 décembre par fusillade d'un peloton d'exécution, une première pour l'armée étatsunienne depuis 1945. L'homme a été exécuté sur la même base militaire où il avait perpétré une fusillade meurtrière en 2009, a indiqué l'armée.",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261205-%C3%A9tats-unis-un-peloton-d-ex%C3%A9cution-de-l-arm%C3%A9e-a-fusill%C3%A9-l-auteur-de-la-tuerie-de-la-base-de-fort-hood",
+          "imageUrl": "https://s.rfi.fr/media/display/87616d6e-f0e3-11f1-be99-39135063a4e7/w:1024/p:16x9/AP26338783065135.jpg",
+          "source": "RFI",
           "category": "geopolitique",
-          "publishedAt": "2026-12-04T21:55:57.000Z",
-          "fetchedAt": "2026-12-05T04:00:46.256Z"
+          "publishedAt": "2026-12-05T19:40:21.000Z",
+          "fetchedAt": "2026-12-06T04:00:31.334Z"
         },
         {
-          "id": "2026-12-04-b89c14b6",
-          "title": "Aux Etats-Unis, le solde migratoire négatif contribue à la baisse du chômage",
-          "description": "En novembre, le chômage a baissé outre-Atlantique pour s’établir à 4 %, malgré la destruction de 6 000 emplois, selon le bureau des statistiques du travail.",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/04/aux-etats-unis-le-solde-migratoire-negatif-contribue-a-la-baisse-du-chomage_6818296_3234.html",
-          "imageUrl": null,
-          "source": "Le Monde - International",
+          "id": "2026-12-05-ded19255",
+          "title": "Attentat de Fort Hood en 2009 : le tueur a été fusillé au Texas, une première depuis 1961",
+          "description": "",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261205-attentat-terroriste-de-fort-hood-en-2009-le-tueur-sur-le-point-d-%C3%AAtre-fusill%C3%A9-au-texas",
+          "imageUrl": "https://s.france24.com/media/display/6d5fea10-c38b-11f1-a993-4b195755b8ed/w:1280/p:16x9/56ad395539bacafb7e4e0ad6fbb4670c20abaa88.jpg",
+          "source": "France 24",
           "category": "geopolitique",
-          "publishedAt": "2026-12-04T18:30:17.000Z",
-          "fetchedAt": "2026-12-05T04:00:43.218Z"
+          "publishedAt": "2026-12-05T19:33:45.000Z",
+          "fetchedAt": "2026-12-06T04:00:31.163Z"
+        },
+        {
+          "id": "2026-12-05-3322c8d6",
+          "title": "Attaque d’un projet minier au Baloutchistan : au moins cinq morts et des dizaines d’otages",
+          "description": "Dans cette province du sud-ouest du Pakistan, un groupe séparatiste a attaqué le 4 décembre le site minier de Reko Diq. D’après la presse internationale, des ressortissants pakistanais, australiens et sud-africains auraient été pris en otage.",
+          "url": "https://www.courrierinternational.com/article/pakistan-attaque-d-un-projet-minier-au-baloutchistan-au-moins-cinq-morts-et-des-dizaines-d-otages_292977",
+          "imageUrl": null,
+          "source": "Courrier International",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-05T15:17:14.000Z",
+          "fetchedAt": "2026-12-06T04:00:31.258Z"
+        },
+        {
+          "id": "2026-12-05-4b750fb2",
+          "title": "Législatives anticipées dans la partie turque de Chypre: une nouvelle relance de la réunification?",
+          "description": "Les Chypriotes turcs vont voter ce dimanche 6 décembre pour renouveler leur Parlement. Ce scrutin législatif sera particulièrement suivi, car il pourrait avoir des conséquences directes sur l’avenir des négociations de réunification de l’île, au point mort depuis près de dix ans. Le président Tufan Erhürman, élu en octobre 2025 et partisan d’une solution fédérale, espère que ces législatives lui donneront un gouvernement prêt à soutenir sa stratégie de relance du dialogue avec les Chypriotes grecs.",
+          "url": "https://www.rfi.fr/fr/europe/20261205-l%C3%A9gislatives-anticip%C3%A9es-dans-la-partie-turque-de-chypre-une-nouvelle-relance-de-la-r%C3%A9unification",
+          "imageUrl": "https://s.rfi.fr/media/display/9685be88-1019-11ea-98a8-005056a99247/w:1024/p:16x9/000_Nic6351146_0.jpg",
+          "source": "RFI",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-05T13:52:32.000Z",
+          "fetchedAt": "2026-12-06T04:00:31.334Z"
         }
       ]
     },
     {
       "id": "cluster-1",
-      "topic": "Chamberlain is giving itself a permanent license to your data and may use it to ",
+      "topic": "Brooklyn art space faces backlash after hosting Palantir holiday party",
       "category": "tech",
       "importance": 7,
       "articles": [
         {
-          "id": "2026-12-04-c8b18590",
-          "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-          "description": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. \nOn January 6th, 2027, it's overhauling its Terms of Service to give itself full, unfettered, permanent access to any data - including video - that its MyQ smart home devices touch.\nWhat's more, the document suggests that Chamberlain will begin using your video to train AI, and that it will launch a new feature that \"uses AI and machine learning to attempt to recognize patterns in when a …\nRead the full story at The Verge.",
-          "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "id": "2026-12-05-ea1ea82a",
+          "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+          "description": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard was arrested for assaulting a Hell Gate reporter covering protests outside the event.\nAccording to reports, most staff only found out who was renting the space as Palantir began loadout for its party, prompting the resignation of at least one employee. Artists began canceling appearances almost immediate …\nRead the full story at The Verge.",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
           "source": "The Verge",
           "category": "tech",
-          "publishedAt": "2026-12-04T23:32:35.000Z",
-          "fetchedAt": "2026-12-05T04:00:46.360Z"
+          "publishedAt": "2026-12-05T22:46:47.000Z",
+          "fetchedAt": "2026-12-06T04:00:36.120Z"
         }
       ]
     },
     {
-      "id": "cluster-2",
-      "topic": "Warren Buffett made billions - here's what you can learn from his approach to mo",
+      "id": "cluster-9",
+      "topic": "Thousands of toys on offer from £1 at charity sale",
       "category": "eco",
-      "importance": 7,
+      "importance": 5,
       "articles": [
         {
-          "id": "2026-12-05-e34e03f9",
-          "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
-          "description": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
-          "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e3fc/live/9fe6d8b0-eff8-11f1-94e8-f5fc2bd6120d.jpg",
+          "id": "2026-12-05-84d7be84",
+          "title": "Thousands of toys on offer from £1 at charity sale",
+          "description": "Jacob's Well Appeal says it wants to help families who are struggling financially over Christmas.",
+          "url": "https://www.bbc.co.uk/news/articles/cr8685y8q11qo?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a4b8/live/0d08b410-ee4e-11f1-b874-cd6f22e3a956.jpg",
           "source": "BBC Business",
           "category": "eco",
-          "publishedAt": "2026-12-05T01:32:28.000Z",
-          "fetchedAt": "2026-12-05T04:00:50.029Z"
+          "publishedAt": "2026-12-05T07:16:33.000Z",
+          "fetchedAt": "2026-12-06T04:00:42.590Z"
         }
       ]
     }
