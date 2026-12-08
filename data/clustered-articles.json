@@ -1,220 +1,165 @@
 {
-  "generatedAt": "2026-12-07T04:00:42.314Z",
+  "generatedAt": "2026-12-08T04:00:50.455Z",
   "clusterCount": 5,
   "clusters": [
     {
       "id": "cluster-1",
-      "topic": "Nigeria: l'insécurité au plus haut dans le pays à un peu plus d'un mois des élec",
+      "topic": "En direct : Donald Trump menace de réduire l’aide à l’Ukraine en cas de \"shutdow",
       "category": "geopolitique",
       "importance": 10,
       "articles": [
         {
-          "id": "2026-12-07-1a59fd7a",
-          "title": "Nigeria: l'insécurité au plus haut dans le pays à un peu plus d'un mois des élections générales",
-          "description": "Alors que la liste des violences inter-communautaires et des attaques de groupes armés ne cessent de s'allonger au fur et à mesure que les élections prévues le 16 janvier prochain se rapprochent, la question de l'insécurité devrait représenter, avec la situation économique du pays, l'un des principaux enjeux du vote.",
-          "url": "https://www.rfi.fr/fr/afrique/20261207-nigeria-l-ins%C3%A9curit%C3%A9-au-plus-haut-dans-le-pays-%C3%A0-un-peu-plus-d-un-mois-des-%C3%A9lections-g%C3%A9n%C3%A9rales",
-          "imageUrl": "https://s.rfi.fr/media/display/f7e9e48c-a884-11f1-9df4-005056a90284/w:1024/p:16x9/AP207707081704.jpg",
-          "source": "RFI",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-07T03:52:40.000Z",
-          "fetchedAt": "2026-12-07T04:00:30.537Z"
-        },
-        {
-          "id": "2026-12-07-28a41d55",
-          "title": "Consultés sur un projet de méga-incinérateur, les habitants de Vitry-sur-Seine rejettent massivement son installation",
-          "description": "Appelés à se prononcer sur l'installation dans leur commune d'un incinérateur de déchets destiné à produire de la vapeur pour chauffer Paris et 16 communes environnantes dans le cadre du verdissement du réseau de chaleur urbain de la capitale, les habitants de cette commune de banlieue se sont très largement opposés au projet, dimanche 6 décembre. Ces derniers s'inquiètent notamment de l'impact environnemental et sanitaire qui pourrait en découler.",
-          "url": "https://www.rfi.fr/fr/france/20261207-consult%C3%A9s-sur-un-projet-de-m%C3%A9ga-incin%C3%A9rateur-les-habitants-de-vitry-sur-seine-rejettent-massivement-son-installation",
-          "imageUrl": "https://s.rfi.fr/media/display/108181e8-fd55-11f0-9b94-005056bf30b7/w:1024/p:16x9/000-Par7630773.jpg",
-          "source": "RFI",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-07T03:52:23.000Z",
-          "fetchedAt": "2026-12-07T04:00:30.537Z"
-        },
-        {
-          "id": "2026-12-07-54e178f4",
-          "title": "Caraïbes : une nouvelle frappe de l’armée américaine sur un bateau tue deux personnes, présentées comme des narcotrafiquants",
-          "description": "Washington mène, depuis septembre 2025, une campagne militaire dans le Pacifique et les Caraïbes, contre des navires décrits comme participant à des activités de trafic de drogue alimentant les Etats-Unis.",
-          "url": "https://www.lemonde.fr/international/article/2026/12/07/caraibes-une-nouvelle-frappe-de-l-armee-americaine-sur-un-bateau-tue-deux-personnes-presentees-comme-des-narcotrafiquants_6818992_3210.html",
-          "imageUrl": null,
-          "source": "Le Monde - International",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-07T02:23:39.000Z",
-          "fetchedAt": "2026-12-07T04:00:30.845Z"
-        },
-        {
-          "id": "2026-12-07-f829a5ce",
-          "title": "La Malaisie démarre une nouvelle vague de renvoi de migrants vers la Birmanie",
-          "description": "Quelque 1 450 migrants birmans en Malaisie doivent être renvoyés lundi par bateau dans leur pays. Le gouvernement malaisien prévoit de renvoyer plus de 6 800 migrants en décembre au total. Alors que les ONG s'inquiètent, la Malaisie assure qu'aucun réfugié ni demandeur d'asile ne figure parmi les expulsés.",
-          "url": "https://www.france24.com/fr/asie-pacifique/20261207-la-malaisie-d%C3%A9marre-une-nouvelle-vague-de-renvoi-de-migrants-vers-la-birmanie",
-          "imageUrl": "https://s.france24.com/media/display/31c7b6f8-f1e5-11f1-a95e-bb901a9e300d/w:1024/p:16x9/bbc10153c7d80e96a1202f81bad8fcb8a404e208.jpg",
+          "id": "2026-12-08-12ea2f56",
+          "title": "En direct : Donald Trump menace de réduire l’aide à l’Ukraine en cas de \"shutdown\"",
+          "description": "Le président américain Donald Trump, confronté à la menace d’une paralysie budgétaire faute d’accord au Congrès sur le financement de l’administration fédérale d’ici vendredi, a encore brandi lundi la menace d’une réduction de l’aide à l’Ukraine. Suivez notre direct.",
+          "url": "https://www.france24.com/fr/europe/20261208-en-direct-ukraine-russie-donald-trump-menace-de-reduire-aide-zelensky-poutine",
+          "imageUrl": "https://s.france24.com/media/display/2565785c-f2ba-11f1-bed9-dbc46eed09f8/w:1024/p:16x9/AP26341731115617.jpg",
           "source": "France 24",
           "category": "geopolitique",
-          "publishedAt": "2026-12-07T02:23:32.000Z",
-          "fetchedAt": "2026-12-07T04:00:30.560Z"
+          "publishedAt": "2026-12-08T03:48:26.000Z",
+          "fetchedAt": "2026-12-08T04:00:37.975Z"
         },
         {
-          "id": "2026-12-06-f0111897",
-          "title": "Au Liban, des partisans du Hezbollah bloquent l’accès à l’aéroport international lors d’une nouvelle journée de mobilisation",
-          "description": "Selon l’agence officielle libanaise ANI, des soutiens du mouvement chiite ont érigé des barrages sur l’autoroute menant au seul aéroport commercial en activité du pays, en y déversant notamment des gravats.",
-          "url": "https://www.lemonde.fr/international/article/2026/12/07/au-liban-des-partisans-du-hezbollah-bloquent-l-acces-a-l-aeroport-international-lors-d-une-nouvelle-journee-de-mobilisation_6818926_3210.html",
+          "id": "2026-12-07-7bc55450",
+          "title": "EN DIRECT, guerre en Ukraine : Donald Trump menace de suspendre l’aide américaine en cas de shutdown",
+          "description": "Le président des Etats-Unis a menacé, lundi, de retirer des soldats américains déployés dans le monde si les démocrates provoquaient une nouvelle paralysie budgétaire de l’administration fédérale (shutdown), mais aussi estimé que le pays ne serait « pas en mesure d’apporter une aide étrangère supplémentaire, y compris à l’Ukraine ».",
+          "url": "https://www.lemonde.fr/international/live/2026/12/07/en-direct-guerre-en-ukraine-donald-trump-menace-de-suspendre-l-aide-americaine-en-cas-de-shutdown_6818765_3210.html",
           "imageUrl": null,
           "source": "Le Monde - International",
           "category": "geopolitique",
-          "publishedAt": "2026-12-06T23:19:19.000Z",
-          "fetchedAt": "2026-12-07T04:00:30.845Z"
+          "publishedAt": "2026-12-07T20:38:16.000Z",
+          "fetchedAt": "2026-12-08T04:00:37.954Z"
         },
         {
-          "id": "2026-12-06-c8850df1",
-          "title": "UE: vers un passeport européen de sécurité sociale?",
-          "description": "Bientôt un passeport européen de sécurité sociale ? Les ministres du Travail des Vingt-Sept se réunissent lundi 7 décembre à Bruxelles pour discuter de ce nouveau dispositif. L’objectif est de faciliter les démarches des Européens qui travaillent à l’étranger, tout en protégeant leurs droits sociaux.",
-          "url": "https://www.rfi.fr/fr/europe/20261206-ue-vers-un-passeport-europ%C3%A9en-de-s%C3%A9curit%C3%A9-sociale",
-          "imageUrl": "https://s.rfi.fr/media/display/24d2d9a0-2328-11f1-b28a-005056a90284/w:1024/p:16x9/000-A3RR6WE.jpg",
-          "source": "RFI",
+          "id": "2026-12-07-4d99f532",
+          "title": "Le chef de la CIA contredit Trump sur la situation militaire en Ukraine",
+          "description": "Selon le chef de la CIA, Vladimir Poutine aurait assuré que les Ukrainiens \"tomberaient cet hiver\", une analyse qui diverge de celle présentée par Donald Trump. Les explications de notre correspondant Matthieu Mabin depuis Washington.",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261207-le-chef-de-la-cia-contredit-trump-sur-la-situation-militaire-en-ukraine",
+          "imageUrl": "https://s.france24.com/media/display/2f327eb2-f25a-11f1-8dd8-6f4f4903fd92/w:1024/p:16x9/AP26339672420388.jpg",
+          "source": "France 24",
           "category": "geopolitique",
-          "publishedAt": "2026-12-06T23:17:13.000Z",
-          "fetchedAt": "2026-12-07T04:00:30.537Z"
+          "publishedAt": "2026-12-07T16:18:50.000Z",
+          "fetchedAt": "2026-12-08T04:00:37.975Z"
         }
       ]
     },
     {
-      "id": "cluster-15",
-      "topic": "Présidentielle 2027: à Rome, Marine Le Pen se cherche une alliance France-Italie",
+      "id": "cluster-2",
+      "topic": "Allemagne: aux portes du pouvoir en Saxe-Anhalt, l'extrême droite défie le «cord",
       "category": "geopolitique",
       "importance": 10,
       "articles": [
         {
-          "id": "2026-12-06-77fb28c6",
-          "title": "Présidentielle 2027: à Rome, Marine Le Pen se cherche une alliance France-Italie-Espagne pour une réforme de l'UE",
-          "description": "La candidate de l'extrême droite à la présidentielle française Marine Le Pen a effectué un rare déplacement de campagne à l’étranger : elle s’est affichée aux côtés de Giorgia Meloni à Rome dimanche 6 décembre. La Première ministre italienne lui a offert une tribune où la candidate RN à l'élection présidentielle a martelé ses sujets de prédilection au cours d'un discours sur le besoin d'un renouveau de l'Union européenne, forte d'un axe des extrêmes droites entre Paris, Rome et Madrid.",
-          "url": "https://www.rfi.fr/fr/france/20261206-pr%C3%A9sidentielle-2027-%C3%A0-rome-marine-le-pen-se-cherche-une-alliance-france-italie-espagne-pour-une-r%C3%A9forme-de-l-ue",
-          "imageUrl": "https://s.rfi.fr/media/display/7d2165d6-f1c2-11f1-a572-7347ce762d59/w:1024/p:16x9/AP26340583491605.jpg",
+          "id": "2026-12-08-0ae1833a",
+          "title": "Allemagne: aux portes du pouvoir en Saxe-Anhalt, l'extrême droite défie le «cordon sanitaire» au parlement régional",
+          "description": "Toute l'Allemagne a les yeux rivés sur Magdebourg, la capitale du petit Land de Saxe-Anhalt ce mardi 8 décembre 2026. Le parlement doit élire le chef du gouvernement de ce Land où l'extrême-droite a réalisé un score historique lors des élections régionales de septembre. Ulrich Siegmund, candidat du parti d'extrême droite AfD a de fortes chances d'être élu, mais l'absence de majorité absolue de son parti complique sa désignation. Pour la première fois depuis 1945, l'extrême droite pourrait diriger une région du pays.",
+          "url": "https://www.rfi.fr/fr/europe/20261208-allemagne-aux-portes-du-pouvoir-en-saxe-anhalt-l-extr%C3%AAme-droite-d%C3%A9fie-le-cordon-sanitaire-au-parlement-r%C3%A9gional",
+          "imageUrl": "https://s.rfi.fr/media/display/5cbe1206-f2af-11f1-988d-bb901a9e300d/w:1024/p:16x9/2026-12-07T142212Z-283248580-RC203PAOQNHC-RTRMADP-3-GERMANY-POLITICS-SAXONY-ANHALT.jpg",
           "source": "RFI",
           "category": "geopolitique",
-          "publishedAt": "2026-12-06T23:09:23.000Z",
-          "fetchedAt": "2026-12-07T04:00:30.537Z"
+          "publishedAt": "2026-12-08T03:28:26.000Z",
+          "fetchedAt": "2026-12-08T04:00:38.040Z"
         },
         {
-          "id": "2026-12-06-9687ecee",
-          "title": "Le blé européen tire son épingle du jeu dans un marché mondial sous tension",
-          "description": "Les cours du blé et les exportations européennes sont en hausse, portés par un durcissement du conflit entre l'Ukraine et la Russie, une demande mondiale soutenue et une moindre qualité du blé argentin.",
-          "url": "https://www.rfi.fr/fr/podcasts/chronique-des-mati%C3%A8res-premi%C3%A8res/20261206-le-bl%C3%A9-europ%C3%A9en-tire-son-%C3%A9pingle-du-jeu-dans-un-march%C3%A9-mondial-sous-tension",
-          "imageUrl": "https://s.rfi.fr/media/display/244ef320-6b43-11f1-8b38-005056a90284/w:1024/p:16x9/AP11060113309.jpg",
-          "source": "RFI",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-06T23:00:42.000Z",
-          "fetchedAt": "2026-12-07T04:00:30.537Z"
-        },
-        {
-          "id": "2026-12-06-381124c5",
-          "title": "Présidentielle 2027: en meeting dans le Nord, le communiste Fabien Roussel veut se démarquer et aller «jusqu'au bout»",
-          "description": "Après Jean-Luc Mélenchon samedi 6 décembre, à gauche, Fabien Roussel a également tenu un meeting dimanche 6 décembre à Avion. Dans cette ville du nord de la France, où le candidat communiste a ciblé l'extrême droite et tenté de démarquer sa candidature à coups de « Nous sommes les seuls à gauche ».",
-          "url": "https://www.rfi.fr/fr/france/20261206-pr%C3%A9sidentielle-2027-en-meeting-dans-le-nord-le-communiste-fabien-roussel-veut-se-d%C3%A9marquer-et-aller-jusqu-au-bout",
-          "imageUrl": "https://s.rfi.fr/media/display/221e97c4-f1b5-11f1-9f11-7347ce762d59/w:1024/p:16x9/2026-11-19T183014Z-763636827-RC22ROAG6AZD-RTRMADP-3-FRANCE-POLITICS.jpg",
-          "source": "RFI",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-06T20:41:25.000Z",
-          "fetchedAt": "2026-12-07T04:00:30.537Z"
-        },
-        {
-          "id": "2026-12-06-817a817f",
-          "title": "Présidentielle en Gambie : Adama Barrow réélu pour un troisième mandat malgré les critiques sur la limitation des mandats",
-          "description": "Malgré des promesses non tenues sur la limitation des mandats, Adama Barrow s’impose face à une opposition fragmentée dans un contexte de préoccupations économiques et sociales persistantes.",
-          "url": "https://www.lemonde.fr/afrique/article/2026/12/06/presidentielle-en-gambie-adama-barrow-reelu-pour-un-troisieme-mandat-malgre-les-critiques-sur-la-limitation-des-mandats_6818861_3212.html",
+          "id": "2026-12-07-7caa4141",
+          "title": "L’Allemagne à la veille d’un scrutin historique qui pourrait porter au pouvoir le premier dirigeant régional issu de l’extrême droite",
+          "description": "Arrivé en tête lors des élections régionales du 6 septembre, le candidat du parti Alternative für Deutschland pourrait être élu « ministre-président » du Land de Saxe-Anhalt, mardi 8 décembre.",
+          "url": "https://www.lemonde.fr/international/article/2026/12/07/l-allemagne-a-la-veille-d-un-scrutin-historique-qui-pourrait-porter-au-pouvoir-le-premier-dirigeant-regional-issu-de-l-extreme-droite_6819157_3210.html",
           "imageUrl": null,
           "source": "Le Monde - International",
           "category": "geopolitique",
-          "publishedAt": "2026-12-06T20:09:56.000Z",
-          "fetchedAt": "2026-12-07T04:00:30.845Z"
-        },
-        {
-          "id": "2026-12-06-ee157b64",
-          "title": "Laurence Tubiana : « Si Lana Nusseibeh obtient le poste de secrétaire générale de l’ONU, nous perdrons dix années de plus dans la lutte contre le changement climatique »",
-          "description": "Alors que la candidature controversée de l’Emiratie est de nouveau envisagée, la diplomate et économiste appelle la France, dans une tribune au « Monde », à ne pas la soutenir, pour des raisons tenant autant à la lutte contre le changement climatique qu’à la défense des droits humains et du multilatéralisme.",
-          "url": "https://www.lemonde.fr/idees/article/2026/12/06/laurence-tubiana-si-lana-nusseibeh-obtient-le-poste-de-secretaire-generale-de-l-onu-nous-perdrons-dix-annees-de-plus-dans-la-lutte-contre-le-changement-climatique_6818855_3232.html",
-          "imageUrl": null,
-          "source": "Le Monde - International",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-06T19:00:05.000Z",
-          "fetchedAt": "2026-12-07T04:00:30.845Z"
-        },
-        {
-          "id": "2026-12-06-a0b30b6d",
-          "title": "\"On ira jusqu'au bout\" : au meeting de Fabien Roussel, les communistes derrière leur candidat",
-          "description": "Fabien Roussel a lancé dimanche sa campagne présidentielle en terrain conquis à Avion, dans le bassin minier du Pas-de-Calais. Accueilli par une foule en liesse, le candidat communiste a écarté toute alliance avec les Insoumis, malgré des sondages qui le créditent de moins de 2 % des intentions de vote.",
-          "url": "https://www.france24.com/fr/france/20261206-on-ira-jusqu-au-bout-au-meeting-de-roussel-les-communistes-font-bloc-derri%C3%A8re-leur-candidat",
-          "imageUrl": "https://s.france24.com/media/display/1f277a8c-f1a5-11f1-bca4-6f4f4903fd92/w:1024/p:16x9/AFP-20261206-D9MZ3ZQ-v1-HighRes-France2027PoliticsElection.jpg",
-          "source": "France 24",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-06T18:48:34.000Z",
-          "fetchedAt": "2026-12-07T04:00:30.560Z"
+          "publishedAt": "2026-12-07T18:00:19.000Z",
+          "fetchedAt": "2026-12-08T04:00:37.954Z"
         }
       ]
     },
     {
-      "id": "cluster-26",
-      "topic": "En Gambie, le président Adama Barrow rempile pour un troisième mandat",
+      "id": "cluster-8",
+      "topic": "Au Royaume-Uni, l’interdiction des réseaux sociaux aux moins de 16 ans prendra e",
       "category": "geopolitique",
       "importance": 10,
       "articles": [
         {
-          "id": "2026-12-06-4351257d",
-          "title": "En Gambie, le président Adama Barrow rempile pour un troisième mandat",
-          "description": "Le président sortant gambien, Adama Barrow, 61 ans, a été réélu avec 39 % des voix pour un troisième mandat, à l'issue de l'élection présidentielle. Le président de la commission électorale a officialisé sa victoire dimanche. Adama Barrow dirige depuis 10 ans la Gambie, qui n'a connu que trois présidents – dont lui – depuis son indépendance du Royaume-Uni en 1965.",
-          "url": "https://www.france24.com/fr/afrique/20261206-en-gambie-le-pr%C3%A9sident-adama-barrow-rempile-pour-un-troisi%C3%A8me-mandat",
-          "imageUrl": "https://s.france24.com/media/display/c9c24f16-f0d4-11f1-a4d5-bb901a9e300d/w:1024/p:16x9/44431e4958c230a034a77eec7c09b49a7f02ed9b.jpg",
-          "source": "France 24",
+          "id": "2026-12-08-599e2f6a",
+          "title": "Au Royaume-Uni, l’interdiction des réseaux sociaux aux moins de 16 ans prendra effet en mai 2027",
+          "description": "La mesure avait été annoncée en juin par Keir Starmer, le prédécesseur d’Andy Burnham à la tête du gouvernement britannique, à l’issue d’une consultation nationale. Près de neuf parents répondants sur dix s’étaient alors déclarés favorables à cette interdiction, selon Downing Street.",
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/08/au-royaume-uni-l-interdiction-des-reseaux-sociaux-aux-moins-de-16-ans-prendra-effet-en-mai-2027_6819223_4408996.html",
+          "imageUrl": null,
+          "source": "Le Monde - International",
           "category": "geopolitique",
-          "publishedAt": "2026-12-06T19:43:33.000Z",
-          "fetchedAt": "2026-12-07T04:00:30.560Z"
+          "publishedAt": "2026-12-08T00:10:24.000Z",
+          "fetchedAt": "2026-12-08T04:00:37.954Z"
         },
         {
-          "id": "2026-12-06-976d7624",
-          "title": "Présidentielle en Gambie: le sortant Adama Barrow réélu pour un troisième mandat",
-          "description": "Le président sortant Adama Barrow a été déclaré vainqueur de la présidentielle de 2026 en Gambie, a annoncé dimanche 6 décembre la commission électorale indépendante. Recueillant 39 % des voix au cours du vote de samedi 5 décembre, il a été élu pour un troisième mandat consécutif à la tête du pays de l'Afrique de l'Ouest.",
-          "url": "https://www.rfi.fr/fr/afrique/20261206-pr%C3%A9sidentielle-en-gambie-le-sortant-adama-barrow-r%C3%A9%C3%A9lu-pour-un-troisi%C3%A8me-mandat",
-          "imageUrl": "https://s.rfi.fr/media/display/61335196-f1c6-11f1-9dda-bb901a9e300d/w:1024/p:16x9/2026-12-06T221359Z-869897596-RC2K2PAYM3TI-RTRMADP-3-GAMBIA-ELECTION.jpg",
-          "source": "RFI",
+          "id": "2026-12-07-4be25d19",
+          "title": "Le Royaume-Uni privera les moins de 16 ans de réseaux sociaux dès le 26 mai 2027",
+          "description": "Les réseaux sociaux qui proposent \"un fil infini\" ou des fonctionnalités \"persuasives\" incitant à rester connecté seront interdits aux moins de 16 ans à partir du 26 mai 2027, a annoncé lundi le gouvernement britannique. Les plateformes devront mettre en place \"des contrôles d'âge hautement efficaces\" sous peine de lourdes amendes.",
+          "url": "https://www.france24.com/fr/europe/20261207-royaume-uni-privera-adolescents-moins-de-16-ans-reseaux-sociaux-26-mai-2027",
+          "imageUrl": "https://s.france24.com/media/display/c58d3e84-f295-11f1-9e7f-7347ce762d59/w:1024/p:16x9/AP26341456370923.jpg",
+          "source": "France 24",
           "category": "geopolitique",
-          "publishedAt": "2026-12-06T18:08:38.000Z",
-          "fetchedAt": "2026-12-07T04:00:30.537Z"
+          "publishedAt": "2026-12-07T23:35:35.000Z",
+          "fetchedAt": "2026-12-08T04:00:37.975Z"
+        },
+        {
+          "id": "2026-12-07-8aef6a08",
+          "title": "Royaume-Uni : on pourra bientôt se marier au milieu des pierres de Stonehenge",
+          "description": "Décor prisé des amoureux, en particulier au moment des solstices d’été et d’hiver, le monument millénaire, situé dans le sud-ouest du pays, va accueillir des noces à partir du printemps prochain. L’organisme chargé de la protection du site croulait sous les demandes. Et une entrée supplémentaire d’argent ne ferait pas de mal au portefeuille, constate la presse.",
+          "url": "https://www.courrierinternational.com/article/societe-royaume-uni-on-pourra-bientot-se-marier-au-milieu-des-pierres-de-stonehenge_293319",
+          "imageUrl": null,
+          "source": "Courrier International",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-07T14:39:08.000Z",
+          "fetchedAt": "2026-12-08T04:00:38.341Z"
         }
       ]
     },
     {
       "id": "cluster-1",
-      "topic": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+      "topic": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
       "category": "tech",
-      "importance": 7,
+      "importance": 10,
       "articles": [
         {
-          "id": "2026-12-07-62888268",
-          "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
-          "description": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The Times notes that these sorts of settlements are normally either deposited into the US Treasury or paid directly to groups harmed by the defendants. Instead, a Justice Department spokesperson told The Times that the money was placed in a National Park Service bank account, specifically set up to collect anonymous donations for Trump's pet projects.\nThe Times also pointed out that there was no public acknowledgment that the 2024 sett …\nRead the full story at The Verge.",
-          "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
-          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/gettyimages-2242326163.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "id": "2026-12-08-d27af492",
+          "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
+          "description": "\"I think you'll just be left in a state of wonder at what is out there.\"",
+          "url": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
+          "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/2000x1244-1152x648-1796695395.jpg",
+          "source": "Ars Technica",
+          "category": "tech",
+          "publishedAt": "2026-12-08T02:25:21.000Z",
+          "fetchedAt": "2026-12-08T04:00:45.953Z"
+        },
+        {
+          "id": "2026-12-07-429860fc",
+          "title": "Here are the first photos from NASA’s new Roman Space Telescope",
+          "description": "NASA released the first seven images from the Nancy Grace Roman Space Telescope that launched in August to study exoplanets, dark matter, and dark energy. They include a 10-gigapixel image of the center of the Milky Way, a \"billion-pixel image\" of the Carina Nebula Complex, and the \"first-ever high-resolution, panoramic view\" of the Fornax A (NGC 1316) galaxy.\nThere are also wallpaper-worthy views of the Large Magellanic Cloud, the Abell 3128 galaxy cluster, the Orion Nebula, and a video of the star Beta Carinae. You can view all the images on NASA's website, which has a fullscreen mode with \"points of interest\" describ …\nRead the full story at The Verge.",
+          "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa-roman-first-images-carina-featured.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
           "source": "The Verge",
           "category": "tech",
-          "publishedAt": "2026-12-07T01:05:21.000Z",
-          "fetchedAt": "2026-12-07T04:00:34.776Z"
+          "publishedAt": "2026-12-07T23:46:01.000Z",
+          "fetchedAt": "2026-12-08T04:00:42.171Z"
         }
       ]
     },
     {
       "id": "cluster-1",
-      "topic": "Dodging rounds and ditching impulse buys – three ways to save in December",
+      "topic": "Moment French billionaire is slapped in the face as he arrives at court",
       "category": "eco",
       "importance": 7,
       "articles": [
         {
-          "id": "2026-12-07-e734eea9",
-          "title": "Dodging rounds and ditching impulse buys – three ways to save in December",
-          "description": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
-          "url": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c044/live/59b54cc0-ee34-11f1-9d3a-1beaa81e5006.jpg",
+          "id": "2026-12-08-24c743fc",
+          "title": "Moment French billionaire is slapped in the face as he arrives at court",
+          "description": "French billionaire Vincent Bolloré was hit in the face by a bystander, as he entered a court in Paris to stand trial on corruption and breach of trust charges.",
+          "url": "https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e99c/live/2f235bf0-f2a8-11f1-a094-5fdc692f3e33.jpg",
           "source": "BBC Business",
           "category": "eco",
-          "publishedAt": "2026-12-07T00:05:33.000Z",
-          "fetchedAt": "2026-12-07T04:00:37.912Z"
+          "publishedAt": "2026-12-08T02:05:35.000Z",
+          "fetchedAt": "2026-12-08T04:00:45.934Z"
         }
       ]
     }
