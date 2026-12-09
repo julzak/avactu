@@ -1,165 +1,220 @@
 {
-  "generatedAt": "2026-12-08T04:00:50.455Z",
+  "generatedAt": "2026-12-09T04:00:37.923Z",
   "clusterCount": 5,
   "clusters": [
     {
-      "id": "cluster-1",
-      "topic": "En direct : Donald Trump menace de réduire l’aide à l’Ukraine en cas de \"shutdow",
+      "id": "cluster-4",
+      "topic": "La démocrate Nancy Pelosi, figure emblématique de la politique américaine depuis",
       "category": "geopolitique",
       "importance": 10,
       "articles": [
         {
-          "id": "2026-12-08-12ea2f56",
-          "title": "En direct : Donald Trump menace de réduire l’aide à l’Ukraine en cas de \"shutdown\"",
-          "description": "Le président américain Donald Trump, confronté à la menace d’une paralysie budgétaire faute d’accord au Congrès sur le financement de l’administration fédérale d’ici vendredi, a encore brandi lundi la menace d’une réduction de l’aide à l’Ukraine. Suivez notre direct.",
-          "url": "https://www.france24.com/fr/europe/20261208-en-direct-ukraine-russie-donald-trump-menace-de-reduire-aide-zelensky-poutine",
-          "imageUrl": "https://s.france24.com/media/display/2565785c-f2ba-11f1-bed9-dbc46eed09f8/w:1024/p:16x9/AP26341731115617.jpg",
-          "source": "France 24",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-08T03:48:26.000Z",
-          "fetchedAt": "2026-12-08T04:00:37.975Z"
-        },
-        {
-          "id": "2026-12-07-7bc55450",
-          "title": "EN DIRECT, guerre en Ukraine : Donald Trump menace de suspendre l’aide américaine en cas de shutdown",
-          "description": "Le président des Etats-Unis a menacé, lundi, de retirer des soldats américains déployés dans le monde si les démocrates provoquaient une nouvelle paralysie budgétaire de l’administration fédérale (shutdown), mais aussi estimé que le pays ne serait « pas en mesure d’apporter une aide étrangère supplémentaire, y compris à l’Ukraine ».",
-          "url": "https://www.lemonde.fr/international/live/2026/12/07/en-direct-guerre-en-ukraine-donald-trump-menace-de-suspendre-l-aide-americaine-en-cas-de-shutdown_6818765_3210.html",
+          "id": "2026-12-09-d38e6ac7",
+          "title": "La démocrate Nancy Pelosi, figure emblématique de la politique américaine depuis quatre décennies, fait ses adieux au Congrès",
+          "description": "Le départ de l’élue californienne de 86 ans, première femme à avoir dirigé la Chambre des représentants, sera effectif début janvier 2027.",
+          "url": "https://www.lemonde.fr/international/article/2026/12/09/la-democrate-nancy-pelosi-figure-emblematique-de-la-politique-americaine-depuis-quatre-decennies-fait-ses-adieux-au-congres_6819685_3210.html",
           "imageUrl": null,
           "source": "Le Monde - International",
           "category": "geopolitique",
-          "publishedAt": "2026-12-07T20:38:16.000Z",
-          "fetchedAt": "2026-12-08T04:00:37.954Z"
+          "publishedAt": "2026-12-09T02:28:18.000Z",
+          "fetchedAt": "2026-12-09T04:00:29.957Z"
         },
         {
-          "id": "2026-12-07-4d99f532",
-          "title": "Le chef de la CIA contredit Trump sur la situation militaire en Ukraine",
-          "description": "Selon le chef de la CIA, Vladimir Poutine aurait assuré que les Ukrainiens \"tomberaient cet hiver\", une analyse qui diverge de celle présentée par Donald Trump. Les explications de notre correspondant Matthieu Mabin depuis Washington.",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261207-le-chef-de-la-cia-contredit-trump-sur-la-situation-militaire-en-ukraine",
-          "imageUrl": "https://s.france24.com/media/display/2f327eb2-f25a-11f1-8dd8-6f4f4903fd92/w:1024/p:16x9/AP26339672420388.jpg",
+          "id": "2026-12-08-3aa8876c",
+          "title": "La banquise arctique à son plus bas niveau en hiver, pointe un rapport du NOAA ciblé par Trump",
+          "description": "Malgré le retrait du soutien fédéral au rapport sur l'état de l'Arctique produit par l'Agence américaine d'observation océanique et atmosphérique (NOAA), il a pu être réalisé sous la supervision de l'Union américaine de géophysique. Il révèle, mardi, que la banquise en Arctique a connu son pire hiver \"depuis le début de la surveillance satellitaire\" en 1979.",
+          "url": "https://www.france24.com/fr/plan%C3%A8te/20261208-la-banquise-arctique-%C3%A0-son-plus-bas-niveau-en-hiver-pointe-un-rapport-du-noaa-cibl%C3%A9-par-trump",
+          "imageUrl": "https://s.france24.com/media/display/697d70a8-f350-11f1-9c3c-39135063a4e7/w:1024/p:16x9/3eff47058d00d02eb928e5edc05a13ff901d21f2.jpg",
           "source": "France 24",
           "category": "geopolitique",
-          "publishedAt": "2026-12-07T16:18:50.000Z",
-          "fetchedAt": "2026-12-08T04:00:37.975Z"
-        }
-      ]
-    },
-    {
-      "id": "cluster-2",
-      "topic": "Allemagne: aux portes du pouvoir en Saxe-Anhalt, l'extrême droite défie le «cord",
-      "category": "geopolitique",
-      "importance": 10,
-      "articles": [
-        {
-          "id": "2026-12-08-0ae1833a",
-          "title": "Allemagne: aux portes du pouvoir en Saxe-Anhalt, l'extrême droite défie le «cordon sanitaire» au parlement régional",
-          "description": "Toute l'Allemagne a les yeux rivés sur Magdebourg, la capitale du petit Land de Saxe-Anhalt ce mardi 8 décembre 2026. Le parlement doit élire le chef du gouvernement de ce Land où l'extrême-droite a réalisé un score historique lors des élections régionales de septembre. Ulrich Siegmund, candidat du parti d'extrême droite AfD a de fortes chances d'être élu, mais l'absence de majorité absolue de son parti complique sa désignation. Pour la première fois depuis 1945, l'extrême droite pourrait diriger une région du pays.",
-          "url": "https://www.rfi.fr/fr/europe/20261208-allemagne-aux-portes-du-pouvoir-en-saxe-anhalt-l-extr%C3%AAme-droite-d%C3%A9fie-le-cordon-sanitaire-au-parlement-r%C3%A9gional",
-          "imageUrl": "https://s.rfi.fr/media/display/5cbe1206-f2af-11f1-988d-bb901a9e300d/w:1024/p:16x9/2026-12-07T142212Z-283248580-RC203PAOQNHC-RTRMADP-3-GERMANY-POLITICS-SAXONY-ANHALT.jpg",
-          "source": "RFI",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-08T03:28:26.000Z",
-          "fetchedAt": "2026-12-08T04:00:38.040Z"
+          "publishedAt": "2026-12-08T21:43:32.000Z",
+          "fetchedAt": "2026-12-09T04:00:30.135Z"
         },
         {
-          "id": "2026-12-07-7caa4141",
-          "title": "L’Allemagne à la veille d’un scrutin historique qui pourrait porter au pouvoir le premier dirigeant régional issu de l’extrême droite",
-          "description": "Arrivé en tête lors des élections régionales du 6 septembre, le candidat du parti Alternative für Deutschland pourrait être élu « ministre-président » du Land de Saxe-Anhalt, mardi 8 décembre.",
-          "url": "https://www.lemonde.fr/international/article/2026/12/07/l-allemagne-a-la-veille-d-un-scrutin-historique-qui-pourrait-porter-au-pouvoir-le-premier-dirigeant-regional-issu-de-l-extreme-droite_6819157_3210.html",
+          "id": "2026-12-08-f252bd4d",
+          "title": "Steven Cheung, le directeur de la communication de Donald Trump, quitte la Maison Blanche",
+          "description": "Cet allié fidèle du président américain quittera ses fonctions au début de l’année prochaine pour rejoindre le secteur privé. Sous son impulsion, l’administration a adopté une stratégie de communication agressive, émaillée de provocations et très au fait des réseaux sociaux.",
+          "url": "https://www.lemonde.fr/international/article/2026/12/08/le-directeur-de-la-communication-de-donald-trump-quitte-la-maison-blanche_6819555_3210.html",
           "imageUrl": null,
           "source": "Le Monde - International",
           "category": "geopolitique",
-          "publishedAt": "2026-12-07T18:00:19.000Z",
-          "fetchedAt": "2026-12-08T04:00:37.954Z"
-        }
-      ]
-    },
-    {
-      "id": "cluster-8",
-      "topic": "Au Royaume-Uni, l’interdiction des réseaux sociaux aux moins de 16 ans prendra e",
-      "category": "geopolitique",
-      "importance": 10,
-      "articles": [
-        {
-          "id": "2026-12-08-599e2f6a",
-          "title": "Au Royaume-Uni, l’interdiction des réseaux sociaux aux moins de 16 ans prendra effet en mai 2027",
-          "description": "La mesure avait été annoncée en juin par Keir Starmer, le prédécesseur d’Andy Burnham à la tête du gouvernement britannique, à l’issue d’une consultation nationale. Près de neuf parents répondants sur dix s’étaient alors déclarés favorables à cette interdiction, selon Downing Street.",
-          "url": "https://www.lemonde.fr/pixels/article/2026/12/08/au-royaume-uni-l-interdiction-des-reseaux-sociaux-aux-moins-de-16-ans-prendra-effet-en-mai-2027_6819223_4408996.html",
-          "imageUrl": null,
-          "source": "Le Monde - International",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-08T00:10:24.000Z",
-          "fetchedAt": "2026-12-08T04:00:37.954Z"
+          "publishedAt": "2026-12-08T21:01:01.000Z",
+          "fetchedAt": "2026-12-09T04:00:29.957Z"
         },
         {
-          "id": "2026-12-07-4be25d19",
-          "title": "Le Royaume-Uni privera les moins de 16 ans de réseaux sociaux dès le 26 mai 2027",
-          "description": "Les réseaux sociaux qui proposent \"un fil infini\" ou des fonctionnalités \"persuasives\" incitant à rester connecté seront interdits aux moins de 16 ans à partir du 26 mai 2027, a annoncé lundi le gouvernement britannique. Les plateformes devront mettre en place \"des contrôles d'âge hautement efficaces\" sous peine de lourdes amendes.",
-          "url": "https://www.france24.com/fr/europe/20261207-royaume-uni-privera-adolescents-moins-de-16-ans-reseaux-sociaux-26-mai-2027",
-          "imageUrl": "https://s.france24.com/media/display/c58d3e84-f295-11f1-9e7f-7347ce762d59/w:1024/p:16x9/AP26341456370923.jpg",
+          "id": "2026-12-08-7d9c9ced",
+          "title": "De Washington à Moscou : quel est ce mystérieux Boeing qui se pose discrètement en Russie ?",
+          "description": "Le Boeing N874TW, qui dépend du département de la Justice américain, s’est rendu à deux reprises à Moscou depuis le dimanche 6 décembre. C’est la première fois que cet avion, généralement utilisé pour transférer des prisonniers sensibles ou pour les déplacements de dignitaires du FBI, se rend en Russie.",
+          "url": "https://www.france24.com/fr/europe/20261208-de-washington-%C3%A0-moscou-quel-est-ce-myst%C3%A9rieux-boeing-qui-se-pose-discr%C3%A8tement-en-russie",
+          "imageUrl": "https://s.france24.com/media/display/b3e46c46-f31e-11f1-89f2-bb901a9e300d/w:1024/p:16x9/DOJPlane.png",
           "source": "France 24",
           "category": "geopolitique",
-          "publishedAt": "2026-12-07T23:35:35.000Z",
-          "fetchedAt": "2026-12-08T04:00:37.975Z"
+          "publishedAt": "2026-12-08T16:30:38.000Z",
+          "fetchedAt": "2026-12-09T04:00:30.135Z"
         },
         {
-          "id": "2026-12-07-8aef6a08",
-          "title": "Royaume-Uni : on pourra bientôt se marier au milieu des pierres de Stonehenge",
-          "description": "Décor prisé des amoureux, en particulier au moment des solstices d’été et d’hiver, le monument millénaire, situé dans le sud-ouest du pays, va accueillir des noces à partir du printemps prochain. L’organisme chargé de la protection du site croulait sous les demandes. Et une entrée supplémentaire d’argent ne ferait pas de mal au portefeuille, constate la presse.",
-          "url": "https://www.courrierinternational.com/article/societe-royaume-uni-on-pourra-bientot-se-marier-au-milieu-des-pierres-de-stonehenge_293319",
+          "id": "2026-12-08-32cda1f4",
+          "title": "Un an après l’accord RDC-Rwanda sous l’égide de Trump, le “grand miracle” n’a pas eu lieu",
+          "description": "Un an après la signature, sous patronage américain, des accords de Washington, censés apporter “la paix et la prospérité”, les combats se poursuivent dans l’est de la République démocratique du Congo. Alors qu’un tiers seulement des engagements sécuritaires ont été tenus et que les tensions persistent entre Kinshasa et Kigali, l’administration Trump profite déjà des retombées économiques de cet accord stratégique sur les ressources minières.",
+          "url": "https://www.courrierinternational.com/article/geopolitique-un-an-apres-l-accord-rdc-rwanda-sous-l-egide-de-trump-le-grand-miracle-n-a-pas-eu-lieu_293835",
           "imageUrl": null,
           "source": "Courrier International",
           "category": "geopolitique",
-          "publishedAt": "2026-12-07T14:39:08.000Z",
-          "fetchedAt": "2026-12-08T04:00:38.341Z"
+          "publishedAt": "2026-12-08T15:10:02.000Z",
+          "fetchedAt": "2026-12-09T04:00:30.288Z"
+        },
+        {
+          "id": "2026-12-08-da13e327",
+          "title": "États-Unis: en cas de «shutdown», Donald Trump menace de retirer des troupes américaines d'Europe et d'Asie",
+          "description": "Aux États-Unis, le gouvernement aura-t-il un budget à Noël ? Le Congrès a jusqu’au vendredi 11 décembre pour trouver un accord sur le financement de l’administration fédérale, et notamment du département de la Défense. Mais les démocrates, forts de leur victoire lors des élections de mi-mandat, se montrent fermes dans les négociations. Ils agitent la menace d’un « shutdown » pour pousser le gouvernement à mettre fin à la guerre en Iran. Le président Donald Trump a répliqué lundi en menaçant à son tour de retirer des troupes américaines d’Asie et d’Europe, et de réduire davantage l’aide à l’Ukraine.",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261208-%C3%A9tats-unis-en-cas-de-shutdown-donald-trump-menace-de-retirer-des-troupes-am%C3%A9ricaines-d-europe-et-d-asie",
+          "imageUrl": "https://s.rfi.fr/media/display/8a4eeb72-ea8b-11f1-b230-f9cf020caef6/w:1024/p:16x9/AP26331143416527.jpg",
+          "source": "RFI",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-08T13:40:08.000Z",
+          "fetchedAt": "2026-12-09T04:00:30.155Z"
         }
       ]
     },
     {
-      "id": "cluster-1",
-      "topic": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
-      "category": "tech",
+      "id": "cluster-9",
+      "topic": "L'Afghanistan dit avoir lancé des frappes aériennes de représailles sur le Pakis",
+      "category": "geopolitique",
       "importance": 10,
       "articles": [
         {
-          "id": "2026-12-08-d27af492",
-          "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
-          "description": "\"I think you'll just be left in a state of wonder at what is out there.\"",
-          "url": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
-          "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/2000x1244-1152x648-1796695395.jpg",
-          "source": "Ars Technica",
-          "category": "tech",
-          "publishedAt": "2026-12-08T02:25:21.000Z",
-          "fetchedAt": "2026-12-08T04:00:45.953Z"
+          "id": "2026-12-08-d094ee21",
+          "title": "L'Afghanistan dit avoir lancé des frappes aériennes de représailles sur le Pakistan",
+          "description": "Le ministère afghan de la Défense a annoncé mercredi avoir mené des frappes aériennes contre le Pakistan, \"en représailles au bombardement brutal de la province afghane de Nimroz\". L'attaque a ciblé un site lié aux services de renseignement pakistanais et des installations militaires, faisant plusieurs morts et blessés, selon Kaboul.",
+          "url": "https://www.france24.com/fr/asie-pacifique/20261208-afghanistan-lance-frappes-aeriennes-sur-pakistan-defense-represailles-renseignements",
+          "imageUrl": "https://s.france24.com/media/display/62755fb6-f362-11f1-8346-39135063a4e7/w:1024/p:16x9/2026-12-08T103832Z-346502658-RC2M3PA57BAT-RTRMADP-3-AFGHANISTAN-PAKISTAN.jpg",
+          "source": "France 24",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-08T23:52:24.000Z",
+          "fetchedAt": "2026-12-09T04:00:30.135Z"
         },
         {
-          "id": "2026-12-07-429860fc",
-          "title": "Here are the first photos from NASA’s new Roman Space Telescope",
-          "description": "NASA released the first seven images from the Nancy Grace Roman Space Telescope that launched in August to study exoplanets, dark matter, and dark energy. They include a 10-gigapixel image of the center of the Milky Way, a \"billion-pixel image\" of the Carina Nebula Complex, and the \"first-ever high-resolution, panoramic view\" of the Fornax A (NGC 1316) galaxy.\nThere are also wallpaper-worthy views of the Large Magellanic Cloud, the Abell 3128 galaxy cluster, the Orion Nebula, and a video of the star Beta Carinae. You can view all the images on NASA's website, which has a fullscreen mode with \"points of interest\" describ …\nRead the full story at The Verge.",
-          "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
-          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa-roman-first-images-carina-featured.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-          "source": "The Verge",
-          "category": "tech",
-          "publishedAt": "2026-12-07T23:46:01.000Z",
-          "fetchedAt": "2026-12-08T04:00:42.171Z"
+          "id": "2026-12-08-becc20f3",
+          "title": "L’Afghanistan annonce avoir mené des frappes de représailles « meurtrières » au Pakistan",
+          "description": "L’opération aérienne menée par Kaboul survient au lendemain d’un bombardement pakistanais sur le sol afghan.",
+          "url": "https://www.lemonde.fr/international/article/2026/12/09/l-afghanistan-annonce-avoir-mene-des-frappes-de-represailles-meurtrieres-au-pakistan_6819561_3210.html",
+          "imageUrl": null,
+          "source": "Le Monde - International",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-08T23:38:18.000Z",
+          "fetchedAt": "2026-12-09T04:00:29.957Z"
+        }
+      ]
+    },
+    {
+      "id": "cluster-18",
+      "topic": "En Allemagne, l'extrême droite à la tête d'une région: ce que change l'élection ",
+      "category": "geopolitique",
+      "importance": 10,
+      "articles": [
+        {
+          "id": "2026-12-08-b070f926",
+          "title": "En Allemagne, l'extrême droite à la tête d'une région: ce que change l'élection en Saxe-Anhalt",
+          "description": "L'élection d'Ulrich Siegmund à la tête de la Saxe-Anhalt, mardi 8 décembre, a provoqué un choc en Allemagne. L'AfD peut désormais appliquer une partie de son programme radical. Le chancelier Friedrich Merz en sort fragilisé, tandis qu'à Magdebourg, la rue se divise entre partisans et opposants.",
+          "url": "https://www.rfi.fr/fr/europe/20261208-l-extr%C3%AAme-droite-aux-commandes-d-un-land-ce-que-change-l-%C3%A9lection-en-saxe-anhalt",
+          "imageUrl": "https://s.rfi.fr/media/display/9fca41ca-f357-11f1-8f09-bb901a9e300d/w:1024/p:16x9/2026-12-08T184908Z-1694585596-RC2S3PAGH971-RTRMADP-3-GERMANY-POLITICS-SAXONY-ANHALT-PROTESTS-CANDLES.jpg",
+          "source": "RFI",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-08T22:58:59.000Z",
+          "fetchedAt": "2026-12-09T04:00:30.155Z"
+        },
+        {
+          "id": "2026-12-08-bb6de5eb",
+          "title": "Allemagne : pour son nouveau gouvernement d’extrême droite en Saxe-Anhalt, le dirigeant de l’AfD, Ulrich Siegmund, choisit exclusivement des hommes",
+          "description": "Parmi les entrants dans l’exécutif régional, des figures clés du parti, des transfuges de la CDU et d’anciens membres d’une organisation néonazie déterminés à appliquer le programme de l’AfD.",
+          "url": "https://www.lemonde.fr/international/article/2026/12/08/allemagne-pour-son-nouveau-gouvernement-d-extreme-droite-en-saxe-anhalt-le-dirigeant-de-l-afd-ulrich-siegmund-choisit-exclusivement-des-hommes_6819556_3210.html",
+          "imageUrl": null,
+          "source": "Le Monde - International",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-08T21:49:28.000Z",
+          "fetchedAt": "2026-12-09T04:00:29.957Z"
+        },
+        {
+          "id": "2026-12-08-7d77db4b",
+          "title": "L’élection d’Ulrich Siegmund, premier dirigeant d’extrême droite à la tête d’un Land depuis la fondation de la RFA en 1949, marque une rupture historique",
+          "description": "L’élu d’Alternative pour l’Allemagne a été investi, mardi 8 décembre, ministre-président de Saxe-Anhalt, grâce au soutien de cinq élus issus d’autres partis que l’AfD, qui lui ont permis d’obtenir la majorité. Certains d’entre eux sont possiblement issus du parti chrétien-démocrate (CDU) du chancelier Friedrich Merz.",
+          "url": "https://www.lemonde.fr/international/article/2026/12/08/pourquoi-l-election-d-ulrich-siegmund-premier-dirigeant-d-extreme-droite-a-la-tete-d-un-land-depuis-1949-marque-une-rupture-historique_6819545_3210.html",
+          "imageUrl": null,
+          "source": "Le Monde - International",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-08T18:09:01.000Z",
+          "fetchedAt": "2026-12-09T04:00:29.957Z"
+        },
+        {
+          "id": "2026-12-08-226ae0a7",
+          "title": "Le Challenge App Afrique évolue: une nouvelle ère pour l’innovation africaine avec l’AfricaTech Prize",
+          "description": "Depuis une décennie, le Challenge App Afrique, porté par RFI et France 24, a marqué l’écosystème numérique du continent en révélant de jeunes talents africains et en soutenant des projets à fort impact. Avec 7 000 candidatures et 10 lauréats distingués, ce concours est devenu une étape incontournable pour les entrepreneurs et développeurs africains francophones.",
+          "url": "https://www.rfi.fr/fr/afrique/20261208-le-challenge-app-afrique-%C3%A9volue-une-nouvelle-%C3%A8re-pour-l-innovation-africaine-avec-l-africatech-prize",
+          "imageUrl": null,
+          "source": "RFI",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-08T16:31:02.000Z",
+          "fetchedAt": "2026-12-09T04:00:30.155Z"
+        },
+        {
+          "id": "2026-12-08-9f75548b",
+          "title": "Une IA pour “rompre en douceur” : ce que dit de nous le canular Gentlr",
+          "description": "C’est l’application qui fait peur. Gentlr se propose d’aider à mettre “gentiment” fin à une relation amoureuse. Sauf qu’elle n’existe pas (encore) : il s’agit d’un coup marketing orchestré par Zach Goodwin dans le but de promouvoir son court-métrage intitulé “The Replica”, qui évoque l’absurdité de déléguer le chagrin d’amour à la technologie. Les coulisses d’un canular racontées par la presse spécialiste de la culture web.",
+          "url": "https://www.courrierinternational.com/stories/internet-une-ia-pour-rompre-en-douceur-ce-que-dit-de-nous-le-canular-gentlr_293505",
+          "imageUrl": null,
+          "source": "Courrier International",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-08T16:26:03.000Z",
+          "fetchedAt": "2026-12-09T04:00:30.288Z"
+        },
+        {
+          "id": "2026-12-08-fb47becf",
+          "title": "En Allemagne, l’extrême droite prend le contrôle du Land de Saxe-Anhalt après un vote sous haute tension",
+          "description": "Le candidat du parti Alternative für Deutschland (AfD) Ulrich Siegmund a été élu, ce mardi 8 décembre, ministre-président de Saxe-Anhalt par le Parlement régional. Pour la première fois depuis 1945, l’extrême droite gouvernera un Land allemand.",
+          "url": "https://www.courrierinternational.com/article/politique-en-allemagne-l-extreme-droite-prend-le-controle-du-land-de-saxe-anhalt-apres-un-vote-sous-haute-tension_293888",
+          "imageUrl": null,
+          "source": "Courrier International",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-08T12:22:12.000Z",
+          "fetchedAt": "2026-12-09T04:00:30.288Z"
         }
       ]
     },
     {
       "id": "cluster-1",
-      "topic": "Moment French billionaire is slapped in the face as he arrives at court",
+      "topic": "Man lands in ICU after eating bear meat salad riddled with sinister worms",
+      "category": "tech",
+      "importance": 7,
+      "articles": [
+        {
+          "id": "2026-12-08-ca0eafd2",
+          "title": "Man lands in ICU after eating bear meat salad riddled with sinister worms",
+          "description": "In a bear vs. human vs. worms matchup, the worms have a sinister edge.",
+          "url": "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/",
+          "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-601067166-1152x648.jpg",
+          "source": "Ars Technica",
+          "category": "tech",
+          "publishedAt": "2026-12-08T23:27:28.000Z",
+          "fetchedAt": "2026-12-09T04:00:35.402Z"
+        }
+      ]
+    },
+    {
+      "id": "cluster-1",
+      "topic": "Ferrari boss says controversial EV was launched in wrong colour",
       "category": "eco",
       "importance": 7,
       "articles": [
         {
-          "id": "2026-12-08-24c743fc",
-          "title": "Moment French billionaire is slapped in the face as he arrives at court",
-          "description": "French billionaire Vincent Bolloré was hit in the face by a bystander, as he entered a court in Paris to stand trial on corruption and breach of trust charges.",
-          "url": "https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e99c/live/2f235bf0-f2a8-11f1-a094-5fdc692f3e33.jpg",
+          "id": "2026-12-09-f2a11b9a",
+          "title": "Ferrari boss says controversial EV was launched in wrong colour",
+          "description": "The luxury car brand faced a fierce fan backlash when the Luce was unveiled in May.",
+          "url": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8da0/live/0eedc0c0-f37d-11f1-99b6-a35a62fa4264.jpg",
           "source": "BBC Business",
           "category": "eco",
-          "publishedAt": "2026-12-08T02:05:35.000Z",
-          "fetchedAt": "2026-12-08T04:00:45.934Z"
+          "publishedAt": "2026-12-09T03:54:43.000Z",
+          "fetchedAt": "2026-12-09T04:00:35.315Z"
         }
       ]
     }
