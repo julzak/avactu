@@ -1,182 +1,234 @@
 {
-  "generatedAt": "2026-12-11T04:01:14.081Z",
+  "generatedAt": "2026-12-12T04:00:34.555Z",
   "clusterCount": 5,
   "clusters": [
     {
-      "id": "cluster-1",
-      "topic": "En Israël, Gadi Eisenkot devient Premier ministre et veut tourner la page Netany",
+      "id": "cluster-4",
+      "topic": "Israël: à Gaza, les Palestiniens prudents après l'arrivée au pouvoir de Gadi Eis",
       "category": "geopolitique",
       "importance": 10,
       "articles": [
         {
-          "id": "2026-12-11-8f1284cd",
-          "title": "En Israël, Gadi Eisenkot devient Premier ministre et veut tourner la page Netanyahu",
-          "description": "Le Parlement israélien a accordé sa confiance à Gadi Eisenkot jeudi. Le nouveau Premier ministre rassemble des partis allant de la gauche à la droite nationaliste, en passant par des ultra-orthodoxes. Il déloge Benjamin Netanyahu, 77 ans, dont 19 ans à la tête d'un gouvernement depuis 1996.",
-          "url": "https://www.france24.com/fr/moyen-orient/20261211-israel-gadi-eisenkot-devient-premier-ministre-tourner-page-netanyahu",
-          "imageUrl": "https://s.france24.com/media/display/6ec2de30-f513-11f1-be6a-f11af202405b/w:1024/p:16x9/AP26344573232715.jpg",
-          "source": "France 24",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-11T03:39:53.000Z",
-          "fetchedAt": "2026-12-11T04:01:02.192Z"
-        },
-        {
-          "id": "2026-12-10-a0cbab55",
-          "title": "« Nous ne pouvons pas changer le passé, ni effacer la douleur de la guerre. Mais nous pouvons écrire l’avenir » : la mission réparation de Gadi Eisenkot, quinzième premier ministre d’Israël",
-          "description": "Investi jeudi soir, le successeur de Benyamin Nétanyahou entend restaurer l’Etat de droit et privilégier la diplomatie pour redonner du crédit à Israël sur la scène internationale. Soucieux de lutter contre les fractures intérieures et promettant de mettre fin à la politique d’annexion de la Cisjordanie, l’ancien chef d’état-major a également tenu un discours inclusif en direction des Arabes israéliens.",
-          "url": "https://www.lemonde.fr/international/article/2026/12/11/nous-ne-pouvons-pas-changer-le-passe-ni-effacer-la-douleur-de-la-guerre-mais-nous-pouvons-ecrire-l-avenir-la-mission-reparation-de-gadi-eisenkot-quinzieme-premier-ministre-d-israel_6820444_3210.html",
-          "imageUrl": null,
-          "source": "Le Monde - International",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-10T23:41:27.000Z",
-          "fetchedAt": "2026-12-11T04:01:02.280Z"
-        },
-        {
-          "id": "2026-12-10-03a9d8d8",
-          "title": "En images, Gadi Eisenkot devient premier ministre d’Israël après avoir été officiellement investi",
-          "description": "Après un vote de confiance, Gadi Eisenkot accède au poste de premier ministre d’Israël. Il forme un « gouvernement d’urgence » pour remplacer celui du premier ministre sortant.",
-          "url": "https://www.lemonde.fr/international/video/2026/12/10/en-images-gadi-eisenkot-devient-premier-ministre-d-israel-apres-avoir-ete-officiellement-investi_6820395_3210.html",
-          "imageUrl": null,
-          "source": "Le Monde - International",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-10T22:17:58.000Z",
-          "fetchedAt": "2026-12-11T04:01:02.280Z"
-        },
-        {
-          "id": "2026-12-10-fc625995",
-          "title": "En Israël, après dix-neuf années au pouvoir, le probable crépuscule politique de Benyamin Nétanyahou",
-          "description": "Officiellement investi par la Knesset, Gadi Eisenkot est devenu le premier ministre du gouvernement israélien, faisant de Benyamin Nétanyahou le nouveau chef de l’opposition. A 77 ans, le chef du Likoud ne s’avoue pourtant pas vaincu.",
-          "url": "https://www.lemonde.fr/international/article/2026/12/10/en-israel-apres-dix-neuf-annees-au-pouvoir-le-probable-crepuscule-politique-de-benyamin-netanyahou_6820389_3210.html",
-          "imageUrl": null,
-          "source": "Le Monde - International",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-10T20:19:47.000Z",
-          "fetchedAt": "2026-12-11T04:01:02.280Z"
-        },
-        {
-          "id": "2026-12-10-cfcc2ab9",
-          "title": "En direct : Gadi Eisenkot nouveau Premier ministre d'Israël avec 58 voix sur 120, Netanyahu évincé du pouvoir",
-          "description": "",
-          "url": "https://www.france24.com/fr/moyen-orient/20261210-en-direct-isra%C3%ABl-gouvernement-eisenkot-soumis-vote-confiance-knesset-parlement-netanyahu",
-          "imageUrl": "https://s.france24.com/media/display/74ab313a-f4b9-11f1-a9e6-af8654021c81/w:1280/p:16x9/AP26344588625017.jpg",
-          "source": "France 24",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-10T20:16:09.000Z",
-          "fetchedAt": "2026-12-11T04:01:02.192Z"
-        },
-        {
-          "id": "2026-12-10-ca24d747",
-          "title": "Israël: Gadi Eisenkot est investi Premier ministre par la Knesset",
-          "description": "L'ex-chef d'état-major âgé de 66 ans, qui dirige une coalition hétéroclite regroupant des partis allant de la gauche à la droite nationaliste, a ​été investi jeudi par la Knesset à ​la ‌tête ⁠du 38e gouvernement israélien. Un vote de confiance ⁠qui signe la fin du mandat ​du Premier ‌ministre sortant Benjamin Netanyahu. Aux petites heures du matin ce vendredi, Gadi Eisenkot a réuni son gouvernement et dit prendre ses fonctions « à un moment très difficile pour Israël ».",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261210-gadi-eisenkot-promet-d-%C3%AAtre-ferme-face-aux-ennemis-d-isra%C3%ABl-et-de-gu%C3%A9rir-sa-soci%C3%A9t%C3%A9-fractur%C3%A9e",
-          "imageUrl": "https://s.rfi.fr/media/display/9730cea6-f4bc-11f1-8a5c-f11af202405b/w:1024/p:16x9/2026-12-10T161730Z-809674867-RC225PA9S6SQ-RTRMADP-3-ISRAEL-POLITICS.jpg",
+          "id": "2026-12-12-ceaf0039",
+          "title": "Israël: à Gaza, les Palestiniens prudents après l'arrivée au pouvoir de Gadi Eisenkot",
+          "description": "Le nouveau Premier ministre israélien Gadi Eisenkot a réussi à évincer Benyamin Netanyahu. À travers le monde, beaucoup de pays expriment un certain soulagement. Côté palestinien, le président Mahmoud Abbas se dit prêt à coopérer avec le gouvernement de Gadi Eisenkot s’il s’engage à mettre fin à la violence des colons en Cisjordanie occupée. Dans la bande de Gaza, les Palestiniens sont sceptiques sur les changements possibles.",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261212-isra%C3%ABl-%C3%A0-gaza-les-palestiniens-prudents-apr%C3%A8s-l-arriv%C3%A9e-au-pouvoir-de-gadi-eisenkot",
+          "imageUrl": "https://s.rfi.fr/media/display/6e6827da-f55c-11f1-9ca2-af8654021c81/w:1024/p:16x9/2026-12-10T183620Z-1183868886-RC225PA9S6SQ-RTRMADP-3-ISRAEL-POLITICS.jpg",
           "source": "RFI",
           "category": "geopolitique",
-          "publishedAt": "2026-12-10T18:04:10.000Z",
-          "fetchedAt": "2026-12-11T04:01:02.354Z"
+          "publishedAt": "2026-12-12T03:40:12.000Z",
+          "fetchedAt": "2026-12-12T04:00:26.761Z"
+        },
+        {
+          "id": "2026-12-11-da215233",
+          "title": "A Gaza, dix morts dans des bombardements israéliens, au lendemain de l’investiture de Gadi Eisenkot",
+          "description": "Interrogée par l’Agence France-Presse, l’armée israélienne a affirmé avoir « visé un terroriste du Hamas » dans le nord du territoire palestinien ainsi que deux « combattants » plus au sud, sans préciser leur affiliation.",
+          "url": "https://www.lemonde.fr/international/article/2026/12/11/a-gaza-huit-morts-dans-des-frappes-israeliennes-au-lendemain-de-l-investiture-de-gadi-eisenkot_6820749_3210.html",
+          "imageUrl": null,
+          "source": "Le Monde - International",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-11T17:37:49.000Z",
+          "fetchedAt": "2026-12-12T04:00:26.640Z"
         }
       ]
     },
     {
-      "id": "cluster-4",
-      "topic": "Un « parc Donald-Trump » à Bucarest, reflet de l’américanophilie de la Roumanie",
+      "id": "cluster-5",
+      "topic": "États-Unis: le Congrès adopte un budget et évite la paralysie de l'État fédéral ",
       "category": "geopolitique",
       "importance": 10,
       "articles": [
         {
-          "id": "2026-12-11-aab6da2f",
-          "title": "Un « parc Donald-Trump » à Bucarest, reflet de l’américanophilie de la Roumanie",
-          "description": "Quatre hectares de la capitale roumaine célébreront en 2027 l’amitié avec les Etats-Unis dans le pays le plus pro-Trump de l’UE. Washington est le principal partenaire stratégique de la Roumanie, pays de l’OTAN et frontalier de l’Ukraine.",
-          "url": "https://www.lemonde.fr/international/article/2026/12/11/un-parc-donald-trump-a-bucarest-reflet-de-l-americanophilie-de-la-roumanie_6820544_3210.html",
+          "id": "2026-12-12-97898933",
+          "title": "États-Unis: le Congrès adopte un budget et évite la paralysie de l'État fédéral avant Noël",
+          "description": "Les États-Unis ont évité de justesse vendredi 11 décembre une paralysie de l'État fédéral avant Noël grâce à l'adoption au Sénat d'un texte budgétaire, à quelques heures seulement de l'échéance de minuit.",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261212-%C3%A9tats-unis-le-congr%C3%A8s-adopte-un-budget-et-%C3%A9vite-la-paralysie-de-l-%C3%A9tat-f%C3%A9d%C3%A9ral-avant-no%C3%ABl",
+          "imageUrl": "https://s.rfi.fr/media/display/6d644ad8-f5db-11f1-b1d0-79671445f994/w:1024/p:16x9/AP26345646991511.jpg",
+          "source": "RFI",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-12T03:30:12.000Z",
+          "fetchedAt": "2026-12-12T04:00:26.761Z"
+        },
+        {
+          "id": "2026-12-12-753db033",
+          "title": "Cyberattaques et IA : Donald Trump ordonne un audit des risques sur les systèmes fédéraux américains",
+          "description": "L’Etat fédéral a trois mois pour traquer ses failles de sécurité, les risques ayant augmenté ces derniers mois avec les progrès fulgurants de l’intelligence artificielle.",
+          "url": "https://www.lemonde.fr/international/article/2026/12/12/cyberattaques-et-ia-donald-trump-ordonne-un-audit-des-risques-sur-les-systemes-federaux-americains_6821005_3210.html",
           "imageUrl": null,
           "source": "Le Monde - International",
           "category": "geopolitique",
-          "publishedAt": "2026-12-11T02:30:08.000Z",
-          "fetchedAt": "2026-12-11T04:01:02.280Z"
+          "publishedAt": "2026-12-12T03:16:38.000Z",
+          "fetchedAt": "2026-12-12T04:00:26.640Z"
         },
         {
-          "id": "2026-12-10-532ae6d3",
-          "title": "L’assaillant de Salman Rushdie condamné à dix ans de prison supplémentaires pour terrorisme aux Etats-Unis",
-          "description": "L’Américano-Libanais de 28 ans purge actuellement une peine de vingt-cinq ans de prison prononcée dans l’Etat de New York pour sa tentative de meurtre sur l’auteur de 79 ans en 2022.",
-          "url": "https://www.lemonde.fr/international/article/2026/12/11/l-assaillant-de-salman-rushdie-condamne-a-dix-ans-de-prison-supplementaires-pour-terrorisme-aux-etats-unis_6820411_3210.html",
+          "id": "2026-12-12-6e821ba0",
+          "title": "Aux Etats-Unis, le shutdown évité de justesse avant Noël avec l’adoption au Sénat d’un budget provisoire",
+          "description": "Le texte, adopté par 82 voix contre 14, vendredi, doit à présent être promulgué par Donald Trump dans la soirée, pour officiellement écarter le spectre d’une paralysie budgétaire à l’approche des fêtes de fin d’année.",
+          "url": "https://www.lemonde.fr/international/article/2026/12/12/aux-etats-unis-le-shutdown-evite-de-justesse-avant-noel-avec-l-adoption-au-senat-d-un-budget-provisoire_6820972_3210.html",
           "imageUrl": null,
           "source": "Le Monde - International",
           "category": "geopolitique",
-          "publishedAt": "2026-12-10T23:22:52.000Z",
-          "fetchedAt": "2026-12-11T04:01:02.280Z"
+          "publishedAt": "2026-12-12T02:43:12.000Z",
+          "fetchedAt": "2026-12-12T04:00:26.640Z"
         },
         {
-          "id": "2026-12-10-e87f523d",
-          "title": "La population des États-Unis pourrait bien avoir entamé un déclin sans précédent",
-          "description": "À rebours de leur histoire, les États-Unis de Donald Trump auraient désormais un solde migratoire négatif, estime une récente étude : les départs du pays et les expulsions sont bien plus nombreux que les arrivées. Au point que la population a de bonnes chances de baisser en 2026, mais aussi en 2027 et 2028.",
-          "url": "https://www.courrierinternational.com/article/demographie-la-population-des-etats-unis-pourrait-bien-avoir-entame-un-declin-sans-precedent_294274",
+          "id": "2026-12-12-ac58d45a",
+          "title": "Les Etats-Unis durcissent les règles d’exportation sur l’informatique quantique pour protéger la sécurité nationale",
+          "description": "Les nouvelles restrictions s’appliqueront notamment à certains outils de refroidissement à grande échelle, qui permettent d’accroître la vitesse de calcul des ordinateurs quantiques.",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/12/les-etats-unis-durcissent-les-regles-d-exportation-sur-l-informatique-quantique-pour-proteger-la-securite-nationale_6820939_3234.html",
           "imageUrl": null,
-          "source": "Courrier International",
+          "source": "Le Monde - International",
           "category": "geopolitique",
-          "publishedAt": "2026-12-10T15:01:08.000Z",
-          "fetchedAt": "2026-12-11T04:01:02.294Z"
+          "publishedAt": "2026-12-12T02:03:44.000Z",
+          "fetchedAt": "2026-12-12T04:00:26.640Z"
         },
         {
-          "id": "2026-12-10-e2332073",
-          "title": "À l'ONU, les États-Unis haussent le ton contre la RDC et le Rwanda",
-          "description": "Washington a exigé mercredi 9 septembre devant le Conseil de sécurité des Nations unies le retrait immédiat des forces rwandaises du territoire congolais, tout en demandant aux autorités congolaises de mettre fin aux frappes de drones et aux violations du cessez-le-feu. Les Américains menacent également de nouvelles sanctions contre ceux qui entravent le processus de paix.",
-          "url": "https://www.rfi.fr/fr/afrique/20261210-%C3%A0-l-onu-les-%C3%A9tats-unis-haussent-le-ton-contre-la-rdc-et-le-rwanda",
-          "imageUrl": "https://s.rfi.fr/media/display/f80ff6fc-97ed-11f0-84c7-005056bfb2b6/w:1024/p:16x9/AP25265555695396.jpg",
+          "id": "2026-12-11-35e7a59f",
+          "title": "Etats-Unis : un tireur a fait un mort et un blessé dans une fusillade au centre islamique de Milwaukee",
+          "description": "L’assaillant, qui portait une croix gammée sur son gilet pare-balles, a visé, vendredi, selon la police et les témoins, la communauté musulmane. Il a été abattu par un individu armé qui assistait à la scène.",
+          "url": "https://www.lemonde.fr/international/article/2026/12/12/etats-unis-deux-morts-et-un-blesse-dans-une-fusillade-au-centre-islamique-de-milwaukee_6820807_3210.html",
+          "imageUrl": null,
+          "source": "Le Monde - International",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-11T23:23:28.000Z",
+          "fetchedAt": "2026-12-12T04:00:26.640Z"
+        },
+        {
+          "id": "2026-12-11-2c0dc145",
+          "title": "États-Unis: un tireur fait plusieurs victimes dans un centre islamique à Milwaukee",
+          "description": "Le tireur qui a ouvert le feu vendredi 11 décembre dans un centre islamique de Milwaukee, dans le nord des États-Unis, a tué une personne et en a blessé une autre avant d'être abattu par un témoin, a annoncé la police. Le tireur, âgé de 19 ans, arborait une croix gammée sur son gilet pare-balles, a déclaré Jeffrey Norman, chef de la police de Milwaukee, lors d'une conférence de presse.",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261211-%C3%A9tats-unis-un-tireur-fait-plusieurs-victimes-dans-un-centre-islamique-%C3%A0-milwaukee",
+          "imageUrl": "https://s.rfi.fr/media/display/3c9ce718-f5b6-11f1-8105-f7e012e49acf/w:1024/p:16x9/AP26345791565968.jpg",
           "source": "RFI",
           "category": "geopolitique",
-          "publishedAt": "2026-12-10T14:44:35.000Z",
-          "fetchedAt": "2026-12-11T04:01:02.354Z"
-        },
+          "publishedAt": "2026-12-11T23:03:40.000Z",
+          "fetchedAt": "2026-12-12T04:00:26.761Z"
+        }
+      ]
+    },
+    {
+      "id": "cluster-6",
+      "topic": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "category": "geopolitique",
+      "importance": 10,
+      "articles": [
         {
-          "id": "2026-12-10-1e07f641",
-          "title": "Les États-Unis confirment une visite du patron du FBI à Moscou sans en préciser les raisons",
-          "description": "Les autorités américaines l'ont confirmé : le patron du FBI,  Kash Patel, s'est rendu à Moscou la semaine dernière. Une visite rarissime. Mais on ignore réellement ce que Kash Patel a fait là-bas",
-          "url": "https://www.rfi.fr/fr/europe/20261210-les-%C3%A9tats-unis-confirment-une-visite-du-patron-du-fbi-%C3%A0-moscou-sans-en-pr%C3%A9ciser-les-raisons",
-          "imageUrl": "https://s.rfi.fr/media/display/ec6c2198-c705-11f1-8bd9-53993c5f1f18/w:1024/p:16x9/2026-09-15T133551Z-176419480-RC2PJNAPGHI0-RTRMADP-3-USA-JUSTICE-PATEL.jpg",
-          "source": "RFI",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-10T11:21:11.000Z",
-          "fetchedAt": "2026-12-11T04:01:02.354Z"
-        },
-        {
-          "id": "2026-12-09-93d435af",
-          "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
-          "description": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.",
-          "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0fa5/live/65011040-f3fd-11f1-a443-271e54337b63.jpg",
+          "id": "2026-12-12-96592278",
+          "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+          "description": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+          "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/74f1/live/53fd1ac0-f5b8-11f1-a0b3-dd947cb09e37.jpg",
           "source": "BBC World",
           "category": "geopolitique",
-          "publishedAt": "2026-12-09T19:25:51.000Z",
-          "fetchedAt": "2026-12-11T04:01:06.013Z"
+          "publishedAt": "2026-12-12T01:25:30.000Z",
+          "fetchedAt": "2026-12-12T04:00:29.436Z"
+        },
+        {
+          "id": "2026-12-11-ebccd6af",
+          "title": "Tchad: les évêques appellent à une «véritable cohésion sociale» face aux violences",
+          "description": "Au Tchad, les évêques appellent les autorités à promouvoir un dialogue sincère et inclusif et à gérer avec impartialité les différents conflits, et surtout intercommunautaires, qui secouent régulièrement le pays.",
+          "url": "https://www.rfi.fr/fr/afrique/20261211-tchad-les-%C3%A9v%C3%AAques-appellent-%C3%A0-une-v%C3%A9ritable-coh%C3%A9sion-sociale-face-aux-violences",
+          "imageUrl": "https://s.rfi.fr/media/display/44058694-b586-11ef-bbd9-005056a90284/w:1024/p:16x9/1000094988.jpg%20tchad.jpg",
+          "source": "RFI",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-11T23:25:56.000Z",
+          "fetchedAt": "2026-12-12T04:00:26.761Z"
+        },
+        {
+          "id": "2026-12-11-10c06ebd",
+          "title": "À l'institut Pasteur de Dakar, former la jeunesse aux métiers liés aux vaccins",
+          "description": "L'Afrique importe encore la grande majorité de ses vaccins. Son objectif : en produire elle-même 60 % d'ici 2040. Il faudra des usines, mais aussi des techniciens formés pour les faire tourner. À Dakar, l'Institut Pasteur, qui fabrique déjà le vaccin contre la fièvre jaune, forme désormais de jeunes Africains à ces métiers, dans son centre régional de formation.",
+          "url": "https://www.rfi.fr/fr/podcasts/reportage-afrique/20261211-%C3%A0-l-institut-pasteur-de-dakar-former-la-jeunesse-aux-m%C3%A9tiers-li%C3%A9s-aux-vaccins",
+          "imageUrl": "https://s.rfi.fr/media/display/8399b1f4-f58f-11f1-a854-79671445f994/w:1024/p:16x9/IMG-0662.jpg",
+          "source": "RFI",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-11T23:02:12.000Z",
+          "fetchedAt": "2026-12-12T04:00:26.761Z"
+        },
+        {
+          "id": "2026-12-11-5a4a4424",
+          "title": "Royaume-Uni : la Britannique Ethel Caterham, doyenne de l'humanité, est morte à 117 ans",
+          "description": "La Britannique Ethel Caterham, doyenne de l'humanité, est décédée à l'âge de 117 ans, ont annoncé vendredi 11 décembre deux organisations mondiales spécialisées en longévité, le Groupe de recherche en gérontologie des États-Unis (GRG) et la base de données LongeviQuest.",
+          "url": "https://www.rfi.fr/fr/monde/20261211-royaume-uni-la-britannique-ethel-caterham-doyenne-de-l-humanit%C3%A9-est-morte-%C3%A0-117-ans",
+          "imageUrl": "https://s.rfi.fr/media/display/26ae87d0-f5b2-11f1-bf41-f7e012e49acf/w:1024/p:16x9/AFP-20250821-723U8JG-v1-HighRes-BritainHealthDemography.jpg",
+          "source": "RFI",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-11T22:39:48.000Z",
+          "fetchedAt": "2026-12-12T04:00:26.761Z"
+        },
+        {
+          "id": "2026-12-11-207c704e",
+          "title": "\"Une chance pour arrêter la guerre\" : Zelensky soutient le projet de cessez-le-feu pour les fêtes",
+          "description": "Le président ukrainien, Volodymyr Zelensky, a déclaré, vendredi, soutenir la proposition de cessez-le-feu formulée par Donald Trump pour les fêtes. Plus tôt, le président américain s'était entretenu avec son homologue russe, Vladimir Poutine, qui a accepté le principe d'une trêve de trois jours en Ukraine pour le Nouvel An.",
+          "url": "https://www.france24.com/fr/europe/20261211-chance-pour-arreter-la-guerre-zelensky-soutient-projet-cessez-le-feu-de-trump-ukraine-russie",
+          "imageUrl": "https://s.france24.com/media/display/3be3ad8c-f5a9-11f1-a5ba-af8654021c81/w:1024/p:16x9/2026-12-08T105505Z-1825930482-RC2M3PA6JFXC-RTRMADP-3-UKRAINE-CRISIS-FINLAND.jpg",
+          "source": "France 24",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-11T21:35:28.000Z",
+          "fetchedAt": "2026-12-12T04:00:26.545Z"
+        },
+        {
+          "id": "2026-12-11-9e7cccf3",
+          "title": "L'Australie victime d'une vague inédite de cyberattaques amplifiées par l'IA",
+          "description": "L'Australie fait face, depuis plusieurs jours, à une vague de cyberattaques d'une ampleur inédite. Alors que les autorités pointent le rôle accélérateur de l'intelligence artificielle, la crise met aussi en cause les défaillances persistantes de la cybersécurité et de la protection des données dans le pays.",
+          "url": "https://www.france24.com/fr/asie-pacifique/20261211-cyberattaques-australie",
+          "imageUrl": "https://s.france24.com/media/display/9948ff7c-f59f-11f1-acbc-af8654021c81/w:1024/p:16x9/2026-12-11T142141Z-444382702-RC2JDOAOMWY2-RTRMADP-3-CZECH-CYBERSECURITY.jpg",
+          "source": "France 24",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-11T20:37:36.000Z",
+          "fetchedAt": "2026-12-12T04:00:26.545Z"
         }
       ]
     },
     {
       "id": "cluster-9",
-      "topic": "L'Union européenne reporte son sommet à janvier, le budget européen dans la tour",
-      "category": "geopolitique",
+      "topic": "La création d’une « clause de confiance » dans l’édition, demandée par plus de 3",
+      "category": "eco",
       "importance": 10,
       "articles": [
         {
-          "id": "2026-12-11-b2356c45",
-          "title": "L'Union européenne reporte son sommet à janvier, le budget européen dans la tourmente",
-          "description": "Le budget 2028-2034 de l’UE ne sera pas ficelé la semaine prochaine comme espéré par la plupart des pays de l’Union. Le président du Conseil, António Costa, a reporté d’un mois la tenue du sommet à la demande de l’Espagne. Le Premier ministre Pedro Sánchez annonce ne pas engager le vote de l’Espagne tant qu’un nouveau gouvernement n’est pas formé.",
-          "url": "https://www.rfi.fr/fr/europe/20261211-l-unione-europ%C3%A9enne-reporte-son-sommet-%C3%A0-janvier-le-budget-europ%C3%A9en-dans-la-tourmente",
-          "imageUrl": "https://s.rfi.fr/media/display/6c476e14-2b98-11f0-ab4c-005056bf30b7/w:1024/p:16x9/Parlement-Europeen-Drapeau-Strasbourg.jpg",
-          "source": "RFI",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-11T00:36:36.000Z",
-          "fetchedAt": "2026-12-11T04:01:02.354Z"
+          "id": "2026-12-11-aceb8a63",
+          "title": "La création d’une « clause de confiance » dans l’édition, demandée par plus de 300 auteurs, est dans l’impasse",
+          "description": "Cette clause était notamment portée par la plupart des écrivains qui ont quitté Grasset et Fayard en raison de leur désaccord avec Vincent Bolloré. Les éditeurs refusent leur demande, estimant que les auteurs doivent les indemniser s’ils souhaitent récupérer leurs droits.",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/11/la-creation-d-une-clause-de-confiance-dans-l-edition-demandee-par-plus-de-300-auteurs-est-dans-l-impasse_6820713_3234.html",
+          "imageUrl": null,
+          "source": "Le Monde - Économie",
+          "category": "eco",
+          "publishedAt": "2026-12-11T14:21:18.000Z",
+          "fetchedAt": "2026-12-12T04:00:31.728Z"
         },
         {
-          "id": "2026-12-10-7b56d115",
-          "title": "Soudan du Sud: une structure unique prodigue des soins palliatifs à Malakal",
-          "description": "Au Soudan du Sud, le système de santé est à bout de souffle. Les financements gouvernementaux sont quasi inexistants, et les budgets de l’aide internationale sont en forte baisse ces deux dernières années. Résultat : plus de 100 centres de santé publics ont fermé rien qu’en 2026, et dans les zones rurales, les habitants doivent parcourir de très longues distances pour trouver des soins. Ils sont souvent pris en charge lorsque leur état s’est gravement détérioré.",
-          "url": "https://www.rfi.fr/fr/podcasts/reportage-afrique/20261210-soudan-du-sud-une-structure-unique-prodigue-des-soins-palliatifs-%C3%A0-malakal",
-          "imageUrl": "https://s.rfi.fr/media/display/cdfb8e66-f4bd-11f1-8c76-f7e012e49acf/w:1024/p:16x9/3f5df2f6-15aa-45f2-a60b-903f76da3dc4.jpg",
-          "source": "RFI",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-10T23:02:12.000Z",
-          "fetchedAt": "2026-12-11T04:01:02.354Z"
+          "id": "2026-12-11-66d5b812",
+          "title": "L’insertion professionnelle après les études, enjeu déterminant pour lutter contre le chômage des jeunes",
+          "description": "Alors que le chômage touche 21 % des actifs de 15 à 24 ans, deux études publiées jeudi 10 décembre, l’une par le Haut-Commissariat à la stratégie et au plan, l’autre par l’Unédic et France Travail, invitent à nuancer le regard porté sur les nouvelles générations et leur rapport au travail, et surtout à faire de l’accès durable à l’emploi l’objectif des politiques publiques.",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/11/l-insertion-professionnelle-apres-les-etudes-enjeu-determinant-pour-lutter-contre-le-chomage-des-jeunes_6820702_823448.html",
+          "imageUrl": null,
+          "source": "Le Monde - Économie",
+          "category": "eco",
+          "publishedAt": "2026-12-11T12:00:08.000Z",
+          "fetchedAt": "2026-12-12T04:00:31.728Z"
+        },
+        {
+          "id": "2026-12-11-35e58f6e",
+          "title": "La guerre au Moyen-Orient plonge le Qatar dans une crise budgétaire historique",
+          "description": "C'est le double de ce qui était initialement attendu. Le Qatar paie très cher le blocage du détroit d'Ormuz depuis février. Entre janvier et septembre, le déficit de l'émirat a atteint près de 14 milliards d'euros. En cause : l'impossibilité, ou presque, d'exporter son gaz naturel liquéfié (GNL). Une crise budgétaire historique, qui pose aussi la question de la diversification des économies du Golfe.",
+          "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261211-la-guerre-au-moyen-orient-plonge-le-qatar-dans-une-crise-budg%C3%A9taire-historique",
+          "imageUrl": "https://s.rfi.fr/media/display/42199acc-24f9-11f0-877a-005056bf30b7/w:1024/p:16x9/000_43HQ9CH.jpg",
+          "source": "RFI - Économie",
+          "category": "eco",
+          "publishedAt": "2026-12-11T10:13:12.000Z",
+          "fetchedAt": "2026-12-12T04:00:31.783Z"
+        },
+        {
+          "id": "2026-12-11-e7aae45c",
+          "title": "Assurance-vie : l’autorité de marché veut faire le ménage dans les bonus des fonds euros",
+          "description": "L’Autorité de contrôle prudentiel et de régulation rappelle à l’ordre les compagnies et les conseillers au sujet des bonifications de rendement, alors que le placement préféré des Français bat des records de collecte.",
+          "url": "https://www.lemonde.fr/argent/article/2026/12/11/assurance-vie-l-autorite-de-marche-veut-faire-le-menage-dans-les-bonus-des-fonds-euros_6820647_1657007.html",
+          "imageUrl": null,
+          "source": "Le Monde - Économie",
+          "category": "eco",
+          "publishedAt": "2026-12-11T05:00:04.000Z",
+          "fetchedAt": "2026-12-12T04:00:31.728Z"
         },
         {
           "id": "2026-12-10-32aa1766",
@@ -184,136 +236,40 @@
           "description": "À l'approche du 30 décembre, date d'application du règlement européen contre la déforestation importée (RDUE), la filière cacao camerounaise s'inquiète. Pour exporter vers l'UE, plus de 600 000 petits producteurs devront prouver que leur production n'a pas contribué à la déforestation.",
           "url": "https://www.rfi.fr/fr/podcasts/afrique-%C3%A9conomie/20261210-cameroun-le-cacao-face-au-r%C3%A8glement-anti-d%C3%A9forestation-de-l-ue",
           "imageUrl": "https://s.rfi.fr/media/display/e5bf95be-bbd9-11f1-819b-91cf9f3cd539/w:1024/p:16x9/000-36P697Y.jpg",
-          "source": "RFI",
-          "category": "geopolitique",
+          "source": "RFI - Économie",
+          "category": "eco",
           "publishedAt": "2026-12-10T23:01:12.000Z",
-          "fetchedAt": "2026-12-11T04:01:02.354Z"
+          "fetchedAt": "2026-12-12T04:00:31.783Z"
         },
         {
-          "id": "2026-12-10-20f8f02e",
-          "title": "J’ai testé un centre d’épanouissement sexuel pour boomers super-riches",
-          "description": "Les plus aisés sont prêts à dépenser de petites fortunes pour améliorer leurs performances sexuelles à renforts d’injection de testostérone ou de cellules souches. Un marché en plein essor qui n’a pas échappé à certains hôtels. Cette journaliste du “Daily Telegraph” a franchi le seuil de l’un d’eux en Espagne. Témoignage.",
-          "url": "https://www.courrierinternational.com/article/societe-j-ai-teste-un-centre-d-epanouissement-sexuel-pour-boomers-super-riches_224333_2",
-          "imageUrl": null,
-          "source": "Courrier International",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-10T19:25:09.000Z",
-          "fetchedAt": "2026-12-11T04:01:02.294Z"
-        },
-        {
-          "id": "2026-12-10-53ca2d16",
-          "title": "L'Union Européenne va légiférer pour mettre fin à l'élevage des poules en cage",
-          "description": "La Commission Européenne a proposé d'interdire d'ici 12 ans l'élevage de poules pondeuses en cages. Un tiers des poules pondeuses sont toujours élevées en cage dans l'UE, avec des disparités importantes selon les pays. La Commission Européenne a été contrainte d'agir par la Cour de Justice de l'Union Européenne. Elle a donné raison à une ONG qui avait déposé une pétition rassemblant près 1 million et demi de signature il y a 6 ans.",
-          "url": "https://www.france24.com/fr/%C3%A9missions/%C3%A9l%C3%A9ment-terre-la-quotidienne/20261210-l-union-europ%C3%A9enne-va-l%C3%A9gif%C3%A9rer-pour-mettre-fin-%C3%A0-l-%C3%A9levage-des-poules-en-cage",
-          "imageUrl": "https://s.france24.com/media/display/b8858108-f4c3-11f1-8ec9-af8654021c81/w:1024/p:16x9/capture-9853d7db.jpg",
-          "source": "France 24",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-10T18:32:32.000Z",
-          "fetchedAt": "2026-12-11T04:01:02.192Z"
-        },
-        {
-          "id": "2026-12-10-cca5e97b",
-          "title": "Au Royaume-Uni, le financement de la BBC tourne au casse-tête politique pour Andy Burnham",
-          "description": "Depuis fin novembre, le premier ministre travailliste a planché sur plusieurs pistes pour soutenir le service public d’information, et a renvoyé à la semaine du 14 décembre l’annonce de ses propositions. Les conservateurs l’accusent de vouloir faire payer aux gens une « poll tax » BBC, en référence à l’impôt local, qui avait fait tomber Margaret Thatcher.",
-          "url": "https://www.lemonde.fr/international/article/2026/12/10/au-royaume-uni-le-financement-de-la-bbc-tourne-au-casse-tete-politique-pour-andy-burnham_6820372_3210.html",
-          "imageUrl": null,
-          "source": "Le Monde - International",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-10T17:53:44.000Z",
-          "fetchedAt": "2026-12-11T04:01:02.280Z"
-        }
-      ]
-    },
-    {
-      "id": "cluster-17",
-      "topic": "« Mode Dieu à la frontière » : parti d’une simple recherche Bing, il pirate les ",
-      "category": "tech",
-      "importance": 10,
-      "articles": [
-        {
-          "id": "2026-12-10-a10a75aa",
-          "title": "« Mode Dieu à la frontière » : parti d’une simple recherche Bing, il pirate les systèmes qui délivrent les visas et passeports de plusieurs États",
-          "description": "Un chercheur indépendant a découvert de graves failles dans les systèmes de visas et de passeports de six pays, dont le Nigeria et l'Éthiopie. Présentées ce 10 décembre à Black Hat Europe, elles lui auraient donné accès à des millions de dossiers, et même le pouvoir de décider qui obtenait un passeport.",
-          "url": "https://www.numerama.com/cyberguerre/2398003-invraisemblable-parti-dune-simple-recherche-bing-il-pirate-les-systemes-dimmigration-de-6-pays-et-tombe-entre-autres-sur-une-demande-de-visa-demmanuel-macron.html",
-          "imageUrl": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/sans-titre-44.png?resize=1600,900&key=585150bd",
-          "source": "Numerama",
-          "category": "tech",
-          "publishedAt": "2026-12-10T17:47:55.000Z",
-          "fetchedAt": "2026-12-11T04:01:06.090Z"
-        },
-        {
-          "id": "2026-12-10-9008777e",
-          "title": "« GTA VI », une manne financière pour la Bibliothèque nationale de France",
-          "description": "Pendant un mois, les façades du site de Tolbiac, à Paris, sont recouvertes d’immenses appels publicitaires célébrant le lancement de la nouvelle version du jeu vidéo, dans le cadre d’un partenariat entre le mastodonte Rockstar Games et la BNF.",
-          "url": "https://www.lemonde.fr/culture/article/2026/12/10/gta-vi-une-manne-financiere-pour-la-bibliotheque-nationale-de-france_6820360_3246.html",
-          "imageUrl": null,
-          "source": "Le Monde - Pixels",
-          "category": "tech",
-          "publishedAt": "2026-12-10T17:00:02.000Z",
-          "fetchedAt": "2026-12-11T04:01:06.077Z"
-        },
-        {
-          "id": "2026-12-10-e22e285e",
-          "title": "Le réalisateur d’Amélie Poulain, Jean-Pierre Jeunet, défend l’IA au cinéma",
-          "description": "Alors que son nouveau long-métrage Changer l’eau des fleurs vient de sortir au cinéma ce mercredi 9 décembre, Jean-Pierre Jeunet était l’invité de l’émission Clique sur Canal+. Interrogé sur la révolution de l’intelligence artificielle dans l’industrie du film, le réalisateur du Fabuleux Destin d’Amélie Poulain a livré un discours sans filtre à destination des jeunes créateurs.",
-          "url": "https://www.numerama.com/pop-culture/2398107-le-realisateur-damelie-poulain-jean-pierre-jeunet-defend-lia-au-cinema.html",
-          "imageUrl": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/capture-decran-2026-12-10-a-172529.png?resize=1600,900&key=93d1d249",
-          "source": "Numerama",
-          "category": "tech",
-          "publishedAt": "2026-12-10T16:47:21.000Z",
-          "fetchedAt": "2026-12-11T04:01:06.090Z"
-        },
-        {
-          "id": "2026-12-10-d27e7f99",
-          "title": "Un avion de 1990 pour préparer la guerre de 2040 : l’IA militaire française décolle à Mont-de-Marsan",
-          "description": "L'armée de l'Air et de l'Espace a fait voler ce mardi 8 décembre 2026, à Mont-de-Marsan, un Mirage 2000D qui embarquait un logiciel d'intelligence artificielle conçu par Thales. C'est le premier essai en vol du programme HypAIRion, qui doit préparer les avions de chasse français à opérer aux côtés de drones, avec un premier vol commun prévu en 2028.",
-          "url": "https://www.numerama.com/tech/2397187-un-avion-de-1990-pour-preparer-la-guerre-de-2040-lia-militaire-francaise-decolle-a-mont-de-marsan.html",
-          "imageUrl": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/mirage-2000d-une.jpg?resize=1600,900&key=5cad578d",
-          "source": "Numerama",
-          "category": "tech",
-          "publishedAt": "2026-12-10T15:12:25.000Z",
-          "fetchedAt": "2026-12-11T04:01:06.090Z"
-        },
-        {
-          "id": "2026-12-10-1fcdc9e5",
-          "title": "TF1 relance les grandes manœuvres pour racheter M6 et créer un géant de l’audiovisuel face aux plateformes de streaming",
-          "description": "Le groupe Bouygues et sa filiale TF1 ont annoncé mercredi soir l’ouverture de négociations exclusives avec RTL Group pour acquérir la participation de 49,5 % que ce dernier détient dans le Groupe M6, étape nécessaire pour obtenir la totalité du capital. Si elle devait aller à son terme, l’opération aboutirait, en 2028, à la création d’un poids lourd français du secteur.",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/10/tf1-relance-les-grandes-man-uvres-pour-racheter-m6-et-creer-un-geant-de-l-audiovisuel-face-aux-plateformes-de-streaming_6820298_3234.html",
-          "imageUrl": null,
-          "source": "Le Monde - Pixels",
-          "category": "tech",
-          "publishedAt": "2026-12-10T09:38:27.000Z",
-          "fetchedAt": "2026-12-11T04:01:06.077Z"
-        },
-        {
-          "id": "2026-12-09-850204c7",
-          "title": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
-          "description": "\"There is a time for many words, and there is also a time for sleep.\"",
-          "url": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/",
-          "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/mars-odyssey-orbiter-pia04816.jpg",
-          "source": "Ars Technica",
-          "category": "tech",
-          "publishedAt": "2026-12-09T23:04:03.000Z",
-          "fetchedAt": "2026-12-11T04:01:10.382Z"
+          "id": "2026-12-10-159fa300",
+          "title": "Union européenne-Chine: pourquoi l'UE veut durcir le ton face à Pékin",
+          "description": "Face au déséquilibre croissant de leurs échanges commerciaux et à la concurrence des industriels chinois, l'Union européenne cherche à renforcer ses moyens de défense économique. La Commission européenne a présenté de nouveaux instruments pour pouvoir riposter plus rapidement en cas de pressions commerciales. Une stratégie qui intervient alors que plusieurs responsables européens se rendent à Pékin pour défendre les intérêts du continent.",
+          "url": "https://www.rfi.fr/fr/podcasts/aujourd-hui-l-%C3%A9conomie/20261210-union-europeenne-chine-europe-durcit-ton-relations-commerciales",
+          "imageUrl": "https://s.rfi.fr/media/display/9134fd7a-93cf-11ee-ad18-005056bf30b7/w:1024/p:16x9/Sommet-Chine-UE-Ces-derniers-mois-les-Europeens-ont-eu-plus-de-repondant.jpg",
+          "source": "RFI - Économie",
+          "category": "eco",
+          "publishedAt": "2026-12-10T07:32:36.000Z",
+          "fetchedAt": "2026-12-12T04:00:31.783Z"
         }
       ]
     },
     {
       "id": "cluster-1",
-      "topic": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-      "category": "eco",
+      "topic": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "category": "tech",
       "importance": 7,
       "articles": [
         {
-          "id": "2026-12-11-53b1e2d8",
-          "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-          "description": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
-          "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b6f5/live/64cd4970-f4d6-11f1-9160-45f9eb3457b6.jpg",
-          "source": "BBC Business",
-          "category": "eco",
-          "publishedAt": "2026-12-11T02:42:20.000Z",
-          "fetchedAt": "2026-12-11T04:01:10.291Z"
+          "id": "2026-12-11-bf81f85f",
+          "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+          "description": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made.\nSynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including OpenAI, Nvidia, Kakao, and Apple. C2PA content credentials have support from a wider list of tools, including Adobe Photoshop and cameras from companies like Canon, Nikon, and Sony. They can provide details like who produced the file, the specific apps or tools they used to create and edit it, assets us …\nRead the full story at The Verge.",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "source": "The Verge",
+          "category": "tech",
+          "publishedAt": "2026-12-11T23:13:05.000Z",
+          "fetchedAt": "2026-12-12T04:00:29.323Z"
         }
       ]
     }
