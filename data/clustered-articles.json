@@ -1,253 +1,209 @@
 {
-  "generatedAt": "2026-12-14T04:00:46.269Z",
+  "generatedAt": "2026-12-15T04:01:12.384Z",
   "clusterCount": 5,
   "clusters": [
     {
       "id": "cluster-1",
-      "topic": "Comme de nombreux Britanniques, j’ai été victime d’un  bug embarrassant aux fron",
+      "topic": "Venezuela : la présidente par intérim Delcy Rodriguez gracie 1 200 personnes, do",
       "category": "geopolitique",
       "importance": 10,
       "articles": [
         {
-          "id": "2026-12-14-0204baf9",
-          "title": "Comme de nombreux Britanniques, j’ai été victime d’un  bug embarrassant aux frontières de Schengen",
-          "description": "De nombreux ressortissants du Royaume-Uni font état de bugs informatiques dans la prise en compte de leurs entrées et sorties de l’Union européenne, comme le raconte ce chroniqueur de l’hebdomadaire eurosceptique “The Spectator”. Résultats : certains se voient menacer de poursuites ou d’amendes colossales.",
-          "url": "https://www.courrierinternational.com/article/temoignage-comme-de-nombreux-britanniques-j-ai-ete-victime-d-un-bug-embarrassant-aux-frontieres-de-schengen_290651",
-          "imageUrl": null,
-          "source": "Courrier International",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-14T03:50:06.000Z",
-          "fetchedAt": "2026-12-14T04:00:36.735Z"
-        },
-        {
-          "id": "2026-12-14-a9587b80",
-          "title": "En Colombie, six militaires tués dans une nouvelle attaque de drones chargés d’explosifs",
-          "description": "Ces engins piégés, dont l’utilisation est de plus en plus fréquente, « constituent l’un des plus grands défis pour la sécurité nationale », a écrit le président Abelardo de la Espriella, ajoutant que son gouvernement allait se doter « de toute la technologie nécessaire pour contrer ces attaques ».",
-          "url": "https://www.lemonde.fr/international/article/2026/12/14/en-colombie-six-militaires-tues-dans-une-nouvelle-attaque-de-drones-charges-d-explosifs_6821434_3210.html",
+          "id": "2026-12-15-92285ae7",
+          "title": "Venezuela : la présidente par intérim Delcy Rodriguez gracie 1 200 personnes, dont des prisonniers politiques",
+          "description": "La liste des personnes graciées n’a pas été communiquée mais des militaires en font partie. Environ 300 sont en prison, les autres sont soumis à des mesures de liberté surveillée.",
+          "url": "https://www.lemonde.fr/international/article/2026/12/15/venezuela-la-presidente-par-interim-delcy-rodriguez-gracie-1-200-personnes-dont-des-prisonniers-politiques_6821698_3210.html",
           "imageUrl": null,
           "source": "Le Monde - International",
           "category": "geopolitique",
-          "publishedAt": "2026-12-14T00:05:29.000Z",
-          "fetchedAt": "2026-12-14T04:00:36.626Z"
+          "publishedAt": "2026-12-15T02:36:19.000Z",
+          "fetchedAt": "2026-12-15T04:01:00.935Z"
         },
         {
-          "id": "2026-12-13-d44a446f",
-          "title": "A Table ! Un repas de Noël avec le chef étoilé Jean-François Rouquette",
-          "description": "A l'occasion des fêtes de fin d'année, France 24 reçoit le chef étoilé Jean-François Rouquette. Il officie depuis près de 20 ans dans le restaurant gastronomique du Park Hyatt, Pur'. Aujourd'hui il nous livre quelques secrets de cuisine.",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261213-a-table-un-repas-de-no%C3%ABl-avec-le-chef-%C3%A9toil%C3%A9-jean-fran%C3%A7ois-rouquette",
-          "imageUrl": "https://s.france24.com/media/display/531d2cec-f745-11f1-9227-af8654021c81/w:1024/p:16x9/FR-20261212-213002-214116-CS.jpg",
+          "id": "2026-12-15-402ae536",
+          "title": "Le Venezuela gracie 1 200 personnes, dont des prisonniers politiques",
+          "description": "Près d'un an après la capture de Nicolas Maduro, la présidente par intérim du Venezuela, Delcy Rodriguez, a annoncé lundi la grâce de 1 200 personnes poursuivies ou condamnées pour des actes de violence et de déstabilisation politique.",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261215-venezuela-grace-1-200-personnes-prisonniers-politiques-delcy-rodriguez",
+          "imageUrl": "https://s.france24.com/media/display/61398e4c-f82b-11f1-8c5f-85715af6f68d/w:1024/p:16x9/AP26335792620583.jpg",
           "source": "France 24",
           "category": "geopolitique",
-          "publishedAt": "2026-12-13T23:19:06.000Z",
-          "fetchedAt": "2026-12-14T04:00:36.799Z"
-        },
-        {
-          "id": "2026-12-13-b757998d",
-          "title": "Bruno Braquehais, le photographe de la Commune",
-          "description": "Il a produit les photographies les plus célèbres de l’un des plus grands événements de l’Histoire de France.\n \nVoici Bruno Braquehais, premier photoreporter français, et témoin de la Commune.",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261213-bruno-braquehais-premier-photoreporter-photojournaliste-photographe-commune-paris-france-photographie-histoire-culture-prime",
-          "imageUrl": "https://s.france24.com/media/display/40440f7a-f329-11f1-913e-dbc46eed09f8/w:1024/p:16x9/Minia-Braquehais-Web.png",
-          "source": "France 24",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-13T23:08:02.000Z",
-          "fetchedAt": "2026-12-14T04:00:36.799Z"
-        },
-        {
-          "id": "2026-12-13-b22aea6b",
-          "title": "La Cédéao annonce une brigade antiterroriste pour mi-2027 et avance sur son projet de monnaie unique",
-          "description": "Réunis à Abuja, au Nigeria, pour le 70e sommet ordinaire de la Communauté économique des États de l'Afrique de l'Ouest (Cédéao), les chefs d'État et de gouvernement ont annoncé, dimanche 13 décembre, plusieurs décisions, notamment la création d'une brigade antiterroriste, la reconnaissance d'une carte d'identité biométrique comme document de voyage et la poursuite du projet de monnaie unique. Après plusieurs années de crise politique, l'organisation entend se recentrer sur sa vocation de communauté économique intégrée et sur l'amélioration du bien-être des populations ouest-africaines.",
-          "url": "https://www.rfi.fr/fr/afrique/20261213-la-c%C3%A9d%C3%A9ao-annonce-une-brigade-antiterroriste-pour-mi-2027-et-avance-sur-son-projet-de-monnaie-unique",
-          "imageUrl": "https://s.rfi.fr/media/display/f78286e0-ef2c-11f1-b8d3-39135063a4e7/w:1024/p:16x9/Nouveau-si%C3%A8ge-C%C3%A9d%C3%A9ao-ecowas-int.jpeg",
-          "source": "RFI",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-13T19:59:24.000Z",
-          "fetchedAt": "2026-12-14T04:00:36.746Z"
-        },
-        {
-          "id": "2026-12-13-3da990e4",
-          "title": "Explosion dans une usine en Serbie : le bilan passe à 14 morts après la découverte de nouveaux corps ; le pays entame trois jours de deuil national",
-          "description": "L’usine est spécialisée dans la fabrication d’explosifs à usages militaire et civil. Il est impossible à ce stade « de dire avec certitude s’il s’agit d’un acte de sabotage, d’un accident isolé ou encore d’une erreur humaine », selon les autorités.",
-          "url": "https://www.lemonde.fr/international/article/2026/12/13/explosion-dans-une-usine-en-serbie-le-bilan-passe-a-14-morts-apres-la-decouverte-de-nouveaux-corps-le-pays-entame-trois-jours-de-deuil-national_6821355_3211.html",
-          "imageUrl": null,
-          "source": "Le Monde - International",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-13T18:36:02.000Z",
-          "fetchedAt": "2026-12-14T04:00:36.626Z"
+          "publishedAt": "2026-12-15T02:05:07.000Z",
+          "fetchedAt": "2026-12-15T04:01:01.017Z"
         }
       ]
     },
     {
-      "id": "cluster-17",
-      "topic": "En Inde, une quarantaine de mineurs piégés dans une mine de charbon après une ex",
+      "id": "cluster-5",
+      "topic": "Etats-Unis : la justice rejette les poursuites contre James Comey, ex-directeur ",
       "category": "geopolitique",
       "importance": 10,
       "articles": [
         {
-          "id": "2026-12-13-4962e9eb",
-          "title": "En Inde, une quarantaine de mineurs piégés dans une mine de charbon après une explosion",
-          "description": "À la suite d'une violente explosion survenue dimanche, une quarantaine de mineurs seraient piégés dans une mine de charbon près de la ville d'Asansol dans le Bengale-Occidental, en Inde. Le ministre des Travaux publics de l'État, Ajoy Poddar, s'est rendu sur place pour superviser les secours et a déclaré à des journalistes que les équipes redoublaient d'efforts pour évacuer les mineurs piégés.",
-          "url": "https://www.france24.com/fr/asie-pacifique/20261213-en-inde-une-quarantaine-de-mineurs-pi%C3%A9g%C3%A9s-dans-une-mine-de-charbon-apr%C3%A8s-une-explosion",
-          "imageUrl": "https://s.france24.com/media/display/4ba2883a-f737-11f1-addb-efe0e62d6892/w:1024/p:16x9/AFP-20210516-chakraborty-notitle210516-np86T-v1-HighRes-CoronavirusEmergencyInI.jpg",
+          "id": "2026-12-15-f86925a0",
+          "title": "Etats-Unis : la justice rejette les poursuites contre James Comey, ex-directeur du FBI et bête noire de Donald Trump",
+          "description": "Un juge nommé par Donald Trump a estimé que les procureurs n’avaient pas réussi à faire inculper l’ancien fonctionnaire devant un « grand jury » avant l’expiration du délai de dix ans et que l’exécutif ne pouvait pas « sanctionner à sa guise ».",
+          "url": "https://www.lemonde.fr/international/article/2026/12/15/etats-unis-la-justice-rejette-les-poursuites-contre-james-comey-ex-directeur-du-fbi-et-bete-noire-de-donald-trump_6821634_3210.html",
+          "imageUrl": null,
+          "source": "Le Monde - International",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-15T01:22:06.000Z",
+          "fetchedAt": "2026-12-15T04:01:00.935Z"
+        },
+        {
+          "id": "2026-12-14-4900e946",
+          "title": "Aux États-Unis, un juge rejette des poursuites contre l'ex-patron du FBI James Comey",
+          "description": "Un juge américain a rejeté lundi des poursuites contre l'ancien patron du FBI James Comey, bête noire de Donald Trump accusé par le ministère de la Justice d'avoir fait fuiter des informations classées secret défense.",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261214-etats-unis-juge-rejette-poursuites-contre-ex-patron-fbi-james-comey",
+          "imageUrl": "https://s.france24.com/media/display/c6932f14-f812-11f1-80a4-a9ed2c28c102/w:1024/p:16x9/AP25268458319853.jpg",
           "source": "France 24",
           "category": "geopolitique",
-          "publishedAt": "2026-12-13T20:54:14.000Z",
-          "fetchedAt": "2026-12-14T04:00:36.799Z"
+          "publishedAt": "2026-12-14T23:10:15.000Z",
+          "fetchedAt": "2026-12-15T04:01:01.017Z"
         },
         {
-          "id": "2026-12-13-eaa7e55c",
-          "title": "Comment soixante-dix ans de développement improvisé ont transformé Delhi en capitale anarchique",
-          "description": "La municipalité de Delhi a toujours privilégié l’accès à la propriété dans l’agglomération, en dépit de ses coûts exorbitants. Résultat, la pénurie de logements locatifs a entraîné l’apparition d’enclaves au développement totalement improvisé, au mépris des exigences de sécurité et de salubrité, explique le très populaire quotidien indien “Hindustan Times”.",
-          "url": "https://www.courrierinternational.com/long-format/reportage-comment-soixante-dix-ans-de-developpement-improvise-ont-transforme-delhi-en-capitale-anarchique_286219",
-          "imageUrl": null,
-          "source": "Courrier International",
+          "id": "2026-12-14-2bf85e51",
+          "title": "G20 : Donald Trump peut-il changer les règles du jeu ?",
+          "description": "Les dirigeants des principales puissances économiques mondiales sont réunis à Miami pour deux jours, à l'occasion du G20. Un rendez-vous organisé cette année sous la présidence de Donald Trump dans un contexte de fortes tensions commerciales et géopolitiques. La quasi-totalité des pays membres participe au sommet, à l’exception de l’Afrique du Sud, qui n’a pas été invitée.",
+          "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261214-g20-donald-trump-peut-il-changer-les-r%C3%A8gles-du-jeu",
+          "imageUrl": "https://s.france24.com/media/display/e27f2d5a-f811-11f1-8895-e3cb4e4733e8/w:1024/p:16x9/DL00026470-VOD-00064238-CS2340.jpg",
+          "source": "France 24",
           "category": "geopolitique",
-          "publishedAt": "2026-12-13T15:12:24.000Z",
-          "fetchedAt": "2026-12-14T04:00:36.735Z"
+          "publishedAt": "2026-12-14T23:06:01.000Z",
+          "fetchedAt": "2026-12-15T04:01:01.017Z"
         },
         {
-          "id": "2026-12-13-94e0e366",
-          "title": "Le Canada et l'Inde concluent un accord de libre-échange pour doubler leurs échanges commerciaux",
-          "description": "Le Canada et l'Inde franchissent une nouvelle étape dans la normalisation de leurs relations. À l'occasion de la première visite bilatérale de Narendra Modi au Canada depuis onze ans, les Premiers ministres indien et canadien ont annoncé samedi 12 décembre à Ottawa la conclusion de leurs négociations de libre-échange. Objectif : doubler les échanges commerciaux d'ici à 2030, pour atteindre 70 milliards de dollars canadiens (environ 45 milliards d'euros) par an. Les deux pays entendent également renforcer leur coopération militaire et sécuritaire, malgré les accusations d'ingérence indienne sur le sol canadien.",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261213-le-canada-et-l-inde-concluent-un-accord-de-libre-%C3%A9change-pour-doubler-leurs-%C3%A9changes-commerciaux",
-          "imageUrl": "https://s.rfi.fr/media/display/0d7e5520-f6bf-11f1-9a4e-250d84a13695/w:1024/p:16x9/AFP-20261212-E2CM8H4-v1-MidRes-CanadaIndiaPoliticsModiCarney.jpg",
+          "id": "2026-12-14-48fef8ee",
+          "title": "Les États-Unis, leaders mondiaux incontestés de la pistache",
+          "description": "Malgré une production en forte baisse cette année, la pistache californienne se porte bien, soutenue par des investissements massifs et une demande mondiale qui reste importante.",
+          "url": "https://www.rfi.fr/fr/podcasts/chronique-des-mati%C3%A8res-premi%C3%A8res/20261214-les-%C3%A9tats-unis-leaders-mondiaux-incontest%C3%A9s-de-la-pistache",
+          "imageUrl": "https://s.rfi.fr/media/display/14ad8c56-4e24-11f1-b56c-005056bf30b7/w:1024/p:16x9/AP100329119265.jpg",
           "source": "RFI",
           "category": "geopolitique",
-          "publishedAt": "2026-12-13T07:16:32.000Z",
-          "fetchedAt": "2026-12-14T04:00:36.746Z"
+          "publishedAt": "2026-12-14T23:02:12.000Z",
+          "fetchedAt": "2026-12-15T04:01:01.178Z"
         },
         {
-          "id": "2026-12-13-e92ee330",
-          "title": "“Comme si une bombe atomique avait explosé” : après la catastrophe de Baric, la Serbie cherche des réponses",
-          "description": "Le pays des Balkans a entamé dimanche un deuil national de trois jours, au lendemain d’une série d’explosions dans une usine, près de Belgrade, qui a fait au moins 13 morts et près de 1800 blessés. Les ventes indirectes d’armes serbes à l’Ukraine pourraient alimenter les soupçons d’une implication russe dans la catastrophe, observe la presse internationale.",
-          "url": "https://www.courrierinternational.com/article/balkans-comme-si-une-bombe-atomique-avait-explose-apres-la-catastrophe-de-baric-la-serbie-cherche-des-reponses_295122",
+          "id": "2026-12-14-fec5f6ef",
+          "title": "Résultats définitifs des midterms 2026 : comment a évolué le contrôle des deux Chambres aux Etats-Unis depuis 1932 ?",
+          "description": "Les résultats définitifs des élections de mi-mandat sont enfin connus, après la victoire républicaine aux deux derniers scrutins, samedi 12 décembre. Revivez en animation les changements de majorité au sein du Sénat et de la Chambre des représentants.",
+          "url": "https://www.lemonde.fr/videos/video/2026/12/14/resultats-definitifs-des-midterms-2026-comment-a-evolue-le-controle-des-deux-chambres-aux-etats-unis-depuis-1932_6821602_1669088.html",
           "imageUrl": null,
-          "source": "Courrier International",
+          "source": "Le Monde - International",
           "category": "geopolitique",
-          "publishedAt": "2026-12-13T05:13:17.000Z",
-          "fetchedAt": "2026-12-14T04:00:36.735Z"
+          "publishedAt": "2026-12-14T17:00:14.000Z",
+          "fetchedAt": "2026-12-15T04:01:00.935Z"
         },
         {
-          "id": "2026-12-12-96592278",
-          "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-          "description": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
-          "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/74f1/live/53fd1ac0-f5b8-11f1-a0b3-dd947cb09e37.jpg",
-          "source": "BBC World",
+          "id": "2026-12-14-e2db7670",
+          "title": "🔴 En direct : \"La Russie est prête à travailler avec l'Ukraine, les États-Unis et l'Europe\", dit Poutine au G20",
+          "description": "",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261214-en-direct-le-sommet-du-g20-s-est-ouvert-%C3%A0-miami-trump-poutine-diplomatie-russie-ukraine",
+          "imageUrl": "https://s.france24.com/media/display/c7278592-f803-11f1-8058-e3cb4e4733e8/w:1280/p:16x9/2026-12-14T210753Z-861277842-RC2W7PAVYQL4-RTRMADP-3-G20-SUMMIT.jpg",
+          "source": "France 24",
           "category": "geopolitique",
-          "publishedAt": "2026-12-12T14:21:38.000Z",
-          "fetchedAt": "2026-12-14T04:00:39.695Z"
+          "publishedAt": "2026-12-14T16:59:25.000Z",
+          "fetchedAt": "2026-12-15T04:01:01.017Z"
         }
       ]
     },
     {
-      "id": "cluster-23",
-      "topic": "Gaza : changement de ton de la diplomatie israélienne sous l’impulsion du nouvea",
+      "id": "cluster-6",
+      "topic": "La Corée du Nord veut accélérer son programme nucléaire face aux menaces ennemie",
       "category": "geopolitique",
       "importance": 10,
       "articles": [
         {
-          "id": "2026-12-13-1d0c53d8",
-          "title": "Gaza : changement de ton de la diplomatie israélienne sous l’impulsion du nouveau gouvernement, qui qualifie « la souffrance » des Gazaouis de « tragédie humaine »",
-          "description": "Le nouveau gouvernement nommé jeudi 10 décembre veut trancher dans le domaine diplomatique avec le gouvernement de Benyamin Nétanyahou. Il a d’ores et déjà annoncé le retour de ses ambassadeurs en Irlande et en Espagne, deux pays hostiles à la politique de l’ancien gouvernement.",
-          "url": "https://www.lemonde.fr/international/article/2026/12/13/changement-de-ton-de-la-diplomatie-israelienne-sous-l-impulsion-du-nouveau-gouvernement-qui-reconnait-la-tragedie-humaine-a-gaza_6821417_3210.html",
+          "id": "2026-12-15-4c3a8ad9",
+          "title": "La Corée du Nord veut accélérer son programme nucléaire face aux menaces ennemies",
+          "description": "Dénonçant les pressions de Washington, Séoul et Tokyo, et malgré les sanctions de l’ONU, Pyongyang entend approfondir son développement d’armes nucléaires.",
+          "url": "https://www.lemonde.fr/international/article/2026/12/15/la-coree-du-nord-veut-accelerer-son-programme-nucleaire-face-aux-menaces-ennemies_6821632_3210.html",
           "imageUrl": null,
           "source": "Le Monde - International",
           "category": "geopolitique",
-          "publishedAt": "2026-12-13T19:36:07.000Z",
-          "fetchedAt": "2026-12-14T04:00:36.626Z"
+          "publishedAt": "2026-12-15T00:58:21.000Z",
+          "fetchedAt": "2026-12-15T04:01:00.935Z"
         },
         {
-          "id": "2026-12-13-a87d0edd",
-          "title": "« Les souffrances des habitants de Gaza constituent une tragédie humaine » : le virage diplomatique du gouvernement Eisenkot",
-          "description": "Dans son premier discours en tant que nouveau ministre des affaires étrangères, Yaïr Lapid s’est clairement démarqué de la politique de son prédécesseur, reconnaissant les souffrances infligées aux habitants de Gaza et la nécessité de mieux dialoguer avec les autres pays.",
-          "url": "https://www.lemonde.fr/international/article/2026/12/13/les-souffrances-des-habitants-de-gaza-constituent-une-tragedie-humaine-le-virage-diplomatique-du-gouvernement-eisenkot_6821416_3210.html",
-          "imageUrl": null,
-          "source": "Le Monde - International",
+          "id": "2026-12-14-03d46925",
+          "title": "La Corée du Nord veut réviser sa stratégie de défense nucléaire et accélérer son programme",
+          "description": "En réponse à ce qu'elle décrit comme des menaces des États-Unis, de la Corée du Sud et du Japon, la Corée du Nord a annoncé mardi qu'elle comptait réviser sa stratégie de défense nucléaire. La veille, Kim Jong-un a visité une base d'armes nucléaires pour impulser une \"accélération\" du programme nucléaire du pays.",
+          "url": "https://www.france24.com/fr/asie-pacifique/20261214-coree-du-nord-reviser-strategie-defense-nucleaire-accelerer-programme-kim-jong-un",
+          "imageUrl": "https://s.france24.com/media/display/7447d676-f815-11f1-b529-81092073cb3d/w:1024/p:16x9/2026-12-14T221617Z-718244699-RC2BVOA41BZ4-RTRMADP-3-NORTHKOREA-NUCLEAR.jpg",
+          "source": "France 24",
           "category": "geopolitique",
-          "publishedAt": "2026-12-13T19:31:59.000Z",
-          "fetchedAt": "2026-12-14T04:00:36.626Z"
-        },
-        {
-          "id": "2026-12-13-33946a40",
-          "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
-          "description": "In his first major speech, Yair Lapid says the plight of Palestinians in the Strip \"contributed nothing to Israel's security\".",
-          "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/20a8/live/b489eaa0-f714-11f1-a901-6b7ba727c513.jpg",
-          "source": "BBC World",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-13T18:45:13.000Z",
-          "fetchedAt": "2026-12-14T04:00:39.695Z"
-        },
-        {
-          "id": "2026-12-13-ef8e3391",
-          "title": "Israël: le nouveau chef de la diplomatie annonce un changement de cap et dénonce la «tragédie humaine» à Gaza",
-          "description": "Nouveau ton pour la diplomatie israélienne. À peine installé au ministère des Affaires étrangères, Yaïr Lapid sonne la fin de la politique de la chaise vide. Lors d'une passation de pouvoir tendue avec son prédécesseur Gideon Sa'ar, le nouveau chef de la diplomatie a annoncé le retour des ambassadeurs israéliens à Madrid et à Dublin, tout en plaidant pour une approche plus pragmatique à Gaza. Il a qualifié de criminels les colons extrémistes en Cisjordanie.",
-          "url": "https://www.rfi.fr/fr/monde/20261213-isra%C3%ABl-le-nouveau-chef-de-la-diplomatie-annonce-un-changement-de-cap-et-d%C3%A9nonce-la-trag%C3%A9die-humaine-%C3%A0-gaza",
-          "imageUrl": "https://s.rfi.fr/media/display/7fc087f0-f6fd-11f1-bc5c-250d84a13695/w:1024/p:16x9/AP26347423819072-1.jpg",
-          "source": "RFI",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-13T14:26:55.000Z",
-          "fetchedAt": "2026-12-14T04:00:36.746Z"
-        },
-        {
-          "id": "2026-12-12-324c4037",
-          "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-          "description": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
-          "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2707/live/b8e27460-f619-11f1-86ec-f5133ef2b269.jpg",
-          "source": "BBC World",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-12T12:44:39.000Z",
-          "fetchedAt": "2026-12-14T04:00:39.695Z"
+          "publishedAt": "2026-12-14T23:30:34.000Z",
+          "fetchedAt": "2026-12-15T04:01:01.017Z"
         }
       ]
     },
     {
-      "id": "cluster-4",
-      "topic": "En attendant Avengers: Doomsday, on vous résume Captain America: Brave New World",
+      "id": "cluster-29",
+      "topic": "James Bond : Denis Villeneuve s’enflamme pour Robert Pattinson et promet un 007 ",
       "category": "tech",
-      "importance": 7,
+      "importance": 10,
       "articles": [
         {
-          "id": "2026-12-13-50e36da1",
-          "title": "En attendant Avengers: Doomsday, on vous résume Captain America: Brave New World",
-          "description": "À l’occasion de la sortie en salle, le 16 décembre 2026, d’Avengers: Doomsday, on vous résume les films et séries à voir absolument pour se préparer, dans notre calendrier de l’Avent dédié. Jour 13, on se retrouve avec Captain America: Brave New World.",
-          "url": "https://www.numerama.com/pop-culture/2399343-en-attendant-avengers-doomsday-on-vous-resume-captain-america-brave-new-world.html",
-          "imageUrl": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2025/02/captain-america-brave-new-world.jpg?resize=1600,900&key=80bed883",
+          "id": "2026-12-14-fc3cd760",
+          "title": "James Bond : Denis Villeneuve s’enflamme pour Robert Pattinson et promet un 007 « libéré de toute pression »",
+          "description": "Alors que Dune 3 sort ce mercredi 16 décembre en France, Denis Villeneuve s’attaque déjà à un autre monument de la pop culture : 007. Dans une interview publiée le dimanche 13 décembre par le journal britannique The Sunday Times, le cinéaste canadien raconte comment il aborde l’après-Daniel Craig et ne cache pas son enthousiasme à l’idée de diriger Robert Pattinson en smoking.",
+          "url": "https://www.numerama.com/pop-culture/2401447-james-bond-denis-villeneuve-senflamme-pour-robert-pattinson-et-promet-un-007-libere-de-toute-pression.html",
+          "imageUrl": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/11/capture-decran-2026-11-16-a-160658.png?resize=1600,900&key=882fb8ad",
           "source": "Numerama",
           "category": "tech",
-          "publishedAt": "2026-12-13T17:00:00.000Z",
-          "fetchedAt": "2026-12-14T04:00:39.592Z"
+          "publishedAt": "2026-12-14T16:12:17.000Z",
+          "fetchedAt": "2026-12-15T04:01:04.475Z"
         },
         {
-          "id": "2026-12-12-9bb24f14",
-          "title": "En attendant Avengers: Doomsday, on vous résume Deadpool & Wolverine",
-          "description": "À l’occasion de la sortie en salle, le 16 décembre 2026, d’Avengers: Doomsday, on vous résume les films et séries à voir absolument pour se préparer, dans notre calendrier de l’Avent dédié. Jour 12, place à Deadpool & Wolverine, l’explosion trash et jouissive qui a officiellement intégré les mutants de la Fox au MCU.",
-          "url": "https://www.numerama.com/pop-culture/2399357-en-attendant-avengers-doomsday-on-vous-resume-deadpool-wolverine.html",
-          "imageUrl": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/07/mv5botcxnznmmzitytk0zc00ymm4lthhytqtotfhyze4yjnkodhmxkeyxkfqcgdeqwpnyw1i-v1-2.jpg?resize=1600,900&key=3dc35d55",
+          "id": "2026-12-14-fe059d9f",
+          "title": "Test de Professeur Layton et le Nouveau Monde à Vapeur : c’est un miracle, il est bien !",
+          "description": "Malgré un début très poussif avec des erreurs de traduction, Professeur Layton et le Nouveau Monde à Vapeur relance avec brio une saga que l’on pensait destinée à ne rester qu’un beau et apaisant souvenir. 13 ans après leur dernière aventure, le Professeur Layton et Luke réussissent de nouveau à nous absorber dans un monde mystérieux. On a déjà hâte de les retrouver !",
+          "url": "https://www.numerama.com/pop-culture/2401079-test-de-professeur-layton-et-le-nouveau-monde-a-vapeur-cest-un-miracle-il-est-bien.html",
+          "imageUrl": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/layton.png?resize=1600,900&key=3be305e2",
           "source": "Numerama",
           "category": "tech",
-          "publishedAt": "2026-12-12T17:00:00.000Z",
-          "fetchedAt": "2026-12-14T04:00:39.592Z"
+          "publishedAt": "2026-12-14T14:22:54.000Z",
+          "fetchedAt": "2026-12-15T04:01:04.475Z"
+        },
+        {
+          "id": "2026-12-14-21963ece",
+          "title": "Cyberattaque des réfrigérateurs de supermarchés : « Une fois détournés, ces équipements peuvent devenir des armes numériques »",
+          "description": "Les fabricants et les responsables politiques doivent garantir la sécurité des objets connectés de leur conception à la régulation du marché, affirme, dans une tribune au « Monde », Thibaud Binétruy, président de l’association InterCERT, spécialisée dans la détection des cyberattaques.",
+          "url": "https://www.lemonde.fr/idees/article/2026/12/14/cyberattaque-des-refrigerateurs-de-supermarches-une-fois-detournes-ces-equipements-peuvent-devenir-des-armes-numeriques_6821532_3232.html",
+          "imageUrl": null,
+          "source": "Le Monde - Pixels",
+          "category": "tech",
+          "publishedAt": "2026-12-14T08:00:06.000Z",
+          "fetchedAt": "2026-12-15T04:01:04.366Z"
+        },
+        {
+          "id": "2026-12-13-6d622afa",
+          "title": "Affaire Nvidia : « Pour gagner la course à l’IA, les Etats-Unis comptent plus sur leur puissance militaire et économique que sur leur supériorité technologique »",
+          "description": "Dans une tribune au « Monde », l’économiste Daniel Gros appelle l’Europe à tirer des leçons géopolitiques de l’affaire de détournement vers la Chine des puces du géant américain et à profiter de sa maîtrise des machines nécessaires à la fabrication des microprocesseurs pour intelligence artificielle.",
+          "url": "https://www.lemonde.fr/idees/article/2026/12/13/affaire-nvidia-pour-gagner-la-course-a-l-ia-les-etats-unis-comptent-plus-sur-leur-puissance-militaire-et-economique-que-sur-leur-superiorite-technologique_6821364_3232.html",
+          "imageUrl": null,
+          "source": "Le Monde - Pixels",
+          "category": "tech",
+          "publishedAt": "2026-12-13T09:00:06.000Z",
+          "fetchedAt": "2026-12-15T04:01:04.366Z"
         }
       ]
     },
     {
-      "id": "cluster-1",
-      "topic": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+      "id": "cluster-3",
+      "topic": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
       "category": "eco",
-      "importance": 7,
+      "importance": 6,
       "articles": [
         {
-          "id": "2026-12-14-99128cf5",
-          "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
-          "description": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
-          "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/40d6/live/30546d40-f75b-11f1-b627-5d0a472f14c5.jpg",
+          "id": "2026-12-14-2bb322f8",
+          "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
+          "description": "The firm says it has \"identified a security incident\" and is contacting affected customers.",
+          "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/de3a/live/095beb40-f7bb-11f1-be2c-e9bf5c9acdce.jpg",
           "source": "BBC Business",
           "category": "eco",
-          "publishedAt": "2026-12-14T03:42:45.000Z",
-          "fetchedAt": "2026-12-14T04:00:42.883Z"
+          "publishedAt": "2026-12-14T17:52:09.000Z",
+          "fetchedAt": "2026-12-15T04:01:08.279Z"
         }
       ]
     }
