@@ -1,209 +1,220 @@
 {
-  "generatedAt": "2026-12-15T04:01:12.384Z",
+  "generatedAt": "2026-12-16T04:00:44.703Z",
   "clusterCount": 5,
   "clusters": [
     {
-      "id": "cluster-1",
-      "topic": "Venezuela : la présidente par intérim Delcy Rodriguez gracie 1 200 personnes, do",
+      "id": "cluster-2",
+      "topic": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
       "category": "geopolitique",
       "importance": 10,
       "articles": [
         {
-          "id": "2026-12-15-92285ae7",
-          "title": "Venezuela : la présidente par intérim Delcy Rodriguez gracie 1 200 personnes, dont des prisonniers politiques",
-          "description": "La liste des personnes graciées n’a pas été communiquée mais des militaires en font partie. Environ 300 sont en prison, les autres sont soumis à des mesures de liberté surveillée.",
-          "url": "https://www.lemonde.fr/international/article/2026/12/15/venezuela-la-presidente-par-interim-delcy-rodriguez-gracie-1-200-personnes-dont-des-prisonniers-politiques_6821698_3210.html",
+          "id": "2026-12-16-751a9a2c",
+          "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+          "description": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
+          "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2c68/live/891c5390-f8da-11f1-8709-8773894d26e4.jpg",
+          "source": "BBC World",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-16T02:34:59.000Z",
+          "fetchedAt": "2026-12-16T04:00:36.394Z"
+        },
+        {
+          "id": "2026-12-16-2186d160",
+          "title": "G20 exposes rifts between Trump and allies on Russia",
+          "description": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+          "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f1e9/live/8b4eb760-f8ef-11f1-a177-cdd300155b36.jpg",
+          "source": "BBC World",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-16T01:44:27.000Z",
+          "fetchedAt": "2026-12-16T04:00:36.394Z"
+        },
+        {
+          "id": "2026-12-16-a7c913b7",
+          "title": "EN DIRECT, guerre en Ukraine : Vladimir Poutine « veut conclure un accord » mais pas Volodymyr Zelensky, selon Donald Trump",
+          "description": "Le président américain a aussi estimé, lors du sommet du G20, que son homologue ukrainien, dont le mandat a expiré en 2024, devrait organiser sans attendre une élection présidentielle. Par ailleurs, sept personnes ont été tuées dans une attaque de missiles balistiques sur Kiev.",
+          "url": "https://www.lemonde.fr/international/live/2026/12/16/en-direct-guerre-en-ukraine-vladimir-poutine-veut-conclure-un-accord-mais-pas-volodymyr-zelensky-selon-donald-trump_6821338_3210.html",
           "imageUrl": null,
           "source": "Le Monde - International",
           "category": "geopolitique",
-          "publishedAt": "2026-12-15T02:36:19.000Z",
-          "fetchedAt": "2026-12-15T04:01:00.935Z"
+          "publishedAt": "2026-12-16T01:30:59.000Z",
+          "fetchedAt": "2026-12-16T04:00:32.748Z"
         },
         {
-          "id": "2026-12-15-402ae536",
-          "title": "Le Venezuela gracie 1 200 personnes, dont des prisonniers politiques",
-          "description": "Près d'un an après la capture de Nicolas Maduro, la présidente par intérim du Venezuela, Delcy Rodriguez, a annoncé lundi la grâce de 1 200 personnes poursuivies ou condamnées pour des actes de violence et de déstabilisation politique.",
-          "url": "https://www.france24.com/fr/am%C3%A9riques/20261215-venezuela-grace-1-200-personnes-prisonniers-politiques-delcy-rodriguez",
-          "imageUrl": "https://s.france24.com/media/display/61398e4c-f82b-11f1-8c5f-85715af6f68d/w:1024/p:16x9/AP26335792620583.jpg",
+          "id": "2026-12-15-256e907a",
+          "title": "Ukraine-Russie : 3 404 militaires libérés dans le plus grand échange de prisonniers",
+          "description": "Kiev et Moscou ont procédé à leur plus important échange de prisonniers depuis le début de la guerre : 3 404 militaires ont retrouvé leur camp, soit 1 702 de chaque côté. Aucun civil ne figure parmi les personnes libérées. Gulliver Cragg, correspondant de France 24, détaille les conditions de cet échange et le profil des militaires concernés.",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261215-ukraine-russie-3-404-militaires-lib%C3%A9r%C3%A9s-dans-le-plus-grand-%C3%A9change-de-prisonniers",
+          "imageUrl": "https://s.france24.com/media/display/0865ce80-f8cf-11f1-b4ba-c96e65c7c051/w:1024/p:16x9/FR-20261215-183851-184332-CS.jpg",
           "source": "France 24",
           "category": "geopolitique",
-          "publishedAt": "2026-12-15T02:05:07.000Z",
-          "fetchedAt": "2026-12-15T04:01:01.017Z"
+          "publishedAt": "2026-12-15T22:06:42.000Z",
+          "fetchedAt": "2026-12-16T04:00:32.673Z"
+        },
+        {
+          "id": "2026-12-15-293c17ad",
+          "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+          "description": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6882/live/9fe87420-f8b0-11f1-a177-cdd300155b36.jpg",
+          "source": "BBC World",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-15T21:32:38.000Z",
+          "fetchedAt": "2026-12-16T04:00:36.394Z"
+        },
+        {
+          "id": "2026-12-15-53c0d857",
+          "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+          "description": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.",
+          "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/aefe/live/e87293d0-f8b8-11f1-a177-cdd300155b36.jpg",
+          "source": "BBC World",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-15T17:42:03.000Z",
+          "fetchedAt": "2026-12-16T04:00:36.394Z"
         }
       ]
     },
     {
-      "id": "cluster-5",
-      "topic": "Etats-Unis : la justice rejette les poursuites contre James Comey, ex-directeur ",
+      "id": "cluster-4",
+      "topic": "Etats-Unis : un agent de la police aux frontières inculpé pour le meurtre d’Alex",
       "category": "geopolitique",
       "importance": 10,
       "articles": [
         {
-          "id": "2026-12-15-f86925a0",
-          "title": "Etats-Unis : la justice rejette les poursuites contre James Comey, ex-directeur du FBI et bête noire de Donald Trump",
-          "description": "Un juge nommé par Donald Trump a estimé que les procureurs n’avaient pas réussi à faire inculper l’ancien fonctionnaire devant un « grand jury » avant l’expiration du délai de dix ans et que l’exécutif ne pouvait pas « sanctionner à sa guise ».",
-          "url": "https://www.lemonde.fr/international/article/2026/12/15/etats-unis-la-justice-rejette-les-poursuites-contre-james-comey-ex-directeur-du-fbi-et-bete-noire-de-donald-trump_6821634_3210.html",
+          "id": "2026-12-16-e1b307f2",
+          "title": "Etats-Unis : un agent de la police aux frontières inculpé pour le meurtre d’Alex Pretti, en janvier, à Minneapolis",
+          "description": "La mort de cet infirmier de 37 ans, qui manifestait contre la répression de l’immigration menée par l’administration Trump dans la plus grande ville du Minnesota, ainsi que celle peu de temps avant d’une autre Américaine, Renee Good, avait indigné le pays.",
+          "url": "https://www.lemonde.fr/international/article/2026/12/16/etats-unis-un-agent-de-la-police-aux-frontieres-inculpe-pour-le-meurtre-d-alex-pretti-en-janvier-a-minneapolis_6822028_3210.html",
           "imageUrl": null,
           "source": "Le Monde - International",
           "category": "geopolitique",
-          "publishedAt": "2026-12-15T01:22:06.000Z",
-          "fetchedAt": "2026-12-15T04:01:00.935Z"
+          "publishedAt": "2026-12-16T02:25:57.000Z",
+          "fetchedAt": "2026-12-16T04:00:32.748Z"
         },
         {
-          "id": "2026-12-14-4900e946",
-          "title": "Aux États-Unis, un juge rejette des poursuites contre l'ex-patron du FBI James Comey",
-          "description": "Un juge américain a rejeté lundi des poursuites contre l'ancien patron du FBI James Comey, bête noire de Donald Trump accusé par le ministère de la Justice d'avoir fait fuiter des informations classées secret défense.",
-          "url": "https://www.france24.com/fr/am%C3%A9riques/20261214-etats-unis-juge-rejette-poursuites-contre-ex-patron-fbi-james-comey",
-          "imageUrl": "https://s.france24.com/media/display/c6932f14-f812-11f1-80a4-a9ed2c28c102/w:1024/p:16x9/AP25268458319853.jpg",
+          "id": "2026-12-15-494fd994",
+          "title": "Au G20, les États-Unis s’opposent à une régulation mondiale de l’intelligence artificielle",
+          "description": "Au deuxième jour du sommet du G20 à Miami, les divergences sur l’intelligence artificielle occupent une place centrale. Donald Trump s’oppose à l’idée d’une régulation mondiale de l’IA, à rebours de plusieurs partenaires qui plaident pour un cadre commun. Quels enjeux économiques et stratégiques derrière ce désaccord ? Analyse avec Isabelle Méjean, économiste, professeure à Sciences Po et conseillère scientifique à l’IfE-CEPII.",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261215-au-g20-les-%C3%A9tats-unis-s-opposent-%C3%A0-une-r%C3%A9gulation-mondiale-de-l-intelligence-artificielle",
+          "imageUrl": "https://s.france24.com/media/display/45be8540-f8cc-11f1-828f-216aed18483f/w:1024/p:16x9/FR-20261215-200407-201116-CS.jpg",
           "source": "France 24",
           "category": "geopolitique",
-          "publishedAt": "2026-12-14T23:10:15.000Z",
-          "fetchedAt": "2026-12-15T04:01:01.017Z"
+          "publishedAt": "2026-12-15T22:02:46.000Z",
+          "fetchedAt": "2026-12-16T04:00:32.673Z"
         },
         {
-          "id": "2026-12-14-2bf85e51",
-          "title": "G20 : Donald Trump peut-il changer les règles du jeu ?",
-          "description": "Les dirigeants des principales puissances économiques mondiales sont réunis à Miami pour deux jours, à l'occasion du G20. Un rendez-vous organisé cette année sous la présidence de Donald Trump dans un contexte de fortes tensions commerciales et géopolitiques. La quasi-totalité des pays membres participe au sommet, à l’exception de l’Afrique du Sud, qui n’a pas été invitée.",
-          "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261214-g20-donald-trump-peut-il-changer-les-r%C3%A8gles-du-jeu",
-          "imageUrl": "https://s.france24.com/media/display/e27f2d5a-f811-11f1-8895-e3cb4e4733e8/w:1024/p:16x9/DL00026470-VOD-00064238-CS2340.jpg",
-          "source": "France 24",
+          "id": "2026-12-15-0fc3a1fa",
+          "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit ",
+          "description": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
+          "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/211b/live/d8a80ed0-f8a9-11f1-94a5-a7bbb50a8a75.jpg",
+          "source": "BBC World",
           "category": "geopolitique",
-          "publishedAt": "2026-12-14T23:06:01.000Z",
-          "fetchedAt": "2026-12-15T04:01:01.017Z"
+          "publishedAt": "2026-12-15T18:22:58.000Z",
+          "fetchedAt": "2026-12-16T04:00:36.394Z"
         },
         {
-          "id": "2026-12-14-48fef8ee",
-          "title": "Les États-Unis, leaders mondiaux incontestés de la pistache",
-          "description": "Malgré une production en forte baisse cette année, la pistache californienne se porte bien, soutenue par des investissements massifs et une demande mondiale qui reste importante.",
-          "url": "https://www.rfi.fr/fr/podcasts/chronique-des-mati%C3%A8res-premi%C3%A8res/20261214-les-%C3%A9tats-unis-leaders-mondiaux-incontest%C3%A9s-de-la-pistache",
-          "imageUrl": "https://s.rfi.fr/media/display/14ad8c56-4e24-11f1-b56c-005056bf30b7/w:1024/p:16x9/AP100329119265.jpg",
-          "source": "RFI",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-14T23:02:12.000Z",
-          "fetchedAt": "2026-12-15T04:01:01.178Z"
-        },
-        {
-          "id": "2026-12-14-fec5f6ef",
-          "title": "Résultats définitifs des midterms 2026 : comment a évolué le contrôle des deux Chambres aux Etats-Unis depuis 1932 ?",
-          "description": "Les résultats définitifs des élections de mi-mandat sont enfin connus, après la victoire républicaine aux deux derniers scrutins, samedi 12 décembre. Revivez en animation les changements de majorité au sein du Sénat et de la Chambre des représentants.",
-          "url": "https://www.lemonde.fr/videos/video/2026/12/14/resultats-definitifs-des-midterms-2026-comment-a-evolue-le-controle-des-deux-chambres-aux-etats-unis-depuis-1932_6821602_1669088.html",
+          "id": "2026-12-15-6f117a13",
+          "title": "Les États-Unis et le Vietnam signent un accord commercial en marge du G20",
+          "description": "Au terme d’une année de négociations, Washington et Hanoi ont concrétisé un accord pour tenter de rééquilibrer leurs échanges commerciaux. Les États-Unis enregistrent un déficit commercial abyssal face au Vietnam, et Donald Trump avait menacé d’imposer des droits de douane de 46 %.",
+          "url": "https://www.courrierinternational.com/article/economie-les-etats-unis-et-le-vietnam-signent-un-accord-commercial-en-marge-du-g20_295749",
           "imageUrl": null,
-          "source": "Le Monde - International",
+          "source": "Courrier International",
           "category": "geopolitique",
-          "publishedAt": "2026-12-14T17:00:14.000Z",
-          "fetchedAt": "2026-12-15T04:01:00.935Z"
+          "publishedAt": "2026-12-15T15:02:58.000Z",
+          "fetchedAt": "2026-12-16T04:00:32.776Z"
         },
         {
-          "id": "2026-12-14-e2db7670",
-          "title": "🔴 En direct : \"La Russie est prête à travailler avec l'Ukraine, les États-Unis et l'Europe\", dit Poutine au G20",
-          "description": "",
-          "url": "https://www.france24.com/fr/am%C3%A9riques/20261214-en-direct-le-sommet-du-g20-s-est-ouvert-%C3%A0-miami-trump-poutine-diplomatie-russie-ukraine",
-          "imageUrl": "https://s.france24.com/media/display/c7278592-f803-11f1-8058-e3cb4e4733e8/w:1280/p:16x9/2026-12-14T210753Z-861277842-RC2W7PAVYQL4-RTRMADP-3-G20-SUMMIT.jpg",
-          "source": "France 24",
+          "id": "2026-12-15-1cad0569",
+          "title": "RDC : la police belge a perquisitionné “une caverne d’Ali Baba” de Félix Tshisekedi à Bruxelles",
+          "description": "Le quotidien belge “La Libre” rapporte une série de perquisitions visant, en Belgique, des résidences de la famille de Félix Tshisekedi, président de la République démocratique du Congo. Les sommes mirobolantes découvertes dans l’une d’entre elles accréditent la dérive d’un régime que la Belgique, ancienne puissance colonisatrice, s’entête à soutenir, regrette le journal.",
+          "url": "https://www.courrierinternational.com/article/justice-rdc-la-police-belge-a-perquisitionne-une-caverne-d-ali-baba-de-felix-tshisekedi-a-bruxelles_295756",
+          "imageUrl": null,
+          "source": "Courrier International",
           "category": "geopolitique",
-          "publishedAt": "2026-12-14T16:59:25.000Z",
-          "fetchedAt": "2026-12-15T04:01:01.017Z"
+          "publishedAt": "2026-12-15T11:48:23.000Z",
+          "fetchedAt": "2026-12-16T04:00:32.776Z"
         }
       ]
     },
     {
       "id": "cluster-6",
-      "topic": "La Corée du Nord veut accélérer son programme nucléaire face aux menaces ennemie",
+      "topic": "Boxe : Imane Khelif réussit son retour sur les rings deux ans après la polémique",
       "category": "geopolitique",
       "importance": 10,
       "articles": [
         {
-          "id": "2026-12-15-4c3a8ad9",
-          "title": "La Corée du Nord veut accélérer son programme nucléaire face aux menaces ennemies",
-          "description": "Dénonçant les pressions de Washington, Séoul et Tokyo, et malgré les sanctions de l’ONU, Pyongyang entend approfondir son développement d’armes nucléaires.",
-          "url": "https://www.lemonde.fr/international/article/2026/12/15/la-coree-du-nord-veut-accelerer-son-programme-nucleaire-face-aux-menaces-ennemies_6821632_3210.html",
-          "imageUrl": null,
-          "source": "Le Monde - International",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-15T00:58:21.000Z",
-          "fetchedAt": "2026-12-15T04:01:00.935Z"
-        },
-        {
-          "id": "2026-12-14-03d46925",
-          "title": "La Corée du Nord veut réviser sa stratégie de défense nucléaire et accélérer son programme",
-          "description": "En réponse à ce qu'elle décrit comme des menaces des États-Unis, de la Corée du Sud et du Japon, la Corée du Nord a annoncé mardi qu'elle comptait réviser sa stratégie de défense nucléaire. La veille, Kim Jong-un a visité une base d'armes nucléaires pour impulser une \"accélération\" du programme nucléaire du pays.",
-          "url": "https://www.france24.com/fr/asie-pacifique/20261214-coree-du-nord-reviser-strategie-defense-nucleaire-accelerer-programme-kim-jong-un",
-          "imageUrl": "https://s.france24.com/media/display/7447d676-f815-11f1-b529-81092073cb3d/w:1024/p:16x9/2026-12-14T221617Z-718244699-RC2BVOA41BZ4-RTRMADP-3-NORTHKOREA-NUCLEAR.jpg",
+          "id": "2026-12-16-8f439086",
+          "title": "Boxe : Imane Khelif réussit son retour sur les rings deux ans après la polémique",
+          "description": "Plus de deux ans après son sacre olympique à Paris, Imane Khelif a réussi son retour à la compétition pour ses débuts professionnels. Une victoire qui ouvre un nouveau chapitre dans sa carrière après une longue période loin des rings et les polémiques qui avaient accompagné son parcours aux JO de Paris 2024. Explications de Sérine Bey.",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-boxe-imane-khelif-r%C3%A9ussit-son-retour-sur-les-rings-deux-ans-apr%C3%A8s-la-pol%C3%A9mique",
+          "imageUrl": "https://s.france24.com/media/display/b8b2756e-f8e7-11f1-a3e5-b345180e84f4/w:1024/p:16x9/FR-20261216-011218-011413-CS.jpg",
           "source": "France 24",
           "category": "geopolitique",
-          "publishedAt": "2026-12-14T23:30:34.000Z",
-          "fetchedAt": "2026-12-15T04:01:01.017Z"
+          "publishedAt": "2026-12-16T01:02:44.000Z",
+          "fetchedAt": "2026-12-16T04:00:32.673Z"
+        },
+        {
+          "id": "2026-12-15-6f458770",
+          "title": "Boxe : deux ans après son titre olympique, l'Algérienne Imane Khelif s'impose à Paris",
+          "description": "Devant un millier de spectateurs à Paris, mardi, la boxeuse algérienne Imane Khelif a battu la Française Elsa Hemat par arrêt de l'arbitre à moins d'une minute de la fin du sixième et dernier round, une décision dénoncée par son adversaire. Imane Khelif n'avait plus combattu depuis son sacre aux JO de Paris 2024, marqués par une campagne de désinformation sur son genre, dont elle affirme vouloir désormais tourner la page.",
+          "url": "https://www.france24.com/fr/sports/20261215-boxe-deux-ans-apr%C3%A8s-son-titre-olympique-l-alg%C3%A9rienne-imane-khelif-s-impose-%C3%A0-paris",
+          "imageUrl": "https://s.france24.com/media/display/81aab34e-f8e0-11f1-a813-dda51d11c6f2/w:1024/p:16x9/35d389ca60733e5b474628caac55bb11a688e841.jpg",
+          "source": "France 24",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-15T23:37:36.000Z",
+          "fetchedAt": "2026-12-16T04:00:32.673Z"
+        },
+        {
+          "id": "2026-12-15-d7010370",
+          "title": "Boxe: l'Algérienne Imane Khe­lif réussit son entrée dans le monde professionnel",
+          "description": "La soi­rée « She's Back » (« Elle est de retour ») a lieu mar­di 15 décembre 2026 à la Mai­son de la Mutua­li­té, à Paris. La boxeuse algérienne Imane Khe­lif, cham­pionne olym­pique des moins de 66 kilos à Paris en 2024, a effectué ses débuts pro­fes­sion­nels face à la Fran­çaise Elsa Hemat. Elle s'est imposée par arrêt de l'arbitre à la sixième reprise.",
+          "url": "https://www.rfi.fr/fr/sports/20261215-boxe-l-alg%C3%A9rienne-imane-khe%C2%ADlif-r%C3%A9ussit-son-entr%C3%A9e-dans-le-monde-professionnel",
+          "imageUrl": "https://s.rfi.fr/media/display/bf4645f0-f8d7-11f1-a3b2-c96e65c7c051/w:1024/p:16x9/BOXE-ALGERIE-IMANE-KHELIF-ELSA-HEMAT.jpg",
+          "source": "RFI",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-15T22:45:52.000Z",
+          "fetchedAt": "2026-12-16T04:00:32.633Z"
         }
       ]
     },
     {
-      "id": "cluster-29",
-      "topic": "James Bond : Denis Villeneuve s’enflamme pour Robert Pattinson et promet un 007 ",
+      "id": "cluster-2",
+      "topic": "FDA approves unproven blood test for multiple cancers; experts wary",
       "category": "tech",
-      "importance": 10,
+      "importance": 7,
       "articles": [
         {
-          "id": "2026-12-14-fc3cd760",
-          "title": "James Bond : Denis Villeneuve s’enflamme pour Robert Pattinson et promet un 007 « libéré de toute pression »",
-          "description": "Alors que Dune 3 sort ce mercredi 16 décembre en France, Denis Villeneuve s’attaque déjà à un autre monument de la pop culture : 007. Dans une interview publiée le dimanche 13 décembre par le journal britannique The Sunday Times, le cinéaste canadien raconte comment il aborde l’après-Daniel Craig et ne cache pas son enthousiasme à l’idée de diriger Robert Pattinson en smoking.",
-          "url": "https://www.numerama.com/pop-culture/2401447-james-bond-denis-villeneuve-senflamme-pour-robert-pattinson-et-promet-un-007-libere-de-toute-pression.html",
-          "imageUrl": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/11/capture-decran-2026-11-16-a-160658.png?resize=1600,900&key=882fb8ad",
-          "source": "Numerama",
+          "id": "2026-12-15-10e5102c",
+          "title": "FDA approves unproven blood test for multiple cancers; experts wary",
+          "description": "The $800 test raises concerns about scary false positives and dangerous false negatives.",
+          "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
+          "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2019/08/GettyImages-129376388-1152x648.jpg",
+          "source": "Ars Technica",
           "category": "tech",
-          "publishedAt": "2026-12-14T16:12:17.000Z",
-          "fetchedAt": "2026-12-15T04:01:04.475Z"
-        },
-        {
-          "id": "2026-12-14-fe059d9f",
-          "title": "Test de Professeur Layton et le Nouveau Monde à Vapeur : c’est un miracle, il est bien !",
-          "description": "Malgré un début très poussif avec des erreurs de traduction, Professeur Layton et le Nouveau Monde à Vapeur relance avec brio une saga que l’on pensait destinée à ne rester qu’un beau et apaisant souvenir. 13 ans après leur dernière aventure, le Professeur Layton et Luke réussissent de nouveau à nous absorber dans un monde mystérieux. On a déjà hâte de les retrouver !",
-          "url": "https://www.numerama.com/pop-culture/2401079-test-de-professeur-layton-et-le-nouveau-monde-a-vapeur-cest-un-miracle-il-est-bien.html",
-          "imageUrl": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/layton.png?resize=1600,900&key=3be305e2",
-          "source": "Numerama",
-          "category": "tech",
-          "publishedAt": "2026-12-14T14:22:54.000Z",
-          "fetchedAt": "2026-12-15T04:01:04.475Z"
-        },
-        {
-          "id": "2026-12-14-21963ece",
-          "title": "Cyberattaque des réfrigérateurs de supermarchés : « Une fois détournés, ces équipements peuvent devenir des armes numériques »",
-          "description": "Les fabricants et les responsables politiques doivent garantir la sécurité des objets connectés de leur conception à la régulation du marché, affirme, dans une tribune au « Monde », Thibaud Binétruy, président de l’association InterCERT, spécialisée dans la détection des cyberattaques.",
-          "url": "https://www.lemonde.fr/idees/article/2026/12/14/cyberattaque-des-refrigerateurs-de-supermarches-une-fois-detournes-ces-equipements-peuvent-devenir-des-armes-numeriques_6821532_3232.html",
-          "imageUrl": null,
-          "source": "Le Monde - Pixels",
-          "category": "tech",
-          "publishedAt": "2026-12-14T08:00:06.000Z",
-          "fetchedAt": "2026-12-15T04:01:04.366Z"
-        },
-        {
-          "id": "2026-12-13-6d622afa",
-          "title": "Affaire Nvidia : « Pour gagner la course à l’IA, les Etats-Unis comptent plus sur leur puissance militaire et économique que sur leur supériorité technologique »",
-          "description": "Dans une tribune au « Monde », l’économiste Daniel Gros appelle l’Europe à tirer des leçons géopolitiques de l’affaire de détournement vers la Chine des puces du géant américain et à profiter de sa maîtrise des machines nécessaires à la fabrication des microprocesseurs pour intelligence artificielle.",
-          "url": "https://www.lemonde.fr/idees/article/2026/12/13/affaire-nvidia-pour-gagner-la-course-a-l-ia-les-etats-unis-comptent-plus-sur-leur-puissance-militaire-et-economique-que-sur-leur-superiorite-technologique_6821364_3232.html",
-          "imageUrl": null,
-          "source": "Le Monde - Pixels",
-          "category": "tech",
-          "publishedAt": "2026-12-13T09:00:06.000Z",
-          "fetchedAt": "2026-12-15T04:01:04.366Z"
+          "publishedAt": "2026-12-15T23:33:33.000Z",
+          "fetchedAt": "2026-12-16T04:00:40.226Z"
         }
       ]
     },
     {
       "id": "cluster-3",
-      "topic": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
+      "topic": "Tesco plans grocery deliveries by drone",
       "category": "eco",
-      "importance": 6,
+      "importance": 7,
       "articles": [
         {
-          "id": "2026-12-14-2bb322f8",
-          "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
-          "description": "The firm says it has \"identified a security incident\" and is contacting affected customers.",
-          "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/de3a/live/095beb40-f7bb-11f1-be2c-e9bf5c9acdce.jpg",
+          "id": "2026-12-16-4c6f6af7",
+          "title": "Tesco plans grocery deliveries by drone",
+          "description": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
+          "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/90c7/live/dc3c7570-f883-11f1-9aef-8f395e25563d.jpg",
           "source": "BBC Business",
           "category": "eco",
-          "publishedAt": "2026-12-14T17:52:09.000Z",
-          "fetchedAt": "2026-12-15T04:01:08.279Z"
+          "publishedAt": "2026-12-16T00:16:03.000Z",
+          "fetchedAt": "2026-12-16T04:00:40.189Z"
         }
       ]
     }
