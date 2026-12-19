@@ -1,176 +1,187 @@
 {
-  "generatedAt": "2026-12-18T04:01:06.821Z",
+  "generatedAt": "2026-12-19T04:00:55.780Z",
   "clusterCount": 5,
   "clusters": [
     {
+      "id": "cluster-2",
+      "topic": "Le dernier chic à Copenhague ? Un simple petit pain au fromage",
+      "category": "geopolitique",
+      "importance": 10,
+      "articles": [
+        {
+          "id": "2026-12-19-65f42f07",
+          "title": "Le dernier chic à Copenhague ? Un simple petit pain au fromage",
+          "description": "Si le Danemark s’illustre par ses restaurants gastronomiques et ses grands chefs, il cultive aussi le plaisir de manger un “bolle med ost”. Une tradition remise au goût du jour par des boulangeries artisanales et devenue depuis “un marqueur identitaire” exhibé dans la rue et sur les réseaux sociaux.",
+          "url": "https://www.courrierinternational.com/article/le-courrier-des-recettes-le-dernier-chic-a-copenhague-un-simple-petit-pain-au-fromage_295882",
+          "imageUrl": null,
+          "source": "Courrier International",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-19T03:33:06.000Z",
+          "fetchedAt": "2026-12-19T04:00:46.426Z"
+        },
+        {
+          "id": "2026-12-19-ae100d0d",
+          "title": "Au Pérou, une coulée de boue fait au moins 21 morts dans un village de montagne",
+          "description": "Une conduite d’eau alimentée par un ruisseau a cédé et a provoqué un glissement de terrain sur des habitations situées sur les pentes d’une montagne, dans l’est du pays.",
+          "url": "https://www.lemonde.fr/international/article/2026/12/19/au-perou-une-coulee-de-boue-fait-au-moins-21-morts_6823117_3210.html",
+          "imageUrl": null,
+          "source": "Le Monde - International",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-19T02:57:30.000Z",
+          "fetchedAt": "2026-12-19T04:00:46.385Z"
+        },
+        {
+          "id": "2026-12-18-f7548084",
+          "title": "États-Unis : Luigi Mangione condamné à 35 ans de prison pour le meurtre d'un patron d'assurance",
+          "description": "Aux États-Unis, Luigi Mangione a été condamné à plus de 35 ans de prison pour le meurtre de Brian Thompson, PDG d'UnitedHealthcare à New York en 2024.",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261218-%C3%A9tats-unis-luigi-mangione-condamn%C3%A9-35-ans-prison-pour-meurtre-patron-assurance",
+          "imageUrl": "https://s.france24.com/media/display/dd7073ca-fb02-11f1-a61c-b345180e84f4/w:1024/p:16x9/AP26344559778486-1.jpg",
+          "source": "France 24",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-18T22:03:33.000Z",
+          "fetchedAt": "2026-12-19T04:00:46.443Z"
+        },
+        {
+          "id": "2026-12-18-e765b832",
+          "title": "Etats-Unis : Luigi Mangione condamné à trente-cinq ans de prison dans l’affaire du meurtre du patron d’UnitedHealthcare, à New York, en 2024",
+          "description": "Le jeune homme de 28 ans a été condamné, vendredi, par une cour fédérale de Manhattan pour la traque criminelle qui l’a conduit à assassiner, en pleine rue, le dirigeant d’une entreprise d’assurance santé américaine, Brian Thompson.",
+          "url": "https://www.lemonde.fr/international/article/2026/12/18/etats-unis-luigi-mangione-condamne-a-trente-cinq-ans-de-prison-dans-l-affaire-du-meurtre-du-patron-d-unitedhealthcare-a-new-york-en-2024_6822898_3210.html",
+          "imageUrl": null,
+          "source": "Le Monde - International",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-18T21:55:26.000Z",
+          "fetchedAt": "2026-12-19T04:00:46.385Z"
+        },
+        {
+          "id": "2026-12-18-2ea7b485",
+          "title": "Des centaines de personnes réunies pour les obsèques du cuisinier chinois tué dans le métro de New York",
+          "description": "Le maire de New York, Zohran Mamdani, dont la réaction a été jugée tardive, s’est exprimé et a rendu hommage au cuisinier chinois.",
+          "url": "https://www.lemonde.fr/international/article/2026/12/18/des-centaines-de-personnes-reunies-pour-les-obseques-du-cuisinier-chinois-tue-dans-le-metro-de-new-york_6822889_3210.html",
+          "imageUrl": null,
+          "source": "Le Monde - International",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-18T20:23:09.000Z",
+          "fetchedAt": "2026-12-19T04:00:46.385Z"
+        },
+        {
+          "id": "2026-12-18-48199f8f",
+          "title": "Liban : le Conseil de sécurité de l’ONU autorise la Finul à continuer certaines missions en 2027",
+          "description": "La Finul pourra continuer à assister l’armée libanaise pour le déminage, soutenir la marine libanaise, informer le Conseil de sécurité sur « les événements majeurs au sud du fleuve Litani », et maintenir des contacts entre les armées libanaise et israélienne pour sécuriser ses déplacements.",
+          "url": "https://www.lemonde.fr/international/article/2026/12/18/liban-le-conseil-de-securite-de-l-onu-autorise-la-finul-a-continuer-certaines-missions-en-2027_6822888_3210.html",
+          "imageUrl": null,
+          "source": "Le Monde - International",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-18T19:53:55.000Z",
+          "fetchedAt": "2026-12-19T04:00:46.385Z"
+        }
+      ]
+    },
+    {
+      "id": "cluster-12",
+      "topic": "L'année bilan du transport de marchandises",
+      "category": "geopolitique",
+      "importance": 10,
+      "articles": [
+        {
+          "id": "2026-12-18-88420966",
+          "title": "L'année bilan du transport de marchandises",
+          "description": "Qui dit fin décembre dit bilan de l'année ! Le transport n'y échappe pas. 2026 aura été marquée par le blocage de routes, la guerre au Proche-Orient et les difficultés dans le détroit d'Ormuz et la mer Rouge. On peut aussi citer la guerre en Ukraine qui continue de bouleverser l'acheminement de matériaux et de marchandises dans le monde. Mais vous allez l'entendre, Yann de Feraudy, président de l'Association européenne de logistique, parle d'une supply chain, un approvisionnement confronté à bien d'autres problèmes.",
+          "url": "https://www.rfi.fr/fr/podcasts/chronique-des-transports/20261218-l-ann%C3%A9e-bilan-du-transport-de-marchandises",
+          "imageUrl": "https://s.rfi.fr/media/display/6cb6be16-109b-11f1-9568-005056bfb2b6/w:1024/p:16x9/AP25177392838856.jpg",
+          "source": "RFI",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-18T23:41:06.000Z",
+          "fetchedAt": "2026-12-19T04:00:48.874Z"
+        },
+        {
+          "id": "2026-12-18-8386323e",
+          "title": "Bilan de l'année 2026 au Café des Sports",
+          "description": "L'année 2026 touche à sa fin. C'est l'occasion pour le \"Café des Sports\" de revenir sur les grands moments qui ont marqué le monde du sport. Une année riche en émotions, en exploits et en rebondissements. Entre une finale de Coupe d'Afrique des nations (CAN) inoubliable, une Coupe du monde hors normes, le doublé européen du PSG et le grand retour de Zinedine Zidane, les sujets ne manqueront pas sur le plateau.",
+          "url": "https://www.france24.com/fr/%C3%A9missions/caf%C3%A9-des-sports/20261218-bilan-de-l-ann%C3%A9e-2026-au-caf%C3%A9-des-sports",
+          "imageUrl": "https://s.france24.com/media/display/1b1f561a-fb2a-11f1-b1d4-93f4f5b28d02/w:1024/p:16x9/capture-f87e89ae.jpg",
+          "source": "France 24",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-18T21:30:23.000Z",
+          "fetchedAt": "2026-12-19T04:00:46.443Z"
+        }
+      ]
+    },
+    {
+      "id": "cluster-25",
+      "topic": "Affaire Epstein : les victimes peuvent désormais poursuivre le ministère de la J",
+      "category": "geopolitique",
+      "importance": 10,
+      "articles": [
+        {
+          "id": "2026-12-18-053410f5",
+          "title": "Affaire Epstein : les victimes peuvent désormais poursuivre le ministère de la Justice",
+          "description": "La loi sur la transparence adoptée jeudi par le Congrès américain permet aux victimes de Jeffrey Epstein de poursuivre le ministère de la Justice en cas d'entrave à la publication du dossier d'enquête. Deux plaintes ont d'ores et déjà été déposées vendredi contre le ministère et le ministre de la Justice en personne, Todd Blanche.",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261218-affaire-epstein-victimes-peuvent-d%C3%A9sormais-poursuivre-minist%C3%A8re-justice-%C3%A9tats-unis",
+          "imageUrl": "https://s.france24.com/media/display/caf4bb38-faef-11f1-981f-93f4f5b28d02/w:1024/p:16x9/AFP-20261217-E2UQ7YU-v1-HighRes-776608724.jpg",
+          "source": "France 24",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-18T21:23:30.000Z",
+          "fetchedAt": "2026-12-19T04:00:46.443Z"
+        },
+        {
+          "id": "2026-12-18-b9feaf22",
+          "title": "Attentat de la basilique de Nice: Brahim Aouissaoui condamné en appel à la perpétuité réelle",
+          "description": "La cour d'assises spéciale d'appel de Paris a confirmé vendredi 18 décembre la peine la plus lourde du Code pénal français contre Brahim Aouissaoui, auteur de l'attaque jihadiste qui avait tué trois personnes dans la basilique Notre-Dame de Nice en 2020. La défense avait plaidé contre une perpétuité réelle qu'elle assimile à une « peine de mort blanche ».",
+          "url": "https://www.rfi.fr/fr/france/20261218-attentat-de-la-basilique-de-nice-brahim-aouissaoui-condamn%C3%A9-en-appel-%C3%A0-la-perp%C3%A9tuit%C3%A9-r%C3%A9elle",
+          "imageUrl": "https://s.rfi.fr/media/display/f6cb8fc8-f29c-11ef-940a-005056a97e36/w:1024/p:16x9/000_36XH4UC-1.jpg",
+          "source": "RFI",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-18T20:01:42.000Z",
+          "fetchedAt": "2026-12-19T04:00:48.874Z"
+        },
+        {
+          "id": "2026-12-18-16e13c3c",
+          "title": "“Grand Theft Auto VI : Original Score” de Justice, la bande-son de l’époque",
+          "description": "Pour produire la musique du jeu vidéo “GTA VI”, Rockstar Games a fait appel au duo français Justice. L’album regroupant toutes les chansons du jeu est sorti ce vendredi 11 décembre, et la presse anglophone y voit un splendide condensé musical de notre époque.",
+          "url": "https://www.courrierinternational.com/article/musique-justice-sort-le-gargantuesque-grand-theft-auto-vi-original-score-la-bande-son-de-l-epoque_296160",
+          "imageUrl": null,
+          "source": "Courrier International",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-18T14:39:38.000Z",
+          "fetchedAt": "2026-12-19T04:00:46.426Z"
+        }
+      ]
+    },
+    {
       "id": "cluster-1",
-      "topic": "Attentat de Sydney : l'enquête pointe un raté de la police et appelle à mieux pr",
-      "category": "geopolitique",
-      "importance": 10,
-      "articles": [
-        {
-          "id": "2026-12-18-b67e9fa7",
-          "title": "Attentat de Sydney : l'enquête pointe un raté de la police et appelle à mieux protéger les juifs",
-          "description": "Un an après l'attentat antisémite qui a fait 16 morts à Bondi Beach, près de Sydney, la commission d'enquête australienne a pointé vendredi un raté de la police locale dans l'octroi d'un permis de port d'armes à l'un des tireurs. Tout en dédouanant les services de renseignement, le rapport alerte sur la persistance de la menace pesant sur la communauté juive.",
-          "url": "https://www.france24.com/fr/asie-pacifique/20261218-australie-attentat-sydney-bondi-beach-enquete-pointe-rate-de-police-appelle-mieux-proteger-juifs-antisemitisme",
-          "imageUrl": "https://s.france24.com/media/display/6fa23b3e-fa90-11f1-8b23-b345180e84f4/w:1024/p:16x9/AP26348042376011.jpg",
-          "source": "France 24",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-18T03:16:21.000Z",
-          "fetchedAt": "2026-12-18T04:00:55.333Z"
-        },
-        {
-          "id": "2026-12-18-dc2dd2d7",
-          "title": "Attentat antisémite de Sydney : un raté dans le port d’armes octroyé à l’un des auteurs, selon l’enquête",
-          "description": "La commission royale fédérale appelle par ailleurs à renforcer la sécurité des institutions juives australiennes et alerte sur la menace persistante visant la population juive.",
-          "url": "https://www.lemonde.fr/international/article/2026/12/18/attentat-antisemite-de-sydney-un-rate-dans-le-port-d-armes-octroye-a-l-un-des-auteurs-selon-l-enquete_6822690_3210.html",
-          "imageUrl": null,
-          "source": "Le Monde - International",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-18T02:38:23.000Z",
-          "fetchedAt": "2026-12-18T04:00:55.285Z"
-        }
-      ]
-    },
-    {
-      "id": "cluster-4",
-      "topic": "Au Québec, le projet d’une troisième semaine de vacances par an fait des vagues",
-      "category": "geopolitique",
-      "importance": 10,
-      "articles": [
-        {
-          "id": "2026-12-18-899c7828",
-          "title": "Au Québec, le projet d’une troisième semaine de vacances par an fait des vagues",
-          "description": "La province canadienne envisage de rendre obligatoire une troisième semaine de congés payés pour les salariés qui, jusqu’ici, n’est obtenue qu’après trois ans d’ancienneté. Mais la réforme se heurte aux réticences du patronat, inquiet de son coût.",
-          "url": "https://www.lemonde.fr/international/article/2026/12/18/au-quebec-le-projet-d-une-troisieme-semaine-de-vacances-par-an-fait-des-vagues_6822688_3210.html",
-          "imageUrl": null,
-          "source": "Le Monde - International",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-18T02:00:11.000Z",
-          "fetchedAt": "2026-12-18T04:00:55.285Z"
-        },
-        {
-          "id": "2026-12-17-d056ca07",
-          "title": "Cameroun: à Eseka, la construction d'un mausolée en l'honneur du leader indépendantiste Ruben Um Nyobe",
-          "description": "Dans la nuit du 18 au 19 décembre 1956, il y a tout juste 70 ans, a lieu une insurrection dans le département de la Sanaga-Maritime, où les populations prennent fait et cause pour le parti L’Union des populations du Cameroun, UPC, favorable à l’indépendance du Cameroun sous tutelle de la France. Ruben Um Nyobe, l’une des figures marquantes de cette séquence, se fait assassiner en septembre 1958. Il est enterré à Eseka, petite localité au centre du pays.",
-          "url": "https://www.rfi.fr/fr/podcasts/reportage-afrique/20261217-cameroun-%C3%A0-eseka-la-construction-d-un-mausol%C3%A9e-en-l-honneur-du-leader-ind%C3%A9pendantiste-ruben-um-nyobe",
-          "imageUrl": "https://s.rfi.fr/media/display/75b8b32a-fa33-11f1-bede-b345180e84f4/w:1024/p:16x9/Cameroun-2.jpg",
-          "source": "RFI",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-17T23:03:36.000Z",
-          "fetchedAt": "2026-12-18T04:00:55.529Z"
-        },
-        {
-          "id": "2026-12-17-86eff46a",
-          "title": "Des milliers de personnes ont manifesté à Tunis pour dénoncer la politique du pouvoir",
-          "description": "En Tunisie, entre 2000 et 3000 personnes ont répondu à l'appel de la centrale syndicale l'UGTT et neuf organisations de la société civile pour commémorer le 16ème anniversaire de la révolution mais aussi exprimer une colère face au manque de dialogue avec les autorités et l'absence de perspectives pour la situation économique du pays. Une démonstration de la rue pacifique qui s'est déroulée sous haute surveillance policière dans le centre-ville de Tunis.",
-          "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261217-des-milliers-de-personnes-ont-manifest%C3%A9-%C3%A0-tunis-pour-d%C3%A9noncer-la-politique-du-pouvoir",
-          "imageUrl": "https://s.france24.com/media/display/f02e7c60-fa61-11f1-b25b-93f4f5b28d02/w:1024/p:16x9/capture-f2872173-1.png",
-          "source": "France 24",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-17T21:45:24.000Z",
-          "fetchedAt": "2026-12-18T04:00:55.333Z"
-        },
-        {
-          "id": "2026-12-17-1ecf875e",
-          "title": "Le Japon s’émeut de la mort d’un militaire lors d’un entraînement aux airs de bizutage",
-          "description": "La police japonaise a annoncé, jeudi 17 décembre, l’interpellation de quatre militaires et d’un ancien membre de la force d’autodéfense terrestre soupçonnés d’avoir tué un officier en septembre lors d’un “entraînement” informel. Un scandale qui ébranle le ministère de la Défense, accusé d’avoir cherché à étouffer l’affaire.",
-          "url": "https://www.courrierinternational.com/article/armee-le-japon-s-emeut-de-la-mort-d-un-militaire-lors-d-un-entrainement-aux-airs-de-bizutage_296162",
-          "imageUrl": null,
-          "source": "Courrier International",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-17T17:13:06.000Z",
-          "fetchedAt": "2026-12-18T04:00:55.545Z"
-        },
-        {
-          "id": "2026-12-17-e97db966",
-          "title": "Nouveaux billets en euros : un design plébiscité par le public, pas imposé par la BCE",
-          "description": "La Banque centrale européenne a dévoilé le 14 décembre le graphisme des futurs billets en euros, sur le thème \"Fleuves et oiseaux\". Des responsables politiques et des internautes lui reprochent d'avoir écarté les grandes figures de la culture européenne, sans toutefois mentionner que le projet retenu résulte d’un large vote en ligne et d’un sondage.",
-          "url": "https://www.france24.com/fr/europe/20261217-nouveaux-billets-en-euros-un-design-pl%C3%A9biscit%C3%A9-par-le-public-pas-impos%C3%A9-par-la-bce",
-          "imageUrl": "https://s.france24.com/media/display/7d4d003c-fa38-11f1-ae7a-b345180e84f4/w:1024/p:16x9/Mod%C3%A8le-1920-x-1080-12-3.png",
-          "source": "France 24",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-17T17:10:14.000Z",
-          "fetchedAt": "2026-12-18T04:00:55.333Z"
-        },
-        {
-          "id": "2026-12-17-4d04823f",
-          "title": "L’Europe se lance dans un programme de vols spatiaux habités : “une nécessité”",
-          "description": "Le 15 décembre, les 23 pays membres de l’Agence spatiale européenne ont voté une résolution pour qu’elle se dote d’un accès indépendant à l’espace. Une manière de ne plus dépendre d’acteurs américains comme Elon Musk.",
-          "url": "https://www.courrierinternational.com/article/souverainete-l-europe-se-lance-dans-un-programme-de-vols-spatiaux-habites-une-necessite_296158",
-          "imageUrl": null,
-          "source": "Courrier International",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-17T16:32:28.000Z",
-          "fetchedAt": "2026-12-18T04:00:55.545Z"
-        }
-      ]
-    },
-    {
-      "id": "cluster-19",
-      "topic": "Nvidia: le secrétaire au Commerce Howard Lutnick renvoie les responsabilités à d",
-      "category": "geopolitique",
-      "importance": 10,
-      "articles": [
-        {
-          "id": "2026-12-17-ea16e9f3",
-          "title": "Nvidia: le secrétaire au Commerce Howard Lutnick renvoie les responsabilités à d'autres, les sénateurs furieux",
-          "description": "Le secrétaire au Commerce Howard Lutnick a renvoyé jeudi 17 décembre à Nvidia ainsi qu'à d'autres membres de son gouvernement les responsabilités du contrôle des exportations de puces vers la Chine, au cœur d'un scandale. Une posture fustigée par plusieurs élus. Une audition qui aura duré plus de trois heures.",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261217-nvidia-le-secr%C3%A9taire-au-commerce-howard-lutnick-renvoie-les-responsabilit%C3%A9s-%C3%A0-d-autres-les-s%C3%A9nateurs-furieux",
-          "imageUrl": "https://s.rfi.fr/media/display/ca51259e-fa69-11f1-aad9-93f4f5b28d02/w:1024/p:16x9/AP26351615500339.jpg",
-          "source": "RFI",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-17T22:36:48.000Z",
-          "fetchedAt": "2026-12-18T04:00:55.529Z"
-        },
-        {
-          "id": "2026-12-17-339bc80d",
-          "title": "Nvidia : au Congrès, le ministre du commerce, Howard Lutnick, se défend de « laxisme »",
-          "description": "A l’ouverture de son audition sur le scandale Nvidia au Congrès, Howard Lutnick s’est défendu d’avoir été « laxiste » en matière de sécurité nationale. Son rôle est central dans ce dossier, car son ministère est chargé de l’application des restrictions aux exportations.",
-          "url": "https://www.lemonde.fr/international/article/2026/12/17/nvidia-au-congres-le-ministre-du-commerce-americain-howard-lutnick-se-defend-de-laxisme_6822592_3210.html",
-          "imageUrl": null,
-          "source": "Le Monde - International",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-17T16:59:27.000Z",
-          "fetchedAt": "2026-12-18T04:00:55.285Z"
-        }
-      ]
-    },
-    {
-      "id": "cluster-4",
-      "topic": "Dreame drops out of CES 2027 amid signs of financial trouble",
+      "topic": "Linux app support fixes one of the Googlebooks’ biggest problems",
       "category": "tech",
       "importance": 7,
       "articles": [
         {
-          "id": "2026-12-17-12dee556",
-          "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
-          "description": "Dreame’s booth at the IFA tech trade show in Berlin, Germany. The company will not appear at the CES tech show in Las Vegas this year. | Photo by Jennifer Pattison Tuohy / The Verge\t\n\nAt CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander aspirations, confirmed it has pulled out of the show, despite publicizing its attendance as recently as last week.\nThe Chinese company's absence has apparently triggered a scramble to reorganize the show floor at the Las Vegas Convention Center's Central Hall, where Dreame had planned to occupy a massive booth.\n\n \"Based on our annual product and marketing plans, we have adjusted our participation plans for CES  …\n\nRead the full story at The Verge.",
-          "url": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
-          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_6183.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "id": "2026-12-18-1169268b",
+          "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+          "description": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option to have multiple Chrome profiles. With yesterday's release of Apps Lab, there's finally a solution to that.\nI'm writing this on the Asus Googlebook 14, using the Linux version of Chrome, complete with my personal and work profiles, all my usual extensions, and the desktop-style new tab page and  …\nRead the full story at The Verge.",
+          "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/asus-googlebook-android-17.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
           "source": "The Verge",
           "category": "tech",
-          "publishedAt": "2026-12-17T23:05:35.000Z",
-          "fetchedAt": "2026-12-18T04:00:59.269Z"
+          "publishedAt": "2026-12-18T23:47:42.000Z",
+          "fetchedAt": "2026-12-19T04:00:49.463Z"
         }
       ]
     },
     {
       "id": "cluster-1",
-      "topic": "Crypto thefts soar past $9bn to new high, researchers say",
+      "topic": "Late Christmas shopping surge 'essential' says retail association",
       "category": "eco",
       "importance": 7,
       "articles": [
         {
-          "id": "2026-12-18-86865182",
-          "title": "Crypto thefts soar past $9bn to new high, researchers say",
-          "description": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
-          "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1bc7/live/62559d30-fa7d-11f1-b074-9b5124c6ac0e.jpg",
+          "id": "2026-12-18-aa4d4459",
+          "title": "Late Christmas shopping surge 'essential' says retail association",
+          "description": "The Scottish Retail Consortium says trading has been hit by the cost of living crisis.",
+          "url": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9501/live/449a53a0-fb0c-11f1-a65e-c357c97eeb8b.jpg",
           "source": "BBC Business",
           "category": "eco",
-          "publishedAt": "2026-12-18T02:13:28.000Z",
-          "fetchedAt": "2026-12-18T04:01:02.817Z"
+          "publishedAt": "2026-12-18T23:01:42.000Z",
+          "fetchedAt": "2026-12-19T04:00:52.471Z"
         }
       ]
     }
