@@ -1,187 +1,297 @@
 {
-  "generatedAt": "2026-12-19T04:00:55.780Z",
+  "generatedAt": "2026-12-20T04:01:26.268Z",
   "clusterCount": 5,
   "clusters": [
     {
-      "id": "cluster-2",
-      "topic": "Le dernier chic à Copenhague ? Un simple petit pain au fromage",
-      "category": "geopolitique",
-      "importance": 10,
-      "articles": [
-        {
-          "id": "2026-12-19-65f42f07",
-          "title": "Le dernier chic à Copenhague ? Un simple petit pain au fromage",
-          "description": "Si le Danemark s’illustre par ses restaurants gastronomiques et ses grands chefs, il cultive aussi le plaisir de manger un “bolle med ost”. Une tradition remise au goût du jour par des boulangeries artisanales et devenue depuis “un marqueur identitaire” exhibé dans la rue et sur les réseaux sociaux.",
-          "url": "https://www.courrierinternational.com/article/le-courrier-des-recettes-le-dernier-chic-a-copenhague-un-simple-petit-pain-au-fromage_295882",
-          "imageUrl": null,
-          "source": "Courrier International",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-19T03:33:06.000Z",
-          "fetchedAt": "2026-12-19T04:00:46.426Z"
-        },
-        {
-          "id": "2026-12-19-ae100d0d",
-          "title": "Au Pérou, une coulée de boue fait au moins 21 morts dans un village de montagne",
-          "description": "Une conduite d’eau alimentée par un ruisseau a cédé et a provoqué un glissement de terrain sur des habitations situées sur les pentes d’une montagne, dans l’est du pays.",
-          "url": "https://www.lemonde.fr/international/article/2026/12/19/au-perou-une-coulee-de-boue-fait-au-moins-21-morts_6823117_3210.html",
-          "imageUrl": null,
-          "source": "Le Monde - International",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-19T02:57:30.000Z",
-          "fetchedAt": "2026-12-19T04:00:46.385Z"
-        },
-        {
-          "id": "2026-12-18-f7548084",
-          "title": "États-Unis : Luigi Mangione condamné à 35 ans de prison pour le meurtre d'un patron d'assurance",
-          "description": "Aux États-Unis, Luigi Mangione a été condamné à plus de 35 ans de prison pour le meurtre de Brian Thompson, PDG d'UnitedHealthcare à New York en 2024.",
-          "url": "https://www.france24.com/fr/am%C3%A9riques/20261218-%C3%A9tats-unis-luigi-mangione-condamn%C3%A9-35-ans-prison-pour-meurtre-patron-assurance",
-          "imageUrl": "https://s.france24.com/media/display/dd7073ca-fb02-11f1-a61c-b345180e84f4/w:1024/p:16x9/AP26344559778486-1.jpg",
-          "source": "France 24",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-18T22:03:33.000Z",
-          "fetchedAt": "2026-12-19T04:00:46.443Z"
-        },
-        {
-          "id": "2026-12-18-e765b832",
-          "title": "Etats-Unis : Luigi Mangione condamné à trente-cinq ans de prison dans l’affaire du meurtre du patron d’UnitedHealthcare, à New York, en 2024",
-          "description": "Le jeune homme de 28 ans a été condamné, vendredi, par une cour fédérale de Manhattan pour la traque criminelle qui l’a conduit à assassiner, en pleine rue, le dirigeant d’une entreprise d’assurance santé américaine, Brian Thompson.",
-          "url": "https://www.lemonde.fr/international/article/2026/12/18/etats-unis-luigi-mangione-condamne-a-trente-cinq-ans-de-prison-dans-l-affaire-du-meurtre-du-patron-d-unitedhealthcare-a-new-york-en-2024_6822898_3210.html",
-          "imageUrl": null,
-          "source": "Le Monde - International",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-18T21:55:26.000Z",
-          "fetchedAt": "2026-12-19T04:00:46.385Z"
-        },
-        {
-          "id": "2026-12-18-2ea7b485",
-          "title": "Des centaines de personnes réunies pour les obsèques du cuisinier chinois tué dans le métro de New York",
-          "description": "Le maire de New York, Zohran Mamdani, dont la réaction a été jugée tardive, s’est exprimé et a rendu hommage au cuisinier chinois.",
-          "url": "https://www.lemonde.fr/international/article/2026/12/18/des-centaines-de-personnes-reunies-pour-les-obseques-du-cuisinier-chinois-tue-dans-le-metro-de-new-york_6822889_3210.html",
-          "imageUrl": null,
-          "source": "Le Monde - International",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-18T20:23:09.000Z",
-          "fetchedAt": "2026-12-19T04:00:46.385Z"
-        },
-        {
-          "id": "2026-12-18-48199f8f",
-          "title": "Liban : le Conseil de sécurité de l’ONU autorise la Finul à continuer certaines missions en 2027",
-          "description": "La Finul pourra continuer à assister l’armée libanaise pour le déminage, soutenir la marine libanaise, informer le Conseil de sécurité sur « les événements majeurs au sud du fleuve Litani », et maintenir des contacts entre les armées libanaise et israélienne pour sécuriser ses déplacements.",
-          "url": "https://www.lemonde.fr/international/article/2026/12/18/liban-le-conseil-de-securite-de-l-onu-autorise-la-finul-a-continuer-certaines-missions-en-2027_6822888_3210.html",
-          "imageUrl": null,
-          "source": "Le Monde - International",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-18T19:53:55.000Z",
-          "fetchedAt": "2026-12-19T04:00:46.385Z"
-        }
-      ]
-    },
-    {
-      "id": "cluster-12",
-      "topic": "L'année bilan du transport de marchandises",
-      "category": "geopolitique",
-      "importance": 10,
-      "articles": [
-        {
-          "id": "2026-12-18-88420966",
-          "title": "L'année bilan du transport de marchandises",
-          "description": "Qui dit fin décembre dit bilan de l'année ! Le transport n'y échappe pas. 2026 aura été marquée par le blocage de routes, la guerre au Proche-Orient et les difficultés dans le détroit d'Ormuz et la mer Rouge. On peut aussi citer la guerre en Ukraine qui continue de bouleverser l'acheminement de matériaux et de marchandises dans le monde. Mais vous allez l'entendre, Yann de Feraudy, président de l'Association européenne de logistique, parle d'une supply chain, un approvisionnement confronté à bien d'autres problèmes.",
-          "url": "https://www.rfi.fr/fr/podcasts/chronique-des-transports/20261218-l-ann%C3%A9e-bilan-du-transport-de-marchandises",
-          "imageUrl": "https://s.rfi.fr/media/display/6cb6be16-109b-11f1-9568-005056bfb2b6/w:1024/p:16x9/AP25177392838856.jpg",
-          "source": "RFI",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-18T23:41:06.000Z",
-          "fetchedAt": "2026-12-19T04:00:48.874Z"
-        },
-        {
-          "id": "2026-12-18-8386323e",
-          "title": "Bilan de l'année 2026 au Café des Sports",
-          "description": "L'année 2026 touche à sa fin. C'est l'occasion pour le \"Café des Sports\" de revenir sur les grands moments qui ont marqué le monde du sport. Une année riche en émotions, en exploits et en rebondissements. Entre une finale de Coupe d'Afrique des nations (CAN) inoubliable, une Coupe du monde hors normes, le doublé européen du PSG et le grand retour de Zinedine Zidane, les sujets ne manqueront pas sur le plateau.",
-          "url": "https://www.france24.com/fr/%C3%A9missions/caf%C3%A9-des-sports/20261218-bilan-de-l-ann%C3%A9e-2026-au-caf%C3%A9-des-sports",
-          "imageUrl": "https://s.france24.com/media/display/1b1f561a-fb2a-11f1-b1d4-93f4f5b28d02/w:1024/p:16x9/capture-f87e89ae.jpg",
-          "source": "France 24",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-18T21:30:23.000Z",
-          "fetchedAt": "2026-12-19T04:00:46.443Z"
-        }
-      ]
-    },
-    {
-      "id": "cluster-25",
-      "topic": "Affaire Epstein : les victimes peuvent désormais poursuivre le ministère de la J",
-      "category": "geopolitique",
-      "importance": 10,
-      "articles": [
-        {
-          "id": "2026-12-18-053410f5",
-          "title": "Affaire Epstein : les victimes peuvent désormais poursuivre le ministère de la Justice",
-          "description": "La loi sur la transparence adoptée jeudi par le Congrès américain permet aux victimes de Jeffrey Epstein de poursuivre le ministère de la Justice en cas d'entrave à la publication du dossier d'enquête. Deux plaintes ont d'ores et déjà été déposées vendredi contre le ministère et le ministre de la Justice en personne, Todd Blanche.",
-          "url": "https://www.france24.com/fr/am%C3%A9riques/20261218-affaire-epstein-victimes-peuvent-d%C3%A9sormais-poursuivre-minist%C3%A8re-justice-%C3%A9tats-unis",
-          "imageUrl": "https://s.france24.com/media/display/caf4bb38-faef-11f1-981f-93f4f5b28d02/w:1024/p:16x9/AFP-20261217-E2UQ7YU-v1-HighRes-776608724.jpg",
-          "source": "France 24",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-18T21:23:30.000Z",
-          "fetchedAt": "2026-12-19T04:00:46.443Z"
-        },
-        {
-          "id": "2026-12-18-b9feaf22",
-          "title": "Attentat de la basilique de Nice: Brahim Aouissaoui condamné en appel à la perpétuité réelle",
-          "description": "La cour d'assises spéciale d'appel de Paris a confirmé vendredi 18 décembre la peine la plus lourde du Code pénal français contre Brahim Aouissaoui, auteur de l'attaque jihadiste qui avait tué trois personnes dans la basilique Notre-Dame de Nice en 2020. La défense avait plaidé contre une perpétuité réelle qu'elle assimile à une « peine de mort blanche ».",
-          "url": "https://www.rfi.fr/fr/france/20261218-attentat-de-la-basilique-de-nice-brahim-aouissaoui-condamn%C3%A9-en-appel-%C3%A0-la-perp%C3%A9tuit%C3%A9-r%C3%A9elle",
-          "imageUrl": "https://s.rfi.fr/media/display/f6cb8fc8-f29c-11ef-940a-005056a97e36/w:1024/p:16x9/000_36XH4UC-1.jpg",
-          "source": "RFI",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-18T20:01:42.000Z",
-          "fetchedAt": "2026-12-19T04:00:48.874Z"
-        },
-        {
-          "id": "2026-12-18-16e13c3c",
-          "title": "“Grand Theft Auto VI : Original Score” de Justice, la bande-son de l’époque",
-          "description": "Pour produire la musique du jeu vidéo “GTA VI”, Rockstar Games a fait appel au duo français Justice. L’album regroupant toutes les chansons du jeu est sorti ce vendredi 11 décembre, et la presse anglophone y voit un splendide condensé musical de notre époque.",
-          "url": "https://www.courrierinternational.com/article/musique-justice-sort-le-gargantuesque-grand-theft-auto-vi-original-score-la-bande-son-de-l-epoque_296160",
-          "imageUrl": null,
-          "source": "Courrier International",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-18T14:39:38.000Z",
-          "fetchedAt": "2026-12-19T04:00:46.426Z"
-        }
-      ]
-    },
-    {
       "id": "cluster-1",
-      "topic": "Linux app support fixes one of the Googlebooks’ biggest problems",
+      "topic": "Chinese premiere of Dune: Part Three cancelled",
+      "category": "geopolitique",
+      "importance": 10,
+      "articles": [
+        {
+          "id": "2026-12-20-9221ae2c",
+          "title": "Chinese premiere of Dune: Part Three cancelled",
+          "description": "Cinemas in several Chinese cities have also pulled advance screenings.",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4952/live/48a17c60-fbae-11f1-9e45-9b61e08bd868.jpg",
+          "source": "BBC World",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-20T03:56:01.000Z",
+          "fetchedAt": "2026-12-20T04:01:19.171Z"
+        },
+        {
+          "id": "2026-12-19-b8f6f5ee",
+          "title": "“Dune. Troisième Partie” : un costume inspiré du dalaï-lama et des avant-premières annulées en Chine",
+          "description": "Les premières projections du troisième volet de l’adaptation par Denis Villeneuve de la saga de Frank Herbert ont été annulées à la dernière minute en Chine, les autorités locales ayant indiqué qu’une “ligne rouge” avait été franchie. Vraisemblablement par la conceptrice des costumes, qui a récemment déclaré que l’une des robes portées par Timothée Chalamet lui avait été inspirée par le chef spirituel tibétain, selon “The Hollywood Reporter”.",
+          "url": "https://www.courrierinternational.com/article/cinema-dune-troisieme-partie-un-costume-inspire-du-dalai-lama-et-des-avant-premieres-annulees-en-chine_296541",
+          "imageUrl": null,
+          "source": "Courrier International",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-19T10:31:39.000Z",
+          "fetchedAt": "2026-12-20T04:01:15.717Z"
+        },
+        {
+          "id": "2026-12-19-1d4a0853",
+          "title": "« Dune. Troisième partie » : l’avant-première officielle annulée en Chine après une polémique sur un costume inspiré du dalaï-lama",
+          "description": "De nombreux cinémas chinois avaient déjà annoncé l’annulation d’avant-premières de la superproduction américaine, dont la sortie est prévue le 31 décembre, au motif que la « ligne rouge » avait été franchie, selon le magazine « The Hollywood Reporter ».",
+          "url": "https://www.lemonde.fr/culture/article/2026/12/19/dune-troisieme-partie-l-avant-premiere-officielle-annulee-en-chine-apres-une-polemique-sur-un-costume-inspire-du-dalai-lama_6823396_3246.html",
+          "imageUrl": null,
+          "source": "Le Monde - International",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-19T08:24:39.000Z",
+          "fetchedAt": "2026-12-20T04:01:15.404Z"
+        },
+        {
+          "id": "2026-12-19-0de6f85f",
+          "title": "«Dune 3» : l'avant-première officielle en Chine annulée après une allusion au dalaï-lama",
+          "description": "Les premières projections en Chine de la superproduction américaine « Dune : Troisième partie » ont été annulées, a annoncé samedi un compte officiel du film, après une polémique rapportée par le média américain The Hollywood Reporter autour d'un costume inspiré du dalaï-lama.",
+          "url": "https://www.rfi.fr/fr/asie-pacifique/20261219-dune-3-l-avant-premi%C3%A8re-officielle-en-chine-annul%C3%A9e-apr%C3%A8s-une-allusion-au-dala%C3%AF-lama",
+          "imageUrl": "https://s.rfi.fr/media/display/9e381710-f7ee-11f1-ae41-bff35957a09a/w:1024/p:16x9/dune-3.jpg",
+          "source": "RFI",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-19T08:06:48.000Z",
+          "fetchedAt": "2026-12-20T04:01:15.452Z"
+        }
+      ]
+    },
+    {
+      "id": "cluster-3",
+      "topic": "Manifestations en France, en Israël, intérim à l’ONU : les informations de la nu",
+      "category": "geopolitique",
+      "importance": 10,
+      "articles": [
+        {
+          "id": "2026-12-20-de0157fb",
+          "title": "Manifestations en France, en Israël, intérim à l’ONU : les informations de la nuit",
+          "description": "Les principales actualités de ces dernières heures vues par la presse internationale.",
+          "url": "https://www.courrierinternational.com/article/pendant-que-vous-dormiez-manifestations-en-france-en-israel-interim-a-l-onu-les-informations-de-la-nuit_296607",
+          "imageUrl": null,
+          "source": "Courrier International",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-20T03:47:15.000Z",
+          "fetchedAt": "2026-12-20T04:01:15.717Z"
+        },
+        {
+          "id": "2026-12-19-154d7e94",
+          "title": "Mobilisation du 19 décembre : à Paris, des centaines de manifestants dans un périmètre encadré",
+          "description": "Alors que les manifestations sont interdites dans plusieurs centres-villes, quelques centaines de personnes se sont rassemblées cours de Vincennes, à Paris, dans un périmètre de sécurité strictement encadré par les forces de l’ordre. Étudiants et manifestants dénoncent notamment la vie chère, les difficultés d’accès au logement, le niveau des bourses et Parcoursup, tandis que la CGT a appelé à ne pas rejoindre le cortège. Sur place, les précisions d’Elena Volochine.",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-mobilisation-du-19-d%C3%A9cembre-%C3%A0-paris-des-centaines-de-manifestants-dans-un-p%C3%A9rim%C3%A8tre-encadr%C3%A9",
+          "imageUrl": "https://s.france24.com/media/display/9d2656fc-fbb8-11f1-91b4-93f4f5b28d02/w:1024/p:16x9/FR-20261219-150118-150341-CS.jpg",
+          "source": "France 24",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-19T14:32:59.000Z",
+          "fetchedAt": "2026-12-20T04:01:15.435Z"
+        },
+        {
+          "id": "2026-12-19-bb862aa2",
+          "title": "Présidentielle 2027 : une bataille encore très ouverte pour l’Élysée",
+          "description": "À l’approche de la présidentielle de 2027, les intentions de vote restent encore très mouvantes et la campagne pourrait profondément rebattre les cartes. Stéphane Zumsteeg, directeur du département Politique et Opinion d’Ipsos BVA, analyse les rapports de force actuels et les intentions de vote au premier tour à travers les résultats des sondages récents.",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-pr%C3%A9sidentielle-2027-une-bataille-encore-tr%C3%A8s-ouverte-pour-l-%C3%A9lys%C3%A9e",
+          "imageUrl": "https://s.france24.com/media/display/988fb728-fbc2-11f1-af89-c96e65c7c051/w:1024/p:16x9/capture-e75313eb.jpg",
+          "source": "France 24",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-19T14:12:12.000Z",
+          "fetchedAt": "2026-12-20T04:01:15.435Z"
+        },
+        {
+          "id": "2026-12-19-35cece2e",
+          "title": "Mobilisation du 19 décembre en France: une journée de manifestations moins suivie face à un important dispositif policier",
+          "description": "Une nouvelle journée de mobilisation contre la vie chère, classée à « haut risque » par les autorités et surnommée le « Noël du peuple », s'est tenue samedi 19 décembre 2026, premier jour des vacances scolaires, à Paris et dans plusieurs grandes villes de France. Sous un dispositif de 70 000 policiers et gendarmes, et alors que les manifestations étaient interdites dans de nombreux centres-villes, 73 000 personnes ont défilé selon le ministère de l'Intérieur, une mobilisation en repli par rapport aux précédents samedis.",
+          "url": "https://www.rfi.fr/fr/france/20261219-ri",
+          "imageUrl": "https://s.rfi.fr/media/display/98be31a0-fbc9-11f1-acc1-93f4f5b28d02/w:1024/p:16x9/AFP-20261219-E2ZR6WP-v1-HighRes-FranceSocialDemo.jpg",
+          "source": "RFI",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-19T09:46:04.000Z",
+          "fetchedAt": "2026-12-20T04:01:15.452Z"
+        },
+        {
+          "id": "2026-12-19-d9f12d87",
+          "title": "Entre la France et Israël, l’amorce d’un dégel diplomatique",
+          "description": "Jean-Noël Barrot, le ministre des affaires étrangères français, est attendu pour une visite de quarante-huit heures dans le pays. Selon les informations du « Monde », Paris n’a pas posé de conditions préalables, notamment sur le dossier palestinien, à la reprise du dialogue avec l’Etat hébreu après l’arrivée au pouvoir du gouvernement Eisenkot.",
+          "url": "https://www.lemonde.fr/international/article/2026/12/19/entre-la-france-et-israel-l-amorce-d-un-degel-diplomatique_6823352_3210.html",
+          "imageUrl": null,
+          "source": "Le Monde - International",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-19T05:00:19.000Z",
+          "fetchedAt": "2026-12-20T04:01:15.404Z"
+        },
+        {
+          "id": "2026-12-19-81059181",
+          "title": "Allemagne, Italie et Liban : les informations de la nuit",
+          "description": "Les principales actualités de ces dernières heures vues par la presse internationale.",
+          "url": "https://www.courrierinternational.com/article/pendant-que-vous-dormiez-allemagne-italie-et-liban-les-informations-de-la-nuit_296510",
+          "imageUrl": null,
+          "source": "Courrier International",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-19T04:55:58.000Z",
+          "fetchedAt": "2026-12-20T04:01:15.717Z"
+        }
+      ]
+    },
+    {
+      "id": "cluster-5",
+      "topic": "En Israël, Benyamin Nétanyahou engage la bataille de la rue contre le gouverneme",
+      "category": "geopolitique",
+      "importance": 10,
+      "articles": [
+        {
+          "id": "2026-12-20-3c83491d",
+          "title": "En Israël, Benyamin Nétanyahou engage la bataille de la rue contre le gouvernement Eisenkot",
+          "description": "Pour le deuxième samedi consécutif, des milliers de manifestants de droite et d’extrême droite ont contesté, à Tel-Aviv, la légitimité d’un exécutif soutenu par des députés arabes, lors d’un rassemblement qui a donné lieu à de violents heurts.",
+          "url": "https://www.lemonde.fr/international/article/2026/12/20/en-israel-benyamin-netanyahou-engage-la-bataille-de-la-rue-contre-le-gouvernement-eisenkot_6823546_3210.html",
+          "imageUrl": null,
+          "source": "Le Monde - International",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-20T01:46:06.000Z",
+          "fetchedAt": "2026-12-20T04:01:15.404Z"
+        },
+        {
+          "id": "2026-12-20-729a4fcd",
+          "title": "Israël: violents heurts à Tel-Aviv lors d'une manifestation pro-Netanyahu contre le gouvernement Eisenkot",
+          "description": "Pour le deuxième samedi consécutif, les partisans de Benyamin Netanyahu ont manifesté à Tel-Aviv contre le nouveau gouvernement de Gadi Eisenkot. Dans un message vidéo, l'ancien Premier ministre a promis de continuer à se « battre » contre un gouvernement dont il conteste la légitimité, en raison du soutien de députés arabes israéliens. Les heurts avec la police, d'une intensité inhabituelle, ont fait 29 blessés parmi les forces de l'ordre, et plus de 20 manifestants ont été interpellés.",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261220-isra%C3%ABl-violents-heurts-%C3%A0-tel-aviv-lors-d-une-manifestation-pro-netanyahu-contre-le-gouvernement-eisenkot",
+          "imageUrl": "https://s.rfi.fr/media/display/3c73e626-fbf9-11f1-9ec9-b345180e84f4/w:1024/p:16x9/2026-12-19T220142Z-1967933403-RC2ABPAQNS74-RTRMADP-3-ISRAEL-PROTESTS.jpg",
+          "source": "RFI",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-20T00:03:42.000Z",
+          "fetchedAt": "2026-12-20T04:01:15.452Z"
+        },
+        {
+          "id": "2026-12-19-8874d497",
+          "title": "Israël : plusieurs milliers de partisans de Benjamin Netanyahu manifestent contre Gadi Eisenkot",
+          "description": "Plusieurs milliers de manifestants ont répondu à l'appel de Benjamin Netanyahu à manifester samedi soir à Tel-Aviv pour contester le gouvernement de Gadi Eisenkot. Les jours précédents, des manifestations du camp de Benjamin Netanyahu ont été marquées par des violences contre la minorité arabe.",
+          "url": "https://www.france24.com/fr/moyen-orient/20261219-isra%C3%ABl-plusieurs-milliers-de-partisans-de-benjamin-netanyahu-manifestent-contre-gadi-eisenkot",
+          "imageUrl": "https://s.france24.com/media/display/8daa9b34-fbef-11f1-8779-c96e65c7c051/w:1024/p:16x9/AP26353628255269.jpg",
+          "source": "France 24",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-19T21:25:11.000Z",
+          "fetchedAt": "2026-12-20T04:01:15.435Z"
+        },
+        {
+          "id": "2026-12-19-80e70cdf",
+          "title": "Israël : violents heurts entre manifestants et policiers à Tel-Aviv lors d’une mobilisation lancée par Benyamin Nétanyahou contre le gouvernement Eisenkot",
+          "description": "Des manifestants ont bloqué, samedi soir, l’un des principaux axes routiers de la métropole. La police a annoncé l’interpellation de plus de vingt personnes et un bilan de vingt-neuf policiers blessés.",
+          "url": "https://www.lemonde.fr/international/article/2026/12/19/israel-des-milliers-de-manifestants-defilent-a-tel-aviv-a-l-appel-de-netanyahou-contre-le-gouvernement-eisenkot_6823447_3210.html",
+          "imageUrl": null,
+          "source": "Le Monde - International",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-19T20:05:37.000Z",
+          "fetchedAt": "2026-12-20T04:01:15.404Z"
+        },
+        {
+          "id": "2026-12-19-0bfe906d",
+          "title": "Le Népal réclame \"des comptes\" à Israël après la mort de quatre Casques bleus népalais en Syrie",
+          "description": "Le chef de la diplomatie népalaise s'est rendu à Damas samedi après la mort de quatre Casques bleus népalais lors d'une frappe israélienne mercredi. Aux côtés de son homologue syrien, il a appelé l'ONU et Israël à établir les responsabilités en ouvrant une \"enquête impartiale et indépendante.\"",
+          "url": "https://www.france24.com/fr/moyen-orient/20261219-le-n%C3%A9pal-r%C3%A9clame-des-comptes-%C3%A0-isra%C3%ABl-apr%C3%A8s-la-mort-de-quatre-casques-bleus-n%C3%A9palais-en-syrie",
+          "imageUrl": "https://s.france24.com/media/display/f2668592-fbdb-11f1-969f-216aed18483f/w:1024/p:16x9/AP26353485941375.jpg",
+          "source": "France 24",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-19T19:07:21.000Z",
+          "fetchedAt": "2026-12-20T04:01:15.435Z"
+        },
+        {
+          "id": "2026-12-19-2ab84cfd",
+          "title": "Gaza : plusieurs morts, dont des enfants, dans de nouvelles frappes israéliennes",
+          "description": "De nouvelles frappes israéliennes sur la bande de Gaza ont fait plusieurs morts, dont des enfants, et de nombreux blessés, alors qu’un cessez-le-feu est censé être en vigueur. En visite vendredi aux abords de Gaza, le nouveau Premier ministre israélien a exclu tout retrait de l’enclave dans un avenir proche. Le Hamas accuse de son côté Israël de ne pas respecter les engagements pris dans le cadre de la trêve. Récit d'Ethan Hajji.",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-gaza-plusieurs-morts-dont-des-enfants-dans-de-nouvelles-frappes-isra%C3%A9liennes",
+          "imageUrl": "https://s.france24.com/media/display/5533b996-fbbf-11f1-898b-b345180e84f4/w:1024/p:16x9/FR-20261219-160418-160621-CS.jpg",
+          "source": "France 24",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-19T15:39:09.000Z",
+          "fetchedAt": "2026-12-20T04:01:15.435Z"
+        }
+      ]
+    },
+    {
+      "id": "cluster-3",
+      "topic": "Des agents IA ratent leur piratage à cause d’un jeu de donjon, des écrans Samsun",
       "category": "tech",
-      "importance": 7,
+      "importance": 10,
       "articles": [
         {
-          "id": "2026-12-18-1169268b",
-          "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
-          "description": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option to have multiple Chrome profiles. With yesterday's release of Apps Lab, there's finally a solution to that.\nI'm writing this on the Asus Googlebook 14, using the Linux version of Chrome, complete with my personal and work profiles, all my usual extensions, and the desktop-style new tab page and  …\nRead the full story at The Verge.",
-          "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
-          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/asus-googlebook-android-17.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-          "source": "The Verge",
+          "id": "2026-12-19-31b2963a",
+          "title": "Des agents IA ratent leur piratage à cause d’un jeu de donjon, des écrans Samsung et LG laissent traîner de quoi intercepter Netflix, Anna’s Archive annonce sa fermeture : on vous raconte la semaine Cyberguerre",
+          "description": "Trois actualités à retenir cette semaine dans le cyberespace, des agents IA offensifs détournés de leur attaque par un jeu de donjon piégé, un chercheur qui a retrouvé grâce à l'IA les clés secrètes de la protection anticopie HDCP dans des centaines de mises à jour d'écrans, et l'une des plus grandes bibliothèques clandestines du web qui a annoncé sa fermeture sans que l'on sache qui a coupé ses serveurs.",
+          "url": "https://www.numerama.com/cyberguerre/2404737-des-agents-ia-ratent-leur-piratage-a-cause-dun-jeu-de-donjon-des-ecrans-samsung-et-lg-laissent-trainer-de-quoi-intercepter-netflix-annas-archive-annonce-sa-fermeture-on-vous-raconte-la-semaine.html",
+          "imageUrl": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/sans-titre-64.png?resize=1600,900&key=bbd983e1",
+          "source": "Numerama",
           "category": "tech",
-          "publishedAt": "2026-12-18T23:47:42.000Z",
-          "fetchedAt": "2026-12-19T04:00:49.463Z"
+          "publishedAt": "2026-12-19T17:00:00.000Z",
+          "fetchedAt": "2026-12-20T04:01:19.095Z"
+        },
+        {
+          "id": "2026-12-19-bed53b7e",
+          "title": "Crise pour la Fiat 500, faillite d’une marque fumeuse et et la production du Tesla Model Y atteint son maximum : le récap Vroom de la semaine",
+          "description": "À la une sur Vroom cette semaine : Stellantis fait face à une demande insuffisante pour la Fiat 500, Faraday Future met la clé sous la porte après des milliards engloutis et Tesla atteint le plafond de son usine de Berlin pour le Model Y.",
+          "url": "https://www.numerama.com/vroom/2404817-crise-pour-la-fiat-500-faillite-dune-marque-fumeuse-et-et-la-production-du-tesla-model-y-atteint-son-maximum-le-recap-vroom-de-la-semaine.html",
+          "imageUrl": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2024/11/fiat500egiorgioarmanicollectors.jpg?resize=1600,900&key=3ae35705",
+          "source": "Numerama",
+          "category": "tech",
+          "publishedAt": "2026-12-19T16:14:00.000Z",
+          "fetchedAt": "2026-12-20T04:01:19.095Z"
+        },
+        {
+          "id": "2026-12-19-a4de08a7",
+          "title": "IA et mathématiques : « Un résultat n’existe vraiment que s’il est adopté par la communauté scientifique »",
+          "description": "L’intelligence artificielle multiplie régulièrement les prouesses de calcul. Or, rappelle le physicien Jean-Philippe Bouchaud dans une tribune au « Monde », la vérité en sciences se construit d’abord par l’engagement et le débat des chercheurs face aux surprises de la nature.",
+          "url": "https://www.lemonde.fr/idees/article/2026/12/19/ia-et-mathematiques-un-resultat-n-existe-vraiment-que-s-il-est-adopte-par-la-communaute-scientifique_6823422_3232.html",
+          "imageUrl": null,
+          "source": "Le Monde - Pixels",
+          "category": "tech",
+          "publishedAt": "2026-12-19T13:00:09.000Z",
+          "fetchedAt": "2026-12-20T04:01:19.192Z"
+        },
+        {
+          "id": "2026-12-19-a8a19992",
+          "title": "« Il est temps que j’écrive quelque chose de compréhensible » : visé par un appel au boycott, le mathématicien d’Anthropic qui a démontré l’hypothèse de Riemann s’excuse",
+          "description": "Accusé de publier des démonstrations mathématiques incompréhensibles, Levent Alpöge a présenté ses excuses le 18 décembre. Le chercheur affirme avoir rencontré d’importantes difficultés avec les garde-fous de l’intelligence artificielle de son propre employeur.",
+          "url": "https://www.numerama.com/sciences/2404869-il-est-temps-que-jecrive-quelque-chose-de-comprehensible-vise-par-un-appel-au-boycott-le-mathematicien-danthropic-qui-a-demontre-lhypothese-de-riemann-s.html",
+          "imageUrl": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/2-26.png?resize=1600,900&key=dd3373e2",
+          "source": "Numerama",
+          "category": "tech",
+          "publishedAt": "2026-12-19T09:47:11.000Z",
+          "fetchedAt": "2026-12-20T04:01:19.095Z"
+        },
+        {
+          "id": "2026-12-18-fe4cbae8",
+          "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+          "description": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+          "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+          "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2200734588-1152x648-1797630075.jpg",
+          "source": "Ars Technica",
+          "category": "tech",
+          "publishedAt": "2026-12-18T21:59:31.000Z",
+          "fetchedAt": "2026-12-20T04:01:22.686Z"
+        },
+        {
+          "id": "2026-12-18-e297fc91",
+          "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
+          "description": "\"Could there be a spot that could do that without putting the population at risk?\"",
+          "url": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
+          "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/NHQ20261217_admin_0003large-1152x648.jpg",
+          "source": "Ars Technica",
+          "category": "tech",
+          "publishedAt": "2026-12-18T12:00:01.000Z",
+          "fetchedAt": "2026-12-20T04:01:22.686Z"
         }
       ]
     },
     {
       "id": "cluster-1",
-      "topic": "Late Christmas shopping surge 'essential' says retail association",
+      "topic": "Toulouse, perpétuellement embouteillée, cherche des voies de sortie",
       "category": "eco",
-      "importance": 7,
+      "importance": 5,
       "articles": [
         {
-          "id": "2026-12-18-aa4d4459",
-          "title": "Late Christmas shopping surge 'essential' says retail association",
-          "description": "The Scottish Retail Consortium says trading has been hit by the cost of living crisis.",
-          "url": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9501/live/449a53a0-fb0c-11f1-a65e-c357c97eeb8b.jpg",
-          "source": "BBC Business",
+          "id": "2026-12-19-80ae7a37",
+          "title": "Toulouse, perpétuellement embouteillée, cherche des voies de sortie",
+          "description": "Avec la constante hausse de sa population, la ville doit accélérer la diversification de ses modes de transport pour diminuer la place de la voiture.",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/19/toulouse-perpetuellement-embouteillee-cherche-des-voies-de-sortie_6823426_3234.html",
+          "imageUrl": null,
+          "source": "Le Monde - Économie",
           "category": "eco",
-          "publishedAt": "2026-12-18T23:01:42.000Z",
-          "fetchedAt": "2026-12-19T04:00:52.471Z"
+          "publishedAt": "2026-12-19T13:00:29.000Z",
+          "fetchedAt": "2026-12-20T04:01:22.651Z"
         }
       ]
     }
