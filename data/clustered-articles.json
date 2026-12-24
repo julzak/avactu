@@ -1,187 +1,253 @@
 {
-  "generatedAt": "2026-12-23T04:01:22.309Z",
+  "generatedAt": "2026-12-24T04:01:16.845Z",
   "clusterCount": 5,
   "clusters": [
     {
       "id": "cluster-1",
-      "topic": "Expulsée vers le Ghana par l'ICE, une femme d'origine guinéenne bientôt de retou",
+      "topic": "Chine: une explosion dans une usine chimique entraîne l'évacuation de plusieurs ",
       "category": "geopolitique",
       "importance": 10,
       "articles": [
         {
-          "id": "2026-12-23-5fb97484",
-          "title": "Expulsée vers le Ghana par l'ICE, une femme d'origine guinéenne bientôt de retour aux États-Unis",
-          "description": "Aux États-Unis, une femme d'origine guinéenne expulsée vers le Ghana par la police de l'immigration américaine (ICE) est sur le point de rentrer chez elle. I.D., désignée par ses initiales dans les documents judiciaires, est mère de trois enfants. Arrêtée en septembre dernier, puis expulsée vers un pays où elle n'avait jamais mis les pieds, elle doit être rapatriée aux États-Unis avant Noël, sur décision d'un juge fédéral du Colorado, qui a jugé son arrestation illégale.",
-          "url": "https://www.rfi.fr/fr/afrique/20261223-%C3%A9tats-unis-la-justice-ordonne-le-retour-d-une-guin%C3%A9enne-expuls%C3%A9e-vers-le-ghana-par-l-ice",
-          "imageUrl": "https://s.rfi.fr/media/display/a2ceef18-8d1b-11f0-ae26-005056a97e36/w:1024/p:16x9/2025-09-08T203609Z-1150333190-RC2VNGANJYEE-RTRMADP-3-USA-TRUMP-CHICAGO.jpg",
+          "id": "2026-12-24-2213efb5",
+          "title": "Chine: une explosion dans une usine chimique entraîne l'évacuation de plusieurs localités",
+          "description": "Au moins cinq personnes sont portées disparues, jeudi 24 décembre, après une explosion dans une usine chimique dans le nord de la Chine, qui a provoqué un « important incendie », a indiqué un média d’État, révisant un bilan précédent faisant état de deux morts. Plus d’un millier de riverains ont été évacués par précaution.",
+          "url": "https://www.rfi.fr/fr/asie-pacifique/20261224-chine-une-explosion-dans-une-usine-chimique-entra%C3%AEne-l-%C3%A9vacuation-de-plusieurs-localit%C3%A9s",
+          "imageUrl": "https://s.rfi.fr/media/display/0d48966e-ff49-11f1-81fc-b345180e84f4/w:1024/p:16x9/AFP-20261224-XxjpbeE000023-20261224-PEPFN0A001-v1-MidRes-SpotnewsChinaShanxiChe.jpg",
           "source": "RFI",
           "category": "geopolitique",
-          "publishedAt": "2026-12-23T03:40:03.000Z",
-          "fetchedAt": "2026-12-23T04:01:11.673Z"
+          "publishedAt": "2026-12-24T03:43:05.000Z",
+          "fetchedAt": "2026-12-24T04:01:09.202Z"
         },
         {
-          "id": "2026-12-23-855c6428",
-          "title": "Les États-Unis annoncent mener des exercices militaires près de Cuba",
-          "description": "Les forces américaines ont annoncé mardi avoir lancé des manœuvres militaires dans les Caraïbes, y compris près de la base de Guantanamo. Ce nouveau coup de pression intervient alors que les spéculations sur une possible intervention militaire contre Cuba se multiplient.",
-          "url": "https://www.france24.com/fr/am%C3%A9riques/20261223-etats-unis-exercices-militaires-cuba-donald-trump-miguel-diaz-canel-intervention",
-          "imageUrl": "https://s.france24.com/media/display/438e3526-fe72-11f1-a31a-dda51d11c6f2/w:1024/p:16x9/AP26301648763243.jpg",
-          "source": "France 24",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-23T01:45:32.000Z",
-          "fetchedAt": "2026-12-23T04:01:11.625Z"
-        },
-        {
-          "id": "2026-12-23-18b09a03",
-          "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-          "description": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-          "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
-          "source": "BBC World",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-23T01:08:35.000Z",
-          "fetchedAt": "2026-12-23T04:01:15.044Z"
-        },
-        {
-          "id": "2026-12-22-d5a2f44f",
-          "title": "Pourquoi le scandale Nvidia fait-il trembler les États-Unis dans la course à l'IA ?",
-          "description": "En novembre, la révélation de la relation extraconjugale entre Jensen Huang, PDG de Nvidia, et Alice Huang prend une tournure géopolitique. La cheffe d'entreprise est, en effet, soupçonnée de travailler pour les renseignements chinois. Convoqué devant le Congrès américain, le patron de Nvidia est alors accusé d'avoir mis en péril la sécurité nationale des États-Unis. Retour sur ce scandale et son impact dans la course à l'IA.",
-          "url": "https://www.france24.com/fr/%C3%A9co-tech/20261222-pourquoi-scandale-nvidia-trump-huang-fait-trembler-%C3%A9tats-unis-course-ia",
-          "imageUrl": "https://s.france24.com/media/display/b04a88da-fe32-11f1-b86a-b345180e84f4/w:1024/p:16x9/nimia-vierge.png",
-          "source": "France 24",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-22T19:17:13.000Z",
-          "fetchedAt": "2026-12-23T04:01:11.625Z"
-        },
-        {
-          "id": "2026-12-22-b92e4449",
-          "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
-          "description": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
-          "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0379/live/7e70a9b0-fe1f-11f1-8a12-ff4890b186c7.jpg",
-          "source": "BBC World",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-22T18:05:19.000Z",
-          "fetchedAt": "2026-12-23T04:01:15.044Z"
-        },
-        {
-          "id": "2026-12-22-c5ac932c",
-          "title": "États-Unis : Le Congrès adopte des restrictions à l'exportation de puces",
-          "description": "Le Congrès américain a adopté un projet de loi phare pour restreindre les exportations de puces informatiques, un texte critiqué par des alliés européens et surtout par Pékin, accentuant le risque de reprise du conflit commercial entre les deux puissances. De son côté, l'Union européenne a dit mardi envisager de prendre toutes les mesures qui s'avéreraient \"nécessaires\" pour protéger ses intérêts après cette décision.",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-%C3%A9tats-unis-le-congr%C3%A8s-adopte-des-restrictions-%C3%A0-l-exportation-de-puces",
-          "imageUrl": "https://s.france24.com/media/display/2cda180c-fe24-11f1-bdc4-dda51d11c6f2/w:1024/p:16x9/FR-20261222-170235-170415-CS.jpg",
-          "source": "France 24",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-22T16:41:07.000Z",
-          "fetchedAt": "2026-12-23T04:01:11.625Z"
-        }
-      ]
-    },
-    {
-      "id": "cluster-13",
-      "topic": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-      "category": "geopolitique",
-      "importance": 10,
-      "articles": [
-        {
-          "id": "2026-12-22-673edea9",
-          "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-          "description": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-          "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f5dd/live/54464450-fe61-11f1-b462-6bbda1ac84cb.jpg",
-          "source": "BBC World",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-22T22:17:03.000Z",
-          "fetchedAt": "2026-12-23T04:01:15.044Z"
-        },
-        {
-          "id": "2026-12-22-a989c3b0",
-          "title": "Gadi Eisenkot face à Donald Trump: reconstruire la relation spéciale entre Israël et Washington",
-          "description": "Moins de deux semaines après sa prestation de serment, le nouveau Premier ministre israélien de centre droit, Gadi Eisenkot, se rend aux États-Unis. Dans la villa de Donald Trump ​de Mar-a-Lago, en Floride, il tentera ce mardi 22 décembre de tourner la page de l'ère Benyamin Netanyahu et de préserver la relation stratégique entre Tel Aviv et Washington, fragilisée par les tensions politiques et les conflits au Moyen-Orient.",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261222-gadi-eisenkot-face-%C3%A0-donald-trump-reconstruire-la-relation-sp%C3%A9ciale-entre-isra%C3%ABl-et-washington",
-          "imageUrl": "https://s.rfi.fr/media/display/8cd39cfe-fde5-11f1-b65f-dda51d11c6f2/w:1024/p:16x9/AP26354287865350.jpg",
+          "id": "2026-12-24-95a6cf8e",
+          "title": "Chine: un rapport dénonce le transfert forcé de centaines de milliers d'agriculteurs tibétains",
+          "description": "En Chine, un nouveau rapport met en lumière les risques de travail forcé qu’encourent les paysans du Tibet. Après avoir révélé l’ampleur des camps d’internement des Ouïghours et de la politique chinoise de répression dans le Xinjiang, l’anthropologue allemand Adrian Zenz publie cette fois ses recherches sur un système de transfert de main-d’œuvre dans la région autonome du Tibet. Selon ce rapport, plus de 600 000 travailleurs seraient concernés chaque année.",
+          "url": "https://www.rfi.fr/fr/asie-pacifique/20261224-chine-un-rapport-d%C3%A9nonce-le-transfert-forc%C3%A9-de-centaines-de-milliers-d-agriculteurs-tib%C3%A9tains",
+          "imageUrl": "https://s.rfi.fr/media/display/f39240a0-ff46-11f1-9c90-216aed18483f/w:1024/p:16x9/AFP-20221208-XxjpbeE007053-20221208-PEPFN0A001-v1-MidRes-ChinaTibetCookwareCn.jpg",
           "source": "RFI",
           "category": "geopolitique",
-          "publishedAt": "2026-12-22T09:13:42.000Z",
-          "fetchedAt": "2026-12-23T04:01:11.673Z"
-        }
-      ]
-    },
-    {
-      "id": "cluster-19",
-      "topic": "Pourquoi les Indiens, si accueillants avec leurs invités, sont-ils si malpolis d",
-      "category": "geopolitique",
-      "importance": 10,
-      "articles": [
-        {
-          "id": "2026-12-22-dc9f45ed",
-          "title": "Pourquoi les Indiens, si accueillants avec leurs invités, sont-ils si malpolis dans l’espace public ?",
-          "description": "Dans les salles d’attente, en faisant la queue, ou simplement dans la rue, les Indiens peuvent paraître extrêmement rudes envers leur prochain. Ce n’est pas un manque de politesse, explique cet article du site “Scroll.in”. Mais simplement une autre façon de l’envisager. Explications.",
-          "url": "https://www.courrierinternational.com/article/billet-pourquoi-les-indiens-si-accueillants-avec-leurs-invites-sont-ils-si-malpolis-dans-l-espace-public_245321_1",
-          "imageUrl": null,
-          "source": "Courrier International",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-22T20:12:04.000Z",
-          "fetchedAt": "2026-12-23T04:01:11.595Z"
+          "publishedAt": "2026-12-24T03:39:56.000Z",
+          "fetchedAt": "2026-12-24T04:01:09.202Z"
         },
         {
-          "id": "2026-12-21-5c275c6e",
-          "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
-          "description": "Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.",
-          "url": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b191/live/21fbdad0-fd0a-11f1-83aa-1be806eb3ef7.jpg",
-          "source": "BBC World",
+          "id": "2026-12-24-33768ae6",
+          "title": "Burkina Faso: un troisième sommet de l'AES entre renforcement de la coopération et bronca pour l'Europe",
+          "description": "Le troisième sommet de l'Alliance des États du Sahel (AES) s'est tenu mercredi 23 décembre à Ouagadougou en présence des trois chefs de junte du Mali, du Burkina Faso et du Niger. Un rendez-vous axé sur le renforcement de la coopération entre les membres, marqué par la bronca provoquée par deux projets de coopération portés par neuf pays membres de l'Union européenne, sans la France, avec des pays du Sahel.",
+          "url": "https://www.rfi.fr/fr/afrique/20261224-burkina-faso-un-troisi%C3%A8me-sommet-de-l-aes-entre-renforcement-de-la-coop%C3%A9ration-et-bronca-pour-l-europe",
+          "imageUrl": "https://s.rfi.fr/media/display/3b1c3ea8-ff2e-11f1-9955-b345180e84f4/w:1024/p:16x9/2026-12-23T225922Z-1586048049-RC2YDPAWXVR2-RTRMADP-3-SAHEL-DIPLOMACY.jpg",
+          "source": "RFI",
           "category": "geopolitique",
-          "publishedAt": "2026-12-21T06:24:40.000Z",
-          "fetchedAt": "2026-12-23T04:01:15.044Z"
+          "publishedAt": "2026-12-24T00:24:15.000Z",
+          "fetchedAt": "2026-12-24T04:01:09.202Z"
+        },
+        {
+          "id": "2026-12-23-8aa749ab",
+          "title": "Droits de douane : la Chine et les États-Unis prolongent leur trêve commerciale jusqu'au 10 juillet",
+          "description": "Afin d'\"éviter des interruptions évitables\" à l'économie, les États-Unis et la Chine vont prolonger jusqu'au 10 juillet la trêve sur les droits de douane qu'ils s'appliquent réciproquement, a annoncé mercredi le secrétaire américain au Trésor. Malgré tout, les tensions persistent en raison de l'adoption par le Congrès américain de textes sur les exportations de puces et les importations de voitures chinoises.",
+          "url": "https://www.france24.com/fr/%C3%A9co-tech/20261223-droits-de-douane-la-chine-et-les-%C3%A9tats-unis-prolongent-leur-tr%C3%AAve-commerciale-jusqu-au-10-juillet",
+          "imageUrl": "https://s.france24.com/media/display/3bacbca6-f8a5-11f1-a766-216aed18483f/w:1024/p:16x9/2026-12-15T161646Z-1750875999-RC2G8PARTI52-RTRMADP-3-G20-SUMMIT.jpg",
+          "source": "France 24",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-23T22:07:51.000Z",
+          "fetchedAt": "2026-12-24T04:01:08.943Z"
+        },
+        {
+          "id": "2026-12-23-af07c3d0",
+          "title": "Droits de douane: les États-Unis et la Chine prolongent leur trêve commerciale jusqu'en juillet 2027",
+          "description": "Les États-Unis et la Chine vont prolonger jusqu'au 10 juillet 2027 la trêve concernant les droits de douane qu'ils s'appliquent réciproquement, a annoncé mercredi 23 décembre sur le réseau social X le secrétaire américain au Trésor, Scott Bessent. Les deux premières puissances économiques mondiales s'étaient entendues pour suspendre un certain nombre de surtaxes après une brève guerre commerciale entre les deux pays qui avait fait s'envoler les droits de douane respectifs au-delà de 100%.",
+          "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261223-droits-de-douane-les-%C3%A9tats-unis-et-la-chine-prolongent-leur-tr%C3%AAve-commerciale-jusqu-en-juillet-2027",
+          "imageUrl": "https://s.rfi.fr/media/display/a3c877cc-e80f-11f1-b2ba-81da3ab2acbb/w:1024/p:16x9/2026-11-21T082258Z-620254143-RC29QOA463HN-RTRMADP-3-APEC-SUMMIT-USA-CHINA.jpg",
+          "source": "RFI",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-23T21:13:04.000Z",
+          "fetchedAt": "2026-12-24T04:01:09.202Z"
+        },
+        {
+          "id": "2026-12-23-ccb29ec1",
+          "title": "TCHAD : la protection des enfants reste un défi majeur",
+          "description": "🇹🇩 Au Tchad, de nombreux enfants victimes de violences peinent à obtenir justice. Le Réseau international des femmes avocates tire la sonnette d’alarme. Après une enquête dans quatre villes, il interpelle les autorités.",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-tchad-la-protection-des-enfants-reste-un-d%C3%A9fi-majeur",
+          "imageUrl": "https://s.france24.com/media/display/fd2c5a14-ff01-11f1-9646-b345180e84f4/w:1024/p:16x9/Couv-TCHAD-Protection-enfants.jpg",
+          "source": "France 24",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-23T19:03:36.000Z",
+          "fetchedAt": "2026-12-24T04:01:08.943Z"
         }
       ]
     },
     {
       "id": "cluster-10",
-      "topic": "Live-action Legend of Zelda gets first trailer",
-      "category": "tech",
+      "topic": "EN DIRECT, guerre en Ukraine : début de la trêve de Noël entre Moscou et Kiev",
+      "category": "geopolitique",
       "importance": 10,
       "articles": [
         {
-          "id": "2026-12-22-7aa50cd8",
-          "title": "Live-action Legend of Zelda gets first trailer",
-          "description": "\"The world as we know it is changing. A great evil rises from the deep. Soon all that we know will be lost.\"",
-          "url": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
-          "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/zeldaTOP-1152x648-1797955688.jpg",
-          "source": "Ars Technica",
-          "category": "tech",
-          "publishedAt": "2026-12-22T19:30:18.000Z",
-          "fetchedAt": "2026-12-23T04:01:18.717Z"
+          "id": "2026-12-23-5cc86dbb",
+          "title": "EN DIRECT, guerre en Ukraine : début de la trêve de Noël entre Moscou et Kiev",
+          "description": "Le court cessez-le-feu attendu du 24 au 26 décembre est le premier à entrer en vigueur parmi les trois qui ont été convenus entre Moscou, Kiev et Washington pour les fêtes de fin d’année. « L’Ukraine est prête à assurer de son côté tout ce qui est nécessaire pour que le silence règne », a assuré M. Zelensky, précisant que Kiev répondrait de manière symétrique à toute violation russe.",
+          "url": "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-debut-de-la-treve-de-noel-entre-moscou-et-kiev_6823647_3210.html",
+          "imageUrl": null,
+          "source": "Le Monde - International",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-23T23:50:19.000Z",
+          "fetchedAt": "2026-12-24T04:01:08.863Z"
         },
         {
-          "id": "2026-12-22-e88e12d0",
-          "title": "Hyrule comes to life in the first Legend of Zelda movie trailer",
-          "description": "Nintendo is capping off The Legend of Zelda's 40th anniversary in a big way: Today, the company released the very first trailer for the upcoming live-action film. The trailer included sweeping looks at the realm of Hyrule and plenty of action, as well a number of familiar Zelda elements like the Triforce, Gorons, and the iconic music. Unfortunately, Link did not speak, so we still don't know what his voice sounds like.\nThe Zelda movie was first announced in 2023, and since then Nintendo has been relatively quiet in terms of details. We know that Bo Bragason and Benjamin Evan Ainsworth have been cast as the main duo of Princess Zelda and Lin …\nRead the full story at The Verge.",
-          "url": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
-          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/G59oahJWkAAai0d.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-          "source": "The Verge",
-          "category": "tech",
-          "publishedAt": "2026-12-22T14:09:36.000Z",
-          "fetchedAt": "2026-12-23T04:01:14.958Z"
+          "id": "2026-12-23-da2db247",
+          "title": "Ukraine : après une journée de frappes russes massives, la trêve de Noël a commencé",
+          "description": "La Russie et l'Ukraine ont entamé mercredi soir le premier de trois cessez-le-feu de 48 heures prévus pendant les fêtes de fin d'année, après des frappes russes qui ont fait au moins douze morts et privé 330 000 foyers d'électricité à Kiev. Le Kremlin menace d'une réplique \"massive et immédiate\" en cas de rupture de la trêve, tandis que Volodymyr Zelensky promet de \"répondre par la pareille\".",
+          "url": "https://www.france24.com/fr/europe/20261223-ukraine-russie-debut-treve-noel-frappes-russes-massives-poutine-zelensky",
+          "imageUrl": "https://s.france24.com/media/display/632d86fc-ff21-11f1-ab8a-93f4f5b28d02/w:1024/p:16x9/AP26357591865393.jpg",
+          "source": "France 24",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-23T22:42:56.000Z",
+          "fetchedAt": "2026-12-24T04:01:08.943Z"
+        },
+        {
+          "id": "2026-12-23-5600293d",
+          "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches ",
+          "description": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg",
+          "source": "BBC World",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-23T18:43:15.000Z",
+          "fetchedAt": "2026-12-24T04:01:11.105Z"
+        },
+        {
+          "id": "2026-12-23-1a66359c",
+          "title": "La Russie renforce sa présence à Mochtchny, île stratégique du golfe de Finlande",
+          "description": "Dans un contexte de tension aiguë entre Moscou et les pays membres de l’Otan, la Russie est en train de remilitariser une île du golfe de Finlande, informent les médias régionaux. Elle y déploie d’“importances infrastructures”.",
+          "url": "https://www.courrierinternational.com/article/geopolitique-la-russie-renforce-sa-presence-a-mochtchny-ile-strategique-du-golfe-de-finlande_297698",
+          "imageUrl": null,
+          "source": "Courrier International",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-23T16:19:04.000Z",
+          "fetchedAt": "2026-12-24T04:01:08.911Z"
+        },
+        {
+          "id": "2026-12-23-f9204df8",
+          "title": "La Russie pilonne l'Ukraine juste avant la trêve de Noël",
+          "description": "La Russie a ​poursuivi mercredi 23 décembre ses tirs de missiles et de drones contre l’Ukraine après une nuit d’intenses bombardements, faisant au moins 19 morts et des dizaines de ​blessés, quelques heures seulement avant l’entrée en vigueur programmée d’une trêve de Noël. L'analyse de notre chroniqueur international, Antoine Mariotti.",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-la-russie-pilonne-l-ukraine-juste-avant-la-tr%C3%AAve-de-no%C3%ABl",
+          "imageUrl": "https://s.france24.com/media/display/9107e85e-fee7-11f1-bd58-216aed18483f/w:1024/p:16x9/FR-20261223-160307-160618-CS.jpg",
+          "source": "France 24",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-23T15:55:46.000Z",
+          "fetchedAt": "2026-12-24T04:01:08.943Z"
+        },
+        {
+          "id": "2026-12-23-8100bf1f",
+          "title": "Kiev : des Ukrainiens se réfugient dans le métro à quelques heures de la trêve de Noël",
+          "description": "La Russie a tiré plusieurs vagues de missiles sur l'Ukraine au cours de la nuit et dans la journée de mercredi 23 décembre, faisant au moins six morts à Kiev et y provoquant des coupures de courant, à quelques heures de l'entrée en vigueur d'un cessez-le-feu à l'occasion de Noël. \"Vous voyez bien ce que le cessez-le-feu nous a apporté : des missiles et des drones\", déplore Olena qui s'est réfugiée dans le métro de Kiev après de nouvelles alertes.",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-kiev-des-ukrainiens-se-r%C3%A9fugient-dans-le-m%C3%A9tro-%C3%A0-quelques-heures-de-la-tr%C3%AAve-de-no%C3%ABl",
+          "imageUrl": "https://s.france24.com/media/display/0e7c1784-fee7-11f1-ac55-216aed18483f/w:1024/p:16x9/FR-20261223-160119-160306-CS.jpg",
+          "source": "France 24",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-23T15:52:12.000Z",
+          "fetchedAt": "2026-12-24T04:01:08.943Z"
         }
       ]
     },
     {
-      "id": "cluster-4",
-      "topic": "Why TV prices are beating inflation",
-      "category": "eco",
-      "importance": 7,
+      "id": "cluster-17",
+      "topic": "Catherine Pollard, officiellement nommée secrétaire générale par intérim de l'ON",
+      "category": "geopolitique",
+      "importance": 10,
       "articles": [
         {
-          "id": "2026-12-23-024544b0",
-          "title": "Why TV prices are beating inflation",
-          "description": "When most things are getting more expensive, televisions have become better value. Why is that?",
-          "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0b75/live/2fda7430-f22a-11f1-a094-5fdc692f3e33.jpg",
+          "id": "2026-12-23-1b754e82",
+          "title": "Catherine Pollard, officiellement nommée secrétaire générale par intérim de l'ONU, a prêté serment",
+          "description": "Catherine Pollard a été nommée mercredi par l'Assemblée générale de l'ONU au poste de secrétaire générale par intérim, confirmant ainsi le choix du Conseil de sécurité, qui n'est pas parvenu à désigner de nouveau secrétaire général permanent. La diplomate guyanienne succédera du 1er janvier au 28 février 2027 au dirigeant sortant, le Portugais Antonio Guterres.",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261223-assembl%C3%A9e-g%C3%A9n%C3%A9rale-onu-nomme-catherine-pollard-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim-antonio-guterres",
+          "imageUrl": "https://s.france24.com/media/display/a366445c-ff12-11f1-b883-93f4f5b28d02/w:1024/p:16x9/AFP-20261223-E3BY8GV-v1-MidRes-UnDiplomacyInterimSecretaryGeneral.jpg",
+          "source": "France 24",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-23T21:09:35.000Z",
+          "fetchedAt": "2026-12-24T04:01:08.943Z"
+        },
+        {
+          "id": "2026-12-23-def64a75",
+          "title": "ONU : la diplomate guyanienne Catherine Pollard nommée secrétaire générale par intérim",
+          "description": "Ne parvenant pas à désigner un nouveau secrétaire général permanent, l’Assemblée générale a confirmé le choix par le Conseil de sécurité de cette haute responsable chargée de la gestion de l’organisation.",
+          "url": "https://www.lemonde.fr/international/article/2026/12/23/onu-la-diplomate-guyanienne-catherine-pollard-nommee-secretaire-generale-par-interim_6824924_3210.html",
+          "imageUrl": null,
+          "source": "Le Monde - International",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-23T21:04:34.000Z",
+          "fetchedAt": "2026-12-24T04:01:08.863Z"
+        },
+        {
+          "id": "2026-12-23-2e09d8e1",
+          "title": "La diplomate guyanienne Catherine Pollard officiellement nommée secrétaire générale de l'ONU par intérim",
+          "description": "La diplomate guyanienne Catherine Pollard a été officiellement nommée secrétaire générale de l'ONU par intérim du 1er janvier au 28 février et a prêté serment mercredi 23 décembre 2026. L'Assemblée générale a confirmé le choix fait par le Conseil de sécurité, ne parvenant pas à désigner un nouveau secrétaire général permanent, de cette haute responsable chargée de la gestion de l'organisation.",
+          "url": "https://www.rfi.fr/fr/monde/20261223-onu-la-diplomate-guyanienne-catherine-pollard-nomm%C3%A9e-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim",
+          "imageUrl": "https://s.rfi.fr/media/display/932b300e-ff10-11f1-b7e0-b345180e84f4/w:1024/p:16x9/AFP-20261223-E3BX2JB-v1-HighRes-UnDiplomacyInterimSecretaryGeneral.jpg",
+          "source": "RFI",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-23T20:38:25.000Z",
+          "fetchedAt": "2026-12-24T04:01:09.202Z"
+        }
+      ]
+    },
+    {
+      "id": "cluster-3",
+      "topic": "In Memoriam: Clint Eastwood",
+      "category": "tech",
+      "importance": 10,
+      "articles": [
+        {
+          "id": "2026-12-23-75f7637f",
+          "title": "In Memoriam: Clint Eastwood",
+          "description": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
+          "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+          "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/eastwoodTOP-1152x601.jpg",
+          "source": "Ars Technica",
+          "category": "tech",
+          "publishedAt": "2026-12-23T23:10:59.000Z",
+          "fetchedAt": "2026-12-24T04:01:14.263Z"
+        },
+        {
+          "id": "2026-12-23-96e7fb42",
+          "title": "5 chefs-d’œuvre incontournables de Clint Eastwood à revoir en streaming",
+          "description": "Clint Eastwood est mort ce mardi 22 décembre à l’âge de 96 ans, de causes naturelles, dans sa maison de Carmel, en Californie, a annoncé sa famille. Le grand public a d’abord adoré l’acteur, du poncho des westerns de Sergio Leone au 44 Magnum de l’inspecteur Harry. C’est pourtant derrière la caméra qu’il a signé ses plus grands films. Voici cinq chefs-d’œuvre réalisés par Clint Eastwood à revoir, et où les trouver en France.",
+          "url": "https://www.numerama.com/pop-culture/2407459-5-chefs-doeuvre-incontournables-de-clint-eastwood-a-revoir-en-streaming.html",
+          "imageUrl": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/capture-decran-2026-12-23-a-171238.png?resize=1600,900&key=1f3d0115",
+          "source": "Numerama",
+          "category": "tech",
+          "publishedAt": "2026-12-23T16:50:03.000Z",
+          "fetchedAt": "2026-12-24T04:01:11.137Z"
+        }
+      ]
+    },
+    {
+      "id": "cluster-22",
+      "topic": "China and EU criticise US move to restrict AI chip exports",
+      "category": "eco",
+      "importance": 9,
+      "articles": [
+        {
+          "id": "2026-12-22-8ae9760a",
+          "title": "China and EU criticise US move to restrict AI chip exports",
+          "description": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
           "source": "BBC Business",
           "category": "eco",
-          "publishedAt": "2026-12-23T00:01:37.000Z",
-          "fetchedAt": "2026-12-23T04:01:18.743Z"
+          "publishedAt": "2026-12-22T14:38:28.000Z",
+          "fetchedAt": "2026-12-24T04:01:14.387Z"
+        },
+        {
+          "id": "2026-12-22-3a11f097",
+          "title": "Le groupe chinois Hongtai veut relancer trafic lacustre sur le lac Malawi",
+          "description": "Le Malawi fait appel au groupe chinois Hongtai pour relancer le transport de marchandises et de passagers sur le lac Malawi. Trois accords, pour un projet estimé à 34,6 milliards de kwachas, soit 200 millions d'euros, prévoient la modernisation de plusieurs ports et la construction de nouveaux navires. Pour ce pays enclavé d’Afrique australe, l’enjeu est de réduire les coûts du transport et de désengorger le réseau routier en faisant du lac un véritable axe commercial.",
+          "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261222-le-groupe-chinois-hongtai-veut-relancer-trafic-lacustre-sur-le-lac-malawi",
+          "imageUrl": "https://s.rfi.fr/media/display/9421be2a-9d55-11ef-a0c0-005056bf30b7/w:1024/p:16x9/GettyImages-827950438.jpg",
+          "source": "RFI - Économie",
+          "category": "eco",
+          "publishedAt": "2026-12-22T04:12:36.000Z",
+          "fetchedAt": "2026-12-24T04:01:14.174Z"
         }
       ]
     }
