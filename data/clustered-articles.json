@@ -1,253 +1,231 @@
 {
-  "generatedAt": "2026-12-24T04:01:16.845Z",
+  "generatedAt": "2026-12-25T04:00:44.162Z",
   "clusterCount": 5,
   "clusters": [
     {
-      "id": "cluster-1",
-      "topic": "Chine: une explosion dans une usine chimique entraîne l'évacuation de plusieurs ",
+      "id": "cluster-4",
+      "topic": "Guerre en Ukraine: la nouvelle campagne façon GTA VI de la brigade Azov pour rec",
       "category": "geopolitique",
       "importance": 10,
       "articles": [
         {
-          "id": "2026-12-24-2213efb5",
-          "title": "Chine: une explosion dans une usine chimique entraîne l'évacuation de plusieurs localités",
-          "description": "Au moins cinq personnes sont portées disparues, jeudi 24 décembre, après une explosion dans une usine chimique dans le nord de la Chine, qui a provoqué un « important incendie », a indiqué un média d’État, révisant un bilan précédent faisant état de deux morts. Plus d’un millier de riverains ont été évacués par précaution.",
-          "url": "https://www.rfi.fr/fr/asie-pacifique/20261224-chine-une-explosion-dans-une-usine-chimique-entra%C3%AEne-l-%C3%A9vacuation-de-plusieurs-localit%C3%A9s",
-          "imageUrl": "https://s.rfi.fr/media/display/0d48966e-ff49-11f1-81fc-b345180e84f4/w:1024/p:16x9/AFP-20261224-XxjpbeE000023-20261224-PEPFN0A001-v1-MidRes-SpotnewsChinaShanxiChe.jpg",
+          "id": "2026-12-25-3f88db8b",
+          "title": "Guerre en Ukraine: la nouvelle campagne façon GTA VI de la brigade Azov pour recruter",
+          "description": "En Ukraine les murs des grandes villes sont désormais recouverts de publicités en tout genre pour des régiments militaires qui cherchent à recruter. Un véritable défi tant la guerre dure. Les brigades ont désormais chacune leur identité de marque, une communication soignée et rivalisent d’inventivité pour attirer toujours plus de monde vers le front. La brigade Azov, fait partie de ces corps d'armée qui soigne sa propagande de guerre.",
+          "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261225-guerre-en-ukraine-fa%C3%A7on-gta-vi-la-nouvelle-campagne-de-la-brigade-azov-pour-recruter",
+          "imageUrl": "https://s.rfi.fr/media/display/33af49ce-ef6a-11ef-aedd-005056bf30b7/w:1024/p:16x9/IMG_2209-1.JPG",
           "source": "RFI",
           "category": "geopolitique",
-          "publishedAt": "2026-12-24T03:43:05.000Z",
-          "fetchedAt": "2026-12-24T04:01:09.202Z"
+          "publishedAt": "2026-12-25T00:22:26.000Z",
+          "fetchedAt": "2026-12-25T04:00:35.506Z"
         },
         {
-          "id": "2026-12-24-95a6cf8e",
-          "title": "Chine: un rapport dénonce le transfert forcé de centaines de milliers d'agriculteurs tibétains",
-          "description": "En Chine, un nouveau rapport met en lumière les risques de travail forcé qu’encourent les paysans du Tibet. Après avoir révélé l’ampleur des camps d’internement des Ouïghours et de la politique chinoise de répression dans le Xinjiang, l’anthropologue allemand Adrian Zenz publie cette fois ses recherches sur un système de transfert de main-d’œuvre dans la région autonome du Tibet. Selon ce rapport, plus de 600 000 travailleurs seraient concernés chaque année.",
-          "url": "https://www.rfi.fr/fr/asie-pacifique/20261224-chine-un-rapport-d%C3%A9nonce-le-transfert-forc%C3%A9-de-centaines-de-milliers-d-agriculteurs-tib%C3%A9tains",
-          "imageUrl": "https://s.rfi.fr/media/display/f39240a0-ff46-11f1-9c90-216aed18483f/w:1024/p:16x9/AFP-20221208-XxjpbeE007053-20221208-PEPFN0A001-v1-MidRes-ChinaTibetCookwareCn.jpg",
-          "source": "RFI",
+          "id": "2026-12-24-e4e9d26e",
+          "title": "EN DIRECT, guerre en Ukraine : l’Ukraine célèbre un cinquième Noël en temps de guerre, au cœur d’un cessez-le-feu provisoire globalement respecté",
+          "description": "La Russie ne pourra pas « voler » Noël aux Ukrainiens, a affirmé Volodymyr Zelensky qui a fait état d’une situation globalement « calme » à l’occasion de la trêve de Noël entre Moscou et Kiev, tout en évoquant des « violations » de la Russie. Vladimir Poutine a pour sa part déclaré que l’accord était « respecté par les deux parties » malgré quelques « violations mineures ».",
+          "url": "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-l-ukraine-celebre-un-cinquieme-noel-en-temps-de-guerre-au-c-ur-d-un-cessez-le-feu-provisoire-globalement-respecte_6823647_3210.html",
+          "imageUrl": null,
+          "source": "Le Monde - International",
           "category": "geopolitique",
-          "publishedAt": "2026-12-24T03:39:56.000Z",
-          "fetchedAt": "2026-12-24T04:01:09.202Z"
+          "publishedAt": "2026-12-24T22:36:26.000Z",
+          "fetchedAt": "2026-12-25T04:00:35.247Z"
         },
         {
-          "id": "2026-12-24-33768ae6",
-          "title": "Burkina Faso: un troisième sommet de l'AES entre renforcement de la coopération et bronca pour l'Europe",
-          "description": "Le troisième sommet de l'Alliance des États du Sahel (AES) s'est tenu mercredi 23 décembre à Ouagadougou en présence des trois chefs de junte du Mali, du Burkina Faso et du Niger. Un rendez-vous axé sur le renforcement de la coopération entre les membres, marqué par la bronca provoquée par deux projets de coopération portés par neuf pays membres de l'Union européenne, sans la France, avec des pays du Sahel.",
-          "url": "https://www.rfi.fr/fr/afrique/20261224-burkina-faso-un-troisi%C3%A8me-sommet-de-l-aes-entre-renforcement-de-la-coop%C3%A9ration-et-bronca-pour-l-europe",
-          "imageUrl": "https://s.rfi.fr/media/display/3b1c3ea8-ff2e-11f1-9955-b345180e84f4/w:1024/p:16x9/2026-12-23T225922Z-1586048049-RC2YDPAWXVR2-RTRMADP-3-SAHEL-DIPLOMACY.jpg",
-          "source": "RFI",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-24T00:24:15.000Z",
-          "fetchedAt": "2026-12-24T04:01:09.202Z"
-        },
-        {
-          "id": "2026-12-23-8aa749ab",
-          "title": "Droits de douane : la Chine et les États-Unis prolongent leur trêve commerciale jusqu'au 10 juillet",
-          "description": "Afin d'\"éviter des interruptions évitables\" à l'économie, les États-Unis et la Chine vont prolonger jusqu'au 10 juillet la trêve sur les droits de douane qu'ils s'appliquent réciproquement, a annoncé mercredi le secrétaire américain au Trésor. Malgré tout, les tensions persistent en raison de l'adoption par le Congrès américain de textes sur les exportations de puces et les importations de voitures chinoises.",
-          "url": "https://www.france24.com/fr/%C3%A9co-tech/20261223-droits-de-douane-la-chine-et-les-%C3%A9tats-unis-prolongent-leur-tr%C3%AAve-commerciale-jusqu-au-10-juillet",
-          "imageUrl": "https://s.france24.com/media/display/3bacbca6-f8a5-11f1-a766-216aed18483f/w:1024/p:16x9/2026-12-15T161646Z-1750875999-RC2G8PARTI52-RTRMADP-3-G20-SUMMIT.jpg",
+          "id": "2026-12-24-1ec8019b",
+          "title": "Le cessez-le-feu de Noël entre la Russie et l'Ukraine globalement respecté, malgré des violations",
+          "description": "La trêve temporaire entre la Russie et l'Ukraine, mise en place à l'occasion de Noël, semble tenir jeudi, selon les propos du président russe Vladimir Poutine qui affirme qu'\"elle est respectée par les deux parties\" malgré quelques \"violations mineures\". Des transgressions également relevées du côté ukrainien.",
+          "url": "https://www.france24.com/fr/europe/20261224-cessez-feu-noel-entre-russie-ukraine-globalement-respecte-violations-attaque-drones-missiles-europe-guerre-treve",
+          "imageUrl": "https://s.france24.com/media/display/d07ba752-ffd0-11f1-abde-93f4f5b28d02/w:1024/p:16x9/2026-12-24T171347Z-82252117-RC2GEPAWDH4Q-RTRMADP-3-CHRISTMAS-SEASON-UKRAINE.jpg",
           "source": "France 24",
           "category": "geopolitique",
-          "publishedAt": "2026-12-23T22:07:51.000Z",
-          "fetchedAt": "2026-12-24T04:01:08.943Z"
+          "publishedAt": "2026-12-24T19:34:27.000Z",
+          "fetchedAt": "2026-12-25T04:00:35.362Z"
         },
         {
-          "id": "2026-12-23-af07c3d0",
-          "title": "Droits de douane: les États-Unis et la Chine prolongent leur trêve commerciale jusqu'en juillet 2027",
-          "description": "Les États-Unis et la Chine vont prolonger jusqu'au 10 juillet 2027 la trêve concernant les droits de douane qu'ils s'appliquent réciproquement, a annoncé mercredi 23 décembre sur le réseau social X le secrétaire américain au Trésor, Scott Bessent. Les deux premières puissances économiques mondiales s'étaient entendues pour suspendre un certain nombre de surtaxes après une brève guerre commerciale entre les deux pays qui avait fait s'envoler les droits de douane respectifs au-delà de 100%.",
-          "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261223-droits-de-douane-les-%C3%A9tats-unis-et-la-chine-prolongent-leur-tr%C3%AAve-commerciale-jusqu-en-juillet-2027",
-          "imageUrl": "https://s.rfi.fr/media/display/a3c877cc-e80f-11f1-b2ba-81da3ab2acbb/w:1024/p:16x9/2026-11-21T082258Z-620254143-RC29QOA463HN-RTRMADP-3-APEC-SUMMIT-USA-CHINA.jpg",
-          "source": "RFI",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-23T21:13:04.000Z",
-          "fetchedAt": "2026-12-24T04:01:09.202Z"
-        },
-        {
-          "id": "2026-12-23-ccb29ec1",
-          "title": "TCHAD : la protection des enfants reste un défi majeur",
-          "description": "🇹🇩 Au Tchad, de nombreux enfants victimes de violences peinent à obtenir justice. Le Réseau international des femmes avocates tire la sonnette d’alarme. Après une enquête dans quatre villes, il interpelle les autorités.",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-tchad-la-protection-des-enfants-reste-un-d%C3%A9fi-majeur",
-          "imageUrl": "https://s.france24.com/media/display/fd2c5a14-ff01-11f1-9646-b345180e84f4/w:1024/p:16x9/Couv-TCHAD-Protection-enfants.jpg",
+          "id": "2026-12-24-d431ccde",
+          "title": "La trêve de Noël est entrée en vigueur dans une Ukraine épuisée par la guerre",
+          "description": "Le premier des trois cessez-le-feu ⁠de fin d'année ​négociés par les États-Unis dans le cadre de la guerre entre la Russie et l'Ukraine et la Russie semblait tenir jeudi, au lendemain de frappes ​aériennes russes qui ont fait au moins 20 morts.",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-la-tr%C3%AAve-de-no%C3%ABl-est-entr%C3%A9e-en-vigueur-dans-une-ukraine-%C3%A9puis%C3%A9e-par-la-guerre",
+          "imageUrl": "https://s.france24.com/media/display/5b220554-ffb8-11f1-8ee6-b345180e84f4/w:1024/p:16x9/capture-76ef6c55.jpg",
           "source": "France 24",
           "category": "geopolitique",
-          "publishedAt": "2026-12-23T19:03:36.000Z",
-          "fetchedAt": "2026-12-24T04:01:08.943Z"
+          "publishedAt": "2026-12-24T16:39:50.000Z",
+          "fetchedAt": "2026-12-25T04:00:35.362Z"
+        },
+        {
+          "id": "2026-12-24-e671d7e6",
+          "title": "En Ukraine, un banquet de Noël pour sensibiliser à l'adoption des orphelins de guerre",
+          "description": "En cette matinée de décembre, les Ouhorski roulent vers Lviv pour un banquet de Noël. Katia et Daria, sœurs biologiques, ont été accueillies par cette famille après la mort de leur mère. Alors que 18 000 enfants ukrainiens restent encore détenus en Russie, le gouvernement veut développer les dispositifs de familles d'accueil.",
+          "url": "https://www.france24.com/fr/europe/20261224-ukraine-banquet-noel-sensibiliser-adoption-orphelins-guerre-russie",
+          "imageUrl": "https://s.france24.com/media/display/9872aa68-ffa3-11f1-acb0-216aed18483f/w:1024/p:16x9/EN-NW-PKG-GULLIVER-XMAS-IN-UKRAINE-DO-NOT-PLAY-BEFORE-CHRISTMAS-BROWN-Juliette-transfer-Copy-03-frame-465.jpeg",
+          "source": "France 24",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-24T16:34:25.000Z",
+          "fetchedAt": "2026-12-25T04:00:35.362Z"
+        },
+        {
+          "id": "2026-12-24-3600a86b",
+          "title": "Le cessez-le-feu de Noël en place entre la Russie et l'Ukraine",
+          "description": "Le cessez-le-feu à l'occasion de Noël entre Moscou et Kiev tient bon dans l'ensemble jeudi, malgré des violations rapportées par les deux camps, le président ukrainien Volodymyr Zelensky et les Européens appelant à saisir cette occasion pour le prolonger jusqu'à janvier.",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-le-cessez-le-feu-de-no%C3%ABl-en-place-entre-la-russie-et-l-ukraine",
+          "imageUrl": "https://s.france24.com/media/display/78c28540-ffa2-11f1-ac39-c96e65c7c051/w:1024/p:16x9/capture-5cc8edf6.jpg",
+          "source": "France 24",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-24T14:05:19.000Z",
+          "fetchedAt": "2026-12-25T04:00:35.362Z"
         }
       ]
     },
     {
-      "id": "cluster-10",
-      "topic": "EN DIRECT, guerre en Ukraine : début de la trêve de Noël entre Moscou et Kiev",
+      "id": "cluster-8",
+      "topic": "Un juge américain suspend le plan d'expulsion de réfugiés somaliens de l'adminis",
       "category": "geopolitique",
       "importance": 10,
       "articles": [
         {
-          "id": "2026-12-23-5cc86dbb",
-          "title": "EN DIRECT, guerre en Ukraine : début de la trêve de Noël entre Moscou et Kiev",
-          "description": "Le court cessez-le-feu attendu du 24 au 26 décembre est le premier à entrer en vigueur parmi les trois qui ont été convenus entre Moscou, Kiev et Washington pour les fêtes de fin d’année. « L’Ukraine est prête à assurer de son côté tout ce qui est nécessaire pour que le silence règne », a assuré M. Zelensky, précisant que Kiev répondrait de manière symétrique à toute violation russe.",
-          "url": "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-debut-de-la-treve-de-noel-entre-moscou-et-kiev_6823647_3210.html",
+          "id": "2026-12-24-07d1a23c",
+          "title": "Un juge américain suspend le plan d'expulsion de réfugiés somaliens de l'administration Trump",
+          "description": "Coup d’arrêt, au moins temporaire, à la politique migratoire de Donald Trump. Un juge fédéral américain a suspendu mercredi 23 décembre la décision de l’administration visant à expulser plus de 4 400 réfugiés somaliens. Arrivés depuis 2021, ils n'ont pas encore obtenu leur carte de résident permanent. Le département d'État avait justifié cette mesure en affirmant que la Somalie représentait « une menace terroriste permanente ». Elle est à présent gelée jusqu’au 8 janvier.",
+          "url": "https://www.rfi.fr/fr/afrique/20261224-un-juge-am%C3%A9ricain-suspend-le-plan-d-expulsion-de-r%C3%A9fugi%C3%A9s-somaliens-de-l-administration-trump",
+          "imageUrl": "https://s.rfi.fr/media/display/0d99e3fe-ffec-11f1-b8a0-dda51d11c6f2/w:1024/p:16x9/AFP-20261224-E3DR2F6-v3-HighRes-UsPresidentDonaldTrumpMakesChristmasEveCallsToN.jpg",
+          "source": "RFI",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-24T22:48:20.000Z",
+          "fetchedAt": "2026-12-25T04:00:35.506Z"
+        },
+        {
+          "id": "2026-12-24-5fb1b58a",
+          "title": "Trump décidera dans les \"prochaines semaines\" d'une éventuelle intervention militaire contre Cuba",
+          "description": "Donald Trump a affirmé jeudi qu'il déciderait \"au cours des prochaines semaines\" d'une éventuelle intervention militaire des États-Unis contre Cuba, au moment où Washington intensifie sa pression sur l'île communiste.",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261224-trump-d%C3%A9cidera-dans-les-prochaines-semaines-d-une-%C3%A9ventuelle-intervention-militaire-contre-cuba",
+          "imageUrl": "https://s.france24.com/media/display/be2a7bac-ffd3-11f1-9d2f-dda51d11c6f2/w:1024/p:16x9/4777a649ac562c5f21689abc9acbb9bc27ecd228.jpg",
+          "source": "France 24",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-24T19:53:53.000Z",
+          "fetchedAt": "2026-12-25T04:00:35.362Z"
+        },
+        {
+          "id": "2026-12-24-7242e861",
+          "title": "Donald Trump dit qu’il décidera dans les « prochaines semaines » d’une éventuelle intervention militaire des Etats-Unis contre Cuba",
+          "description": "Déjà interrogé il y a quelques jours sur la possibilité de renverser les dirigeants de La Havane, le président américain avait déclaré que « quelque chose de très spectaculaire et de positif » se produirait à Cuba au cours des deux prochaines années, ou peut-être « plus vite ».",
+          "url": "https://www.lemonde.fr/international/article/2026/12/24/donald-trump-dit-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-des-etats-unis-contre-cuba_6825126_3210.html",
           "imageUrl": null,
           "source": "Le Monde - International",
           "category": "geopolitique",
-          "publishedAt": "2026-12-23T23:50:19.000Z",
-          "fetchedAt": "2026-12-24T04:01:08.863Z"
+          "publishedAt": "2026-12-24T19:39:04.000Z",
+          "fetchedAt": "2026-12-25T04:00:35.247Z"
         },
         {
-          "id": "2026-12-23-da2db247",
-          "title": "Ukraine : après une journée de frappes russes massives, la trêve de Noël a commencé",
-          "description": "La Russie et l'Ukraine ont entamé mercredi soir le premier de trois cessez-le-feu de 48 heures prévus pendant les fêtes de fin d'année, après des frappes russes qui ont fait au moins douze morts et privé 330 000 foyers d'électricité à Kiev. Le Kremlin menace d'une réplique \"massive et immédiate\" en cas de rupture de la trêve, tandis que Volodymyr Zelensky promet de \"répondre par la pareille\".",
-          "url": "https://www.france24.com/fr/europe/20261223-ukraine-russie-debut-treve-noel-frappes-russes-massives-poutine-zelensky",
-          "imageUrl": "https://s.france24.com/media/display/632d86fc-ff21-11f1-ab8a-93f4f5b28d02/w:1024/p:16x9/AP26357591865393.jpg",
-          "source": "France 24",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-23T22:42:56.000Z",
-          "fetchedAt": "2026-12-24T04:01:08.943Z"
-        },
-        {
-          "id": "2026-12-23-5600293d",
-          "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches ",
-          "description": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg",
-          "source": "BBC World",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-23T18:43:15.000Z",
-          "fetchedAt": "2026-12-24T04:01:11.105Z"
-        },
-        {
-          "id": "2026-12-23-1a66359c",
-          "title": "La Russie renforce sa présence à Mochtchny, île stratégique du golfe de Finlande",
-          "description": "Dans un contexte de tension aiguë entre Moscou et les pays membres de l’Otan, la Russie est en train de remilitariser une île du golfe de Finlande, informent les médias régionaux. Elle y déploie d’“importances infrastructures”.",
-          "url": "https://www.courrierinternational.com/article/geopolitique-la-russie-renforce-sa-presence-a-mochtchny-ile-strategique-du-golfe-de-finlande_297698",
+          "id": "2026-12-24-d1af9f92",
+          "title": "Les Afro-Palestiniens, une communauté centenaire de la vieille ville de Jérusalem",
+          "description": "Dans la Ville sainte, une petite communauté de Palestiniens d’origine africaine est installée depuis le début du XXe siècle autour de la mosquée Al-Aqsa. Pour la plupart descendants de pèlerins musulmans venus du continent noir, ils font aujourd’hui partie du tissu local mais subissent encore des discriminations, raconte Nesrine Malik, chroniqueuse d’origine soudanaise, au quotidien britannique “The Guardian”.",
+          "url": "https://www.courrierinternational.com/article/reportage-les-afro-palestiniens-une-communaute-centenaire-de-la-vieille-ville-de-jerusalem_290916",
           "imageUrl": null,
           "source": "Courrier International",
           "category": "geopolitique",
-          "publishedAt": "2026-12-23T16:19:04.000Z",
-          "fetchedAt": "2026-12-24T04:01:08.911Z"
+          "publishedAt": "2026-12-24T16:45:06.000Z",
+          "fetchedAt": "2026-12-25T04:00:35.285Z"
         },
         {
-          "id": "2026-12-23-f9204df8",
-          "title": "La Russie pilonne l'Ukraine juste avant la trêve de Noël",
-          "description": "La Russie a ​poursuivi mercredi 23 décembre ses tirs de missiles et de drones contre l’Ukraine après une nuit d’intenses bombardements, faisant au moins 19 morts et des dizaines de ​blessés, quelques heures seulement avant l’entrée en vigueur programmée d’une trêve de Noël. L'analyse de notre chroniqueur international, Antoine Mariotti.",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-la-russie-pilonne-l-ukraine-juste-avant-la-tr%C3%AAve-de-no%C3%ABl",
-          "imageUrl": "https://s.france24.com/media/display/9107e85e-fee7-11f1-bd58-216aed18483f/w:1024/p:16x9/FR-20261223-160307-160618-CS.jpg",
-          "source": "France 24",
+          "id": "2026-12-24-2ba44e38",
+          "title": "Aux Etats-Unis, les fêtes de Noël perturbées par de fortes pluies, de la neige et du blizzard",
+          "description": "Le pays était coupé en deux, jeudi, avec de fortes chutes de neige dans le Nord-Ouest et le Midwest, tandis que l’Est recevait des pluies intenses. Dans l’après-midi, plus de 254 000 foyers et entreprises étaient privés d’électricité.",
+          "url": "https://www.lemonde.fr/international/article/2026/12/24/aux-etats-unis-les-fetes-de-noel-perturbees-par-de-fortes-pluies-de-la-neige-et-du-blizzard_6825103_3210.html",
+          "imageUrl": null,
+          "source": "Le Monde - International",
           "category": "geopolitique",
-          "publishedAt": "2026-12-23T15:55:46.000Z",
-          "fetchedAt": "2026-12-24T04:01:08.943Z"
+          "publishedAt": "2026-12-24T15:50:09.000Z",
+          "fetchedAt": "2026-12-25T04:00:35.247Z"
         },
         {
-          "id": "2026-12-23-8100bf1f",
-          "title": "Kiev : des Ukrainiens se réfugient dans le métro à quelques heures de la trêve de Noël",
-          "description": "La Russie a tiré plusieurs vagues de missiles sur l'Ukraine au cours de la nuit et dans la journée de mercredi 23 décembre, faisant au moins six morts à Kiev et y provoquant des coupures de courant, à quelques heures de l'entrée en vigueur d'un cessez-le-feu à l'occasion de Noël. \"Vous voyez bien ce que le cessez-le-feu nous a apporté : des missiles et des drones\", déplore Olena qui s'est réfugiée dans le métro de Kiev après de nouvelles alertes.",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-kiev-des-ukrainiens-se-r%C3%A9fugient-dans-le-m%C3%A9tro-%C3%A0-quelques-heures-de-la-tr%C3%AAve-de-no%C3%ABl",
-          "imageUrl": "https://s.france24.com/media/display/0e7c1784-fee7-11f1-ac55-216aed18483f/w:1024/p:16x9/FR-20261223-160119-160306-CS.jpg",
+          "id": "2026-12-24-c76cfdf4",
+          "title": "Les États-Unis mènent des exercices militaires près de Cuba sur fond de tensions",
+          "description": "Notre correspondante Pascale Mariani décrypte la situation.",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-les-%C3%A9tats-unis-m%C3%A8nent-des-exercices-militaires-pr%C3%A8s-de-cuba-sur-fond-de-tensions",
+          "imageUrl": "https://s.france24.com/media/display/79b54988-ffa7-11f1-aa0d-b345180e84f4/w:1024/p:16x9/2026-12-15T151111Z-549401197-RC2E8PAZ0WMH-RTRMADP-3-COLOMBIA-CUBA.jpg",
           "source": "France 24",
           "category": "geopolitique",
-          "publishedAt": "2026-12-23T15:52:12.000Z",
-          "fetchedAt": "2026-12-24T04:01:08.943Z"
+          "publishedAt": "2026-12-24T14:37:56.000Z",
+          "fetchedAt": "2026-12-25T04:00:35.362Z"
         }
       ]
     },
     {
-      "id": "cluster-17",
-      "topic": "Catherine Pollard, officiellement nommée secrétaire générale par intérim de l'ON",
+      "id": "cluster-16",
+      "topic": "Donald Trump ne mettra pas son veto à la loi restreignant les exportations de pu",
       "category": "geopolitique",
       "importance": 10,
       "articles": [
         {
-          "id": "2026-12-23-1b754e82",
-          "title": "Catherine Pollard, officiellement nommée secrétaire générale par intérim de l'ONU, a prêté serment",
-          "description": "Catherine Pollard a été nommée mercredi par l'Assemblée générale de l'ONU au poste de secrétaire générale par intérim, confirmant ainsi le choix du Conseil de sécurité, qui n'est pas parvenu à désigner de nouveau secrétaire général permanent. La diplomate guyanienne succédera du 1er janvier au 28 février 2027 au dirigeant sortant, le Portugais Antonio Guterres.",
-          "url": "https://www.france24.com/fr/am%C3%A9riques/20261223-assembl%C3%A9e-g%C3%A9n%C3%A9rale-onu-nomme-catherine-pollard-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim-antonio-guterres",
-          "imageUrl": "https://s.france24.com/media/display/a366445c-ff12-11f1-b883-93f4f5b28d02/w:1024/p:16x9/AFP-20261223-E3BY8GV-v1-MidRes-UnDiplomacyInterimSecretaryGeneral.jpg",
-          "source": "France 24",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-23T21:09:35.000Z",
-          "fetchedAt": "2026-12-24T04:01:08.943Z"
-        },
-        {
-          "id": "2026-12-23-def64a75",
-          "title": "ONU : la diplomate guyanienne Catherine Pollard nommée secrétaire générale par intérim",
-          "description": "Ne parvenant pas à désigner un nouveau secrétaire général permanent, l’Assemblée générale a confirmé le choix par le Conseil de sécurité de cette haute responsable chargée de la gestion de l’organisation.",
-          "url": "https://www.lemonde.fr/international/article/2026/12/23/onu-la-diplomate-guyanienne-catherine-pollard-nommee-secretaire-generale-par-interim_6824924_3210.html",
+          "id": "2026-12-24-63da8453",
+          "title": "Donald Trump ne mettra pas son veto à la loi restreignant les exportations de puces informatiques",
+          "description": "Le président américain avait depuis longtemps exprimé des réserves sur la restriction des exportations de puces et laissé planer le doute sur un possible veto à cette loi, adoptée lundi par le Congrès.",
+          "url": "https://www.lemonde.fr/international/article/2026/12/24/donald-trump-s-abstient-de-mettre-son-veto-a-la-loi-restreignant-les-exportations-de-puces-informatiques_6825125_3210.html",
           "imageUrl": null,
           "source": "Le Monde - International",
           "category": "geopolitique",
-          "publishedAt": "2026-12-23T21:04:34.000Z",
-          "fetchedAt": "2026-12-24T04:01:08.863Z"
+          "publishedAt": "2026-12-24T19:23:56.000Z",
+          "fetchedAt": "2026-12-25T04:00:35.247Z"
         },
         {
-          "id": "2026-12-23-2e09d8e1",
-          "title": "La diplomate guyanienne Catherine Pollard officiellement nommée secrétaire générale de l'ONU par intérim",
-          "description": "La diplomate guyanienne Catherine Pollard a été officiellement nommée secrétaire générale de l'ONU par intérim du 1er janvier au 28 février et a prêté serment mercredi 23 décembre 2026. L'Assemblée générale a confirmé le choix fait par le Conseil de sécurité, ne parvenant pas à désigner un nouveau secrétaire général permanent, de cette haute responsable chargée de la gestion de l'organisation.",
-          "url": "https://www.rfi.fr/fr/monde/20261223-onu-la-diplomate-guyanienne-catherine-pollard-nomm%C3%A9e-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim",
-          "imageUrl": "https://s.rfi.fr/media/display/932b300e-ff10-11f1-b7e0-b345180e84f4/w:1024/p:16x9/AFP-20261223-E3BX2JB-v1-HighRes-UnDiplomacyInterimSecretaryGeneral.jpg",
-          "source": "RFI",
+          "id": "2026-12-24-a446591b",
+          "title": "Les cryptoactifs du clan Trump, la vache à lait qui risque de s’épuiser",
+          "description": "Une nouvelle enquête montre comment la société de cryptoactifs fondée par Donald Trump a permis des transferts financiers suspects au profit du président et de ses fils. Aujourd’hui, ces cryptoactifs familiaux s’effondrent, tandis qu’un gros investisseur émirati se désengage, craignant un retour de bâton.",
+          "url": "https://www.courrierinternational.com/article/etats-unis-les-cryptoactifs-du-clan-trump-la-vache-a-lait-qui-risque-de-s-epuiser_297769",
+          "imageUrl": null,
+          "source": "Courrier International",
           "category": "geopolitique",
-          "publishedAt": "2026-12-23T20:38:25.000Z",
-          "fetchedAt": "2026-12-24T04:01:09.202Z"
-        }
-      ]
-    },
-    {
-      "id": "cluster-3",
-      "topic": "In Memoriam: Clint Eastwood",
-      "category": "tech",
-      "importance": 10,
-      "articles": [
-        {
-          "id": "2026-12-23-75f7637f",
-          "title": "In Memoriam: Clint Eastwood",
-          "description": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
-          "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
-          "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/eastwoodTOP-1152x601.jpg",
-          "source": "Ars Technica",
-          "category": "tech",
-          "publishedAt": "2026-12-23T23:10:59.000Z",
-          "fetchedAt": "2026-12-24T04:01:14.263Z"
+          "publishedAt": "2026-12-24T16:15:02.000Z",
+          "fetchedAt": "2026-12-25T04:00:35.285Z"
         },
         {
-          "id": "2026-12-23-96e7fb42",
-          "title": "5 chefs-d’œuvre incontournables de Clint Eastwood à revoir en streaming",
-          "description": "Clint Eastwood est mort ce mardi 22 décembre à l’âge de 96 ans, de causes naturelles, dans sa maison de Carmel, en Californie, a annoncé sa famille. Le grand public a d’abord adoré l’acteur, du poncho des westerns de Sergio Leone au 44 Magnum de l’inspecteur Harry. C’est pourtant derrière la caméra qu’il a signé ses plus grands films. Voici cinq chefs-d’œuvre réalisés par Clint Eastwood à revoir, et où les trouver en France.",
-          "url": "https://www.numerama.com/pop-culture/2407459-5-chefs-doeuvre-incontournables-de-clint-eastwood-a-revoir-en-streaming.html",
-          "imageUrl": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/capture-decran-2026-12-23-a-171238.png?resize=1600,900&key=1f3d0115",
-          "source": "Numerama",
-          "category": "tech",
-          "publishedAt": "2026-12-23T16:50:03.000Z",
-          "fetchedAt": "2026-12-24T04:01:11.137Z"
+          "id": "2026-12-24-11f5d662",
+          "title": "Sous le capot des voitures électriques, des logiciels américains, des moteurs et des batteries chinoises",
+          "description": "« La France sous dépendances » (8/8). En retard dans le développement des véhicules électriques, Renault et Stellantis multiplient les partenariats industriels et technologiques avec Google, Qualcomm ou CATL.",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/24/sous-le-capot-des-voitures-electriques-des-logiciels-americains-des-moteurs-et-des-batteries-chinoises_6825087_3234.html",
+          "imageUrl": null,
+          "source": "Le Monde - International",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-24T13:00:26.000Z",
+          "fetchedAt": "2026-12-25T04:00:35.247Z"
         }
       ]
     },
     {
-      "id": "cluster-22",
-      "topic": "China and EU criticise US move to restrict AI chip exports",
+      "id": "cluster-1",
+      "topic": "En Israël, le marché de la datte perturbé",
       "category": "eco",
-      "importance": 9,
+      "importance": 7,
       "articles": [
         {
-          "id": "2026-12-22-8ae9760a",
-          "title": "China and EU criticise US move to restrict AI chip exports",
-          "description": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
-          "source": "BBC Business",
-          "category": "eco",
-          "publishedAt": "2026-12-22T14:38:28.000Z",
-          "fetchedAt": "2026-12-24T04:01:14.387Z"
-        },
-        {
-          "id": "2026-12-22-3a11f097",
-          "title": "Le groupe chinois Hongtai veut relancer trafic lacustre sur le lac Malawi",
-          "description": "Le Malawi fait appel au groupe chinois Hongtai pour relancer le transport de marchandises et de passagers sur le lac Malawi. Trois accords, pour un projet estimé à 34,6 milliards de kwachas, soit 200 millions d'euros, prévoient la modernisation de plusieurs ports et la construction de nouveaux navires. Pour ce pays enclavé d’Afrique australe, l’enjeu est de réduire les coûts du transport et de désengorger le réseau routier en faisant du lac un véritable axe commercial.",
-          "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261222-le-groupe-chinois-hongtai-veut-relancer-trafic-lacustre-sur-le-lac-malawi",
-          "imageUrl": "https://s.rfi.fr/media/display/9421be2a-9d55-11ef-a0c0-005056bf30b7/w:1024/p:16x9/GettyImages-827950438.jpg",
+          "id": "2026-12-25-f6e7a5cb",
+          "title": "En Israël, le marché de la datte perturbé",
+          "description": "En Israël, le marché de la datte a été bousculé ces dernières années et évolue rapidement. Si la récolte a été bonne en 2026, le secteur reste dépendant des exportations. Et la guerre à Gaza et le boycott de produits issus de la colonisation a des conséquences sur la vente. Sans oublier les autres pays producteurs concurrents qui pourraient bien perturber encore plus la filière.",
+          "url": "https://www.rfi.fr/fr/podcasts/chronique-des-mati%C3%A8res-premi%C3%A8res/20261225-en-isra%C3%ABl-le-march%C3%A9-de-la-datte-perturb%C3%A9",
+          "imageUrl": "https://s.rfi.fr/media/display/92e6e9b6-be8e-11ec-9e82-005056bfb2b6/w:1024/p:16x9/datte-medjool.jpg",
           "source": "RFI - Économie",
           "category": "eco",
-          "publishedAt": "2026-12-22T04:12:36.000Z",
-          "fetchedAt": "2026-12-24T04:01:14.174Z"
+          "publishedAt": "2026-12-25T00:23:43.000Z",
+          "fetchedAt": "2026-12-25T04:00:41.104Z"
+        }
+      ]
+    },
+    {
+      "id": "cluster-2",
+      "topic": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+      "category": "tech",
+      "importance": 6,
+      "articles": [
+        {
+          "id": "2026-12-24-de8b1ed5",
+          "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+          "description": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
+          "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+          "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/oddballs13-1152x648.jpg",
+          "source": "Ars Technica",
+          "category": "tech",
+          "publishedAt": "2026-12-24T18:44:38.000Z",
+          "fetchedAt": "2026-12-25T04:00:41.080Z"
         }
       ]
     }
