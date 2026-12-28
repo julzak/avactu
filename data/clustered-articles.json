@@ -1,209 +1,209 @@
 {
-  "generatedAt": "2026-12-27T04:01:13.407Z",
+  "generatedAt": "2026-12-28T04:01:05.715Z",
   "clusterCount": 5,
   "clusters": [
     {
-      "id": "cluster-1",
-      "topic": "El Niño : le Paraguay évacue des habitants cernés par les eaux ; au moins 17 mor",
+      "id": "cluster-2",
+      "topic": "En direct : explosions au sud de Beyrouth, le Hezbollah invoque un accident indu",
       "category": "geopolitique",
       "importance": 10,
       "articles": [
         {
-          "id": "2026-12-27-6738207e",
-          "title": "El Niño : le Paraguay évacue des habitants cernés par les eaux ; au moins 17 morts dans un éboulement en Equateur",
-          "description": "Asuncion a décrété mercredi l’état de « catastrophe climatique », autorisant ainsi le déploiement des forces armées et leur participation aux opérations de secours. Les intempéries ont fait au moins 28 morts, dans le pays, depuis le 8 décembre.",
-          "url": "https://www.lemonde.fr/climat/article/2026/12/27/el-nino-le-paraguay-evacue-des-habitants-cernes-par-les-eaux-17-morts-dans-un-eboulement-en-equateur-et-13-victimes-de-la-chaleur-en-bolivie_6825328_1652613.html",
-          "imageUrl": null,
-          "source": "Le Monde - International",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-27T03:39:22.000Z",
-          "fetchedAt": "2026-12-27T04:01:05.379Z"
-        },
-        {
-          "id": "2026-12-27-25322d79",
-          "title": "Cameroun: plusieurs morts dans un mouvement de foule avant un concert du rappeur français Tiakola",
-          "description": "Au Cameroun, le concert du rappeur français Tiakola organisé samedi 26 décembre à Yaoundé a pris une tournure tragique. Une bousculade au stade militaire a fait au moins huit morts et plusieurs blessés, selon une source du ministère de la Défense. Aucun bilan officiel n'a pour l'heure été communiqué.",
-          "url": "https://www.rfi.fr/fr/musique/20261227-cameroun-plusieurs-morts-dans-un-mouvement-de-foule-avant-un-concert-du-rappeur-fran%C3%A7ais-tiakola",
-          "imageUrl": "https://s.rfi.fr/media/display/0662c7de-019c-11f2-9a6c-c96e65c7c051/w:1024/p:16x9/AFP-20261227-E3FJ7GT-v1-MidRes-CameroonMusicDisaster.jpg",
-          "source": "RFI",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-27T03:08:03.000Z",
-          "fetchedAt": "2026-12-27T04:01:05.477Z"
-        },
-        {
-          "id": "2026-12-26-1f601130",
-          "title": "Israël : heurts entre policiers et manifestants lors d’un nouveau rassemblement à Tel-Aviv, contre le gouvernement Eisenkot",
-          "description": "Plusieurs milliers de personnes ont répondu au nouvel appel à descendre dans la rue lancé par l’ancien premier ministre, Benyamin Nétanyahou. La police a annoncé que 31 de ses agents avaient été blessés et que 29 émeutiers avaient été interpellés, dans la nuit de samedi à dimanche.",
-          "url": "https://www.lemonde.fr/international/article/2026/12/27/israel-heurts-entre-policiers-et-manifestants-lors-d-un-nouveau-rassemblement-a-tel-aviv-contre-le-gouvernement-eisenkot_6825498_3211.html",
-          "imageUrl": null,
-          "source": "Le Monde - International",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-26T23:45:21.000Z",
-          "fetchedAt": "2026-12-27T04:01:05.379Z"
-        },
-        {
-          "id": "2026-12-26-2d9c6103",
-          "title": "Espace année zéro, où le risque d'une militarisation nucléaire en orbite",
-          "description": "La Russie s'apprêterait à placer une arme nucléaire dans l'espace. L'information a été révélée en novembre par des médias allemands se fondant sur des éléments produits par les services de renseignement de la République fédérale. Ce serait un point de bascule, puisque le traité de 1967 prohibe toute militarisation de l'espace.",
-          "url": "https://www.rfi.fr/fr/podcasts/lignes-de-d%C3%A9fense/20261226-espace-ann%C3%A9e-z%C3%A9ro-o%C3%B9-le-risque-d-une-militarisation-nucl%C3%A9aire-en-orbite",
-          "imageUrl": "https://s.rfi.fr/media/display/bdfcfb3e-6d6b-11ef-b432-005056bf30b7/w:1024/p:16x9/ngtu_06.jpg",
-          "source": "RFI",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-26T23:00:01.000Z",
-          "fetchedAt": "2026-12-27T04:01:05.477Z"
-        },
-        {
-          "id": "2026-12-26-2c922f7a",
-          "title": "Cuba : l’armée américaine repositionne une vingtaine d’avions ravitailleurs en Floride",
-          "description": "Ces mouvements interviennent alors que les spéculations se multiplient sur une possible opération américaine à Cuba.",
-          "url": "https://www.lemonde.fr/international/article/2026/12/26/cuba-l-armee-americaine-repositionne-des-avions-ravitailleurs-en-floride_6825526_3210.html",
-          "imageUrl": null,
-          "source": "Le Monde - International",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-26T21:50:27.000Z",
-          "fetchedAt": "2026-12-27T04:01:05.379Z"
-        },
-        {
-          "id": "2026-12-26-e1419e82",
-          "title": "Arabie saoudite: Riyad cible d'une nouvelle attaque houthie, deux morts et 24 blessés",
-          "description": "Deux femmes ont été tuées samedi 26 décembre à Riyad après la chute de débris provoquée par l'interception d'un missile tiré par les Houthis pro-iraniens, qui disent riposter aux bombardements menés par le royaume au Yémen.",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261226-arabie-saoudite-riyad-cible-d-une-nouvelle-attaque-houthie-deux-morts-et-24-bless%C3%A9s",
-          "imageUrl": "https://s.rfi.fr/media/display/a676dbee-c8ac-11f1-9b76-2d1c143cdef3/w:1024/p:16x9/AP26287636573938.jpg",
-          "source": "RFI",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-26T16:33:21.000Z",
-          "fetchedAt": "2026-12-27T04:01:05.477Z"
-        }
-      ]
-    },
-    {
-      "id": "cluster-13",
-      "topic": "États-Unis: la cryptomonnaie s'effondre, mais le clan Trump en profite quand mêm",
-      "category": "geopolitique",
-      "importance": 10,
-      "articles": [
-        {
-          "id": "2026-12-26-713e9f0b",
-          "title": "États-Unis: la cryptomonnaie s'effondre, mais le clan Trump en profite quand même",
-          "description": "L'année se termine avec un net recul des cryptomonnaies après deux années fastes. Mais cela n'est pas une mauvaise nouvelle pour Donald Trump et son entreprise de crypto World Liberty. Le président américain s'arrange toujours pour gagner, même quand ses entreprises se portent mal, ainsi que le révèle une enquête du média Propublica.",
-          "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261226-%C3%A9tats-unis-la-cryptomonnaie-s-effondre-mais-le-clan-trump-en-profite-quand-m%C3%AAme",
-          "imageUrl": "https://s.rfi.fr/media/display/4013b052-d838-11f1-945a-1beafce15fea/w:1024/p:16x9/2026-11-04T092908Z-1880288294-RC2W7OAIXKG2-RTRMADP-3-FINTECH-CRYPTO-ELECTION.jpg",
-          "source": "RFI",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-26T22:29:37.000Z",
-          "fetchedAt": "2026-12-27T04:01:05.477Z"
-        },
-        {
-          "id": "2026-12-26-6c0a64f5",
-          "title": "Les États-Unis veulent-ils voler le brie français et le parmesan italien ?",
-          "description": "Le président Donald Trump a promulgué, la veille de Noël, le “Farm Bill”, une nouvelle loi agricole qui défend l’utilisation par les producteurs américains de dizaines de dénominations de produits alimentaires, notamment de fromages, bénéficiant d’appellations d’origine protégée européennes. De quoi inquiéter les producteurs du Vieux Continent.",
-          "url": "https://www.courrierinternational.com/article/commerce-les-etats-unis-veulent-ils-voler-le-brie-francais-et-le-parmesan-italien_298092",
-          "imageUrl": null,
-          "source": "Courrier International",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-26T13:56:59.000Z",
-          "fetchedAt": "2026-12-27T04:01:05.539Z"
-        },
-        {
-          "id": "2026-12-26-cb12aa2d",
-          "title": "Cuba : un navire militaire américain a été aperçu au large de l’île",
-          "description": "Le jeudi 24 décembre, un navire de guerre américain a été aperçu au large de Cuba. Cette présence militaire intervient alors que la tension monte entre Washington et La Havane depuis quelques jours.",
-          "url": "https://www.lemonde.fr/flux-video-immersif/video/2026/12/26/cuba-un-navire-militaire-americain-a-ete-apercu-au-large-de-l-ile_6825500_6717263.html",
-          "imageUrl": null,
-          "source": "Le Monde - International",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-26T13:29:38.000Z",
-          "fetchedAt": "2026-12-27T04:01:05.379Z"
-        },
-        {
-          "id": "2026-12-26-175e1284",
-          "title": "Menace d'intervention militaire à Cuba : un navire de guerre américain repéré au large de l'île",
-          "description": "Les passagers d'un bateau de croisière naviguant dans les Caraïbes ont repéré vendredi un navire de guerre américain au large de Cuba, à 12 km d'une plage située à dix heures de route de La Havane. Les exercices militaires américains se multiplient dans la zone, laissant planer la menace d'une intervention militaire des États-Unis sur l'île.",
-          "url": "https://www.france24.com/fr/am%C3%A9riques/20261226-navire-guerre-am%C3%A9ricain-uss-hershel-woody-williams-rep%C3%A9r%C3%A9-large-cuba",
-          "imageUrl": "https://s.france24.com/media/display/05f0416a-0119-11f2-bbca-93f4f5b28d02/w:1024/p:16x9/2026-12-26T055813Z-1807321151-RC2BFPACF8Z6-RTRMADP-3-USA-DEFENCE-CUBA.jpg",
+          "id": "2026-12-28-2ea7fb7a",
+          "title": "En direct : explosions au sud de Beyrouth, le Hezbollah invoque un accident industriel",
+          "description": "Trois puissantes explosions ont secoué tôt lundi matin la banlieue sud de Beyrouth, fief du mouvement pro-iranien Hezbollah, qui a invoqué un accident industriel après avoir de nouveau bloqué d'importantes routes de la capitale. Suivez notre direct.",
+          "url": "https://www.france24.com/fr/moyen-orient/20261228-en-direct-moyen-orient-liban-explosions-beyrouth-hezbollah-israel",
+          "imageUrl": "https://s.france24.com/media/display/2537554c-0270-11f2-ab99-93f4f5b28d02/w:1024/p:16x9/AP26362080189255.jpg",
           "source": "France 24",
           "category": "geopolitique",
-          "publishedAt": "2026-12-26T11:07:21.000Z",
-          "fetchedAt": "2026-12-27T04:01:05.464Z"
+          "publishedAt": "2026-12-28T03:39:22.000Z",
+          "fetchedAt": "2026-12-28T04:00:55.091Z"
         },
         {
-          "id": "2026-12-26-96cdb6f7",
-          "title": "Ukraine, Chypre du Nord, Pérou et États-Unis : les informations de la nuit",
-          "description": "Les principales actualités de ces dernières heures vues par la presse internationale.",
-          "url": "https://www.courrierinternational.com/article/pendant-que-vous-dormiez-ukraine-chypre-du-nord-perou-et-etats-unis-les-informations-de-la-nuit_297994",
-          "imageUrl": null,
-          "source": "Courrier International",
+          "id": "2026-12-27-97e1a8e0",
+          "title": "Des lieux, des vies: les «Drunken lectures» à Nairobi au Kenya, un espace de débats politiques",
+          "description": "En 2024, la génération Z (ou Gen Z) kényane a secoué la vie politique du pays quand une mobilisation contre la loi de finances a culminé dans la prise du Parlement par les manifestants. Depuis lors, elle s’exprime comme elle le peut dans un climat politique tendu, et s’organisent des espaces de débats politiques. C’est le cas des « Drunken lectures », (les « conférences ivres », en français), ou l'apéro philo à la kényane.",
+          "url": "https://www.rfi.fr/fr/podcasts/les-s%C3%A9ries-des-m%C3%A9dias-francophones-publics/20261227-des-lieux-des-vies-les-drunken-lectures-%C3%A0-nairobi-au-kenya-un-espace-de-d%C3%A9bats-politiques",
+          "imageUrl": "https://s.rfi.fr/media/display/098d0542-0209-11f2-91da-93f4f5b28d02/w:1024/p:16x9/Photo-Drunken-Lecture-1000563299.jpg",
+          "source": "RFI",
           "category": "geopolitique",
-          "publishedAt": "2026-12-26T04:31:34.000Z",
-          "fetchedAt": "2026-12-27T04:01:05.539Z"
+          "publishedAt": "2026-12-27T23:00:04.000Z",
+          "fetchedAt": "2026-12-28T04:00:55.286Z"
+        },
+        {
+          "id": "2026-12-27-e689aed3",
+          "title": "Cameroun: après la bousculade meurtrière au concert de Tiakola, les spectateurs font part de leur colère",
+          "description": "Le bilan de la bousculade survenue peu avant le concert du rappeur franco-congolais Tiakola samedi 6 décembre à Yaoundé s'est alourdi. Il est désormais de 21 morts et 31 blessés, selon un bilan provisoire. Les autorités se sont réunies autour du Premier ministre au cours d’une réunion de crise. Dans la capitale camerounaise, les blessés quittent progressivement les hôpitaux. Les spectateurs font part de leur colère.",
+          "url": "https://www.rfi.fr/fr/afrique/20261227-cameroun-apr%C3%A8s-la-bousculade-meurtri%C3%A8re-au-concert-de-tiakola-les-spectateurs-font-part-de-leur-col%C3%A8re",
+          "imageUrl": "https://s.rfi.fr/media/display/539c2c32-022f-11f2-951b-c96e65c7c051/w:1024/p:16x9/AFP-20261227-E3FJ7GU-v4-HighRes-CameroonMusicDisaster.jpg",
+          "source": "RFI",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-27T19:59:32.000Z",
+          "fetchedAt": "2026-12-28T04:00:55.286Z"
+        },
+        {
+          "id": "2026-12-27-aab400e9",
+          "title": "Finlande : l’engin volant abattu était bien un « missile russe Kh-101 », confirme l’enquête technique",
+          "description": "Le 23 décembre, ce missile chargé d’explosifs avait pénétré dans l’espace aérien finlandais depuis la Russie, et avait été traqué pendant trente-cinq minutes par des avions de chasse F/A-18 Hornet avant d’être intercepté dans le centre du pays, à Pyhäjärvi.",
+          "url": "https://www.lemonde.fr/international/article/2026/12/27/finlande-l-engin-volant-abattu-etait-bien-un-missile-russe-kh-101-confirme-l-enquete-technique_6825904_3210.html",
+          "imageUrl": null,
+          "source": "Le Monde - International",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-27T19:48:54.000Z",
+          "fetchedAt": "2026-12-28T04:00:54.967Z"
+        },
+        {
+          "id": "2026-12-27-6b7be1ed",
+          "title": "Le Cameroun sidéré après la bousculade meurtrière lors d’un concert du rappeur français Tiakola",
+          "description": "Au moins 21 personnes sont mortes samedi 26 décembre au cours d’un mouvement de foule qui s’est produit à l’entrée du stade de Yaoundé où devait se produire l’artiste. Après un autre concert à l’organisation défaillante en Côte d’Ivoire, Tiakola a décidé d’annuler sa tournée en Afrique.",
+          "url": "https://www.lemonde.fr/international/article/2026/12/27/le-cameroun-sidere-apres-la-bousculade-meurtriere-lors-d-un-concert-du-rappeur-francais-tiakola_6825902_3210.html",
+          "imageUrl": null,
+          "source": "Le Monde - International",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-27T18:20:42.000Z",
+          "fetchedAt": "2026-12-28T04:00:54.967Z"
+        },
+        {
+          "id": "2026-12-27-622f6322",
+          "title": "Chine: une cyberattaque dopée à l'IA vise plus d'une cinquantaine de sociétés",
+          "description": "Plus d'une cinquantaine de sociétés établies en Chine ont été victimes d'une vague de cyberattaque assistée par des outils d'intelligence artificielle. C'est la première vague de cyberattaque dopée à l'IA ciblant la Chine continentale. Pour certaines entreprises, les pertes provoquées par ce piratage de masse sont conséquentes.",
+          "url": "https://www.rfi.fr/fr/asie-pacifique/20261227-chine-une-cyberattaque-dop%C3%A9e-%C3%A0-l-ia-vise-plus-d-une-cinquantaine-de-soci%C3%A9t%C3%A9s",
+          "imageUrl": "https://s.rfi.fr/media/display/302e2f72-28d2-11ea-a09a-005056bff430/w:1024/p:16x9/2017-05-13t173515z_304122399_rc199e77ae50_rtrmadp_3_cyber-attack_0.jpg",
+          "source": "RFI",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-27T17:57:02.000Z",
+          "fetchedAt": "2026-12-28T04:00:55.286Z"
         }
       ]
     },
     {
-      "id": "cluster-14",
-      "topic": "RDC: l'épidémie d'Ebola fait plus de 7000 morts, la plus meurtrière du pays",
+      "id": "cluster-4",
+      "topic": "DIRECT - Le Bangladesh en état d'alerte avant le retour annoncé de l'ex-Première",
       "category": "geopolitique",
       "importance": 10,
       "articles": [
         {
-          "id": "2026-12-26-b56123dc",
-          "title": "RDC: l'épidémie d'Ebola fait plus de 7000 morts, la plus meurtrière du pays",
-          "description": "En République démocratique du Congo, l'épidémie d’Ebola vient de franchir les 7000 morts sur près de 14 000 cas confirmés, soit un taux de létalité d'environ 50 %, selon les dernières données des autorités de santé congolaises. Déclarée mi-mai cette année, c’est la plus meurtrière de l’histoire du pays.",
-          "url": "https://www.rfi.fr/fr/afrique/20261226-rdc-l-%C3%A9pid%C3%A9mie-d-ebola-fait-plus-de-7000-morts-la-plus-meutri%C3%A8re-du-pays",
-          "imageUrl": "https://s.rfi.fr/media/display/f297665e-fb5d-11f1-b4f1-93f4f5b28d02/w:1024/p:16x9/2026-12-09T100055Z-1709023852-RC23HLAQGH63-RTRMADP-3-YEAR-END-2026-PHOTOS-STORIES.jpg",
+          "id": "2026-12-28-a876d6d8",
+          "title": "DIRECT - Le Bangladesh en état d'alerte avant le retour annoncé de l'ex-Première ministre Sheikh Hasina",
+          "description": "L'ancienne Première ministre du Bangladesh, Sheikh Hasina, entend regagner son pays ce lundi 28 décembre, après plus de deux ans d'exil en Inde. Condamnée à mort par contumace, elle s'expose à une arrestation immédiate à son arrivée. La perspective de son retour a ravivé les tensions entre factions politiques rivales, tandis que les deux pays ont renforcé leur dispositif de sécurité à la frontière.",
+          "url": "https://www.rfi.fr/fr/asie-pacifique/20261228-direct-le-bangladesh-en-%C3%A9tat-d-alerte-avant-le-retour-annonc%C3%A9-de-l-ex-premi%C3%A8re-ministre-sheikh-hasina",
+          "imageUrl": "https://s.rfi.fr/media/display/28c10b6a-026e-11f2-b95c-216aed18483f/w:1024/p:16x9/AFP-20261228-E3GT9WU-v1-MidRes-BangladeshIndiaPoliticsUnrestHasina.jpg",
           "source": "RFI",
           "category": "geopolitique",
-          "publishedAt": "2026-12-26T21:33:03.000Z",
-          "fetchedAt": "2026-12-27T04:01:05.477Z"
+          "publishedAt": "2026-12-28T03:27:58.000Z",
+          "fetchedAt": "2026-12-28T04:00:55.286Z"
         },
         {
-          "id": "2026-12-26-c1f55f43",
-          "title": "Ebola en République démocratique du Congo : l’épidémie a fait plus de 7 000 morts, malgré des « signes positifs » dans quatre provinces",
-          "description": "« Nous avons les connaissances, les outils, et la détermination nécessaires pour mettre fin à cette épidémie », mais « nous avons besoin de la paix », a martelé le directeur général de l’OMS, Tedros Adhanom Ghebreyesus lors d’un déplacement dans l’un des foyers du virus en RDC, où des conflits freinent les soins.",
-          "url": "https://www.lemonde.fr/afrique/article/2026/12/26/ebola-en-republique-democratique-du-congo-l-epidemie-a-fait-plus-de-7-000-morts-malgre-des-signes-positifs-dans-quatre-provinces_6825496_3212.html",
+          "id": "2026-12-27-f1632881",
+          "title": "Sheikh Hasina, ex-Première ministre du Bangladesh, menacée d'arrestation à son retour",
+          "description": "L'ex-Première ministre bangladaise en fuite, Sheikh Hasina, sera immédiatement arrêtée si elle rentre au pays, a déclaré dimanche le procureur général du Bangladesh. Elle vit depuis deux ans en exil en Inde, condamnée à mort par contumace pour crimes contre l'humanité.",
+          "url": "https://www.france24.com/fr/asie-pacifique/20261227-sheikh-hasina-ex-premi%C3%A8re-ministre-du-bangladesh-menac%C3%A9e-d-arrestation-%C3%A0-son-retour",
+          "imageUrl": "https://s.france24.com/media/display/2f799cec-01ec-11f2-b0a5-dda51d11c6f2/w:1024/p:16x9/f1cc57c4824541b104b1c60509fae4ab157566a1.jpg",
+          "source": "France 24",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-27T11:53:53.000Z",
+          "fetchedAt": "2026-12-28T04:00:55.091Z"
+        }
+      ]
+    },
+    {
+      "id": "cluster-6",
+      "topic": "Aux États-Unis, des élus mettent en garde contre une offensive militaire à Cuba",
+      "category": "geopolitique",
+      "importance": 10,
+      "articles": [
+        {
+          "id": "2026-12-28-a87098ee",
+          "title": "Aux États-Unis, des élus mettent en garde contre une offensive militaire à Cuba",
+          "description": "De nombreux élus américains s'opposent à une intervention militaire à Cuba, alors que le renforcement des troupes en Floride et les déclarations de Donald Trump, dimanche, sur une \"chance de libérer\" l'île font craindre une attaque imminente. La Havane a vivement réagi en réaffirmant son droit à se défendre.",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261228-aux-%C3%A9tats-unis-des-%C3%A9lus-mettent-en-garde-contre-une-offensive-militaire-%C3%A0-cuba",
+          "imageUrl": "https://s.france24.com/media/display/d146d8d0-0261-11f2-ab13-93f4f5b28d02/w:1024/p:16x9/88d73a8224506b20b8b24f3d6f0435255577918d.jpg",
+          "source": "France 24",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-28T01:55:55.000Z",
+          "fetchedAt": "2026-12-28T04:00:55.091Z"
+        },
+        {
+          "id": "2026-12-27-6fa4e7e2",
+          "title": "Etats-Unis : des élus s’opposent à une offensive militaire à Cuba ; Donald Trump entretient le doute sur une possible opération",
+          "description": "« Nous ne pouvons pas laisser ce président plonger notre nation dans un énième conflit militaire anticonstitutionnel et irréfléchi », a écrit le sénateur démocrate Cory Booker, membre de la commission des affaires étrangères du Sénat. Les Etats-Unis ont repositionné, dernièrement, une vingtaine d’avions ravitailleurs en Floride, l’Etat le plus proche de l’île.",
+          "url": "https://www.lemonde.fr/international/article/2026/12/28/etats-unis-des-elus-s-opposent-a-une-offensive-militaire-a-cuba-tandis-que-donald-trump-entretient-le-doute-sur-une-possible-operation_6825922_3210.html",
           "imageUrl": null,
           "source": "Le Monde - International",
           "category": "geopolitique",
-          "publishedAt": "2026-12-26T11:38:29.000Z",
-          "fetchedAt": "2026-12-27T04:01:05.379Z"
-        }
-      ]
-    },
-    {
-      "id": "cluster-2",
-      "topic": "Boxing Day sales footfall down 11% year on year",
-      "category": "eco",
-      "importance": 6,
-      "articles": [
+          "publishedAt": "2026-12-27T23:15:02.000Z",
+          "fetchedAt": "2026-12-28T04:00:54.967Z"
+        },
         {
-          "id": "2026-12-26-fd50458b",
-          "title": "Boxing Day sales footfall down 11% year on year",
-          "description": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
-          "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a6dd/live/8fccf430-014d-11f2-b462-6bbda1ac84cb.jpg",
-          "source": "BBC Business",
-          "category": "eco",
-          "publishedAt": "2026-12-26T18:08:04.000Z",
-          "fetchedAt": "2026-12-27T04:01:11.327Z"
+          "id": "2026-12-27-0e3430fd",
+          "title": "Cuba: l'alliance Caricom se propose comme médiateur «diplomatique» dans la crise avec les États-Unis",
+          "description": "Tandis que Washington fait peser la menace d'une intervention militaire sur l'état insulaire, l'organisation caribéenne a proposé dimanche 27 décembre d'intervenir dans la crise afin de « désamorcer les tensions ». Elle fait part de ses préoccupations, tandis que des opérations militaires américaines ont eu lieu en Floride à proximité de l'île, et que son président Miguel Díaz-Canel a déclaré que Cuba ne se rendrait pas.",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261227-cuba-l-alliance-caricom-se-propose-comme-m%C3%A9diateur-diplomatique-dans-la-crise-avec-les-%C3%A9tats-unis",
+          "imageUrl": "https://s.rfi.fr/media/display/8192859c-1e56-11ef-9137-005056bf30b7/w:1024/p:16x9/2024-05-28T171326Z_2131446083_RC2YP7A3YQGG_RTRMADP_3_USA-CUBA.JPG",
+          "source": "RFI",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-27T16:56:30.000Z",
+          "fetchedAt": "2026-12-28T04:00:55.286Z"
+        },
+        {
+          "id": "2026-12-27-aa45b131",
+          "title": "En 2027, les États-Unis vont ouvrir davantage leurs portes aux travailleurs étrangers temporaires",
+          "description": "Bonne nouvelle pour les travailleurs étrangers temporaires : l’administration Trump va presque doubler, l’an prochain, le nombre de visas temporaires H-2B. Cela pourrait permettre aux employeurs américains d’embaucher plus d’étrangers.",
+          "url": "https://www.courrierinternational.com/article/visas-en-2027-les-etats-unis-vont-ouvrir-davantage-leurs-portes-aux-travailleurs-etrangers-temporaires_296020",
+          "imageUrl": null,
+          "source": "Courrier International",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-27T11:14:09.000Z",
+          "fetchedAt": "2026-12-28T04:00:55.294Z"
+        },
+        {
+          "id": "2026-12-27-bf874a68",
+          "title": "Cuba : un navire de guerre américain repéré au large de l'île",
+          "description": "Les passagers d'un bateau de croisière naviguant dans les Caraïbes ont repéré vendredi un navire de guerre américain au large de Cuba, à 12 km d'une plage située à dix heures de route de La Havane. Les exercices militaires américains se multiplient dans la zone, laissant planer la menace d'une intervention militaire des États-Unis sur l'île.",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-cuba-un-navire-de-guerre-am%C3%A9ricain-rep%C3%A9r%C3%A9-au-large-de-l-%C3%AEle",
+          "imageUrl": "https://s.france24.com/media/display/89dddefe-01e3-11f2-a886-216aed18483f/w:1024/p:16x9/capture-5ea6aba9.jpg",
+          "source": "France 24",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-27T10:53:44.000Z",
+          "fetchedAt": "2026-12-28T04:00:55.091Z"
         }
       ]
     },
     {
-      "id": "cluster-2",
-      "topic": "Élection présidentielle 2027 : voici la date limite pour s’inscrire sur les list",
+      "id": "cluster-4",
+      "topic": "How China’s EVs became an existential threat to the US",
       "category": "tech",
       "importance": 5,
       "articles": [
         {
-          "id": "2026-12-26-31485b8e",
-          "title": "Élection présidentielle 2027 : voici la date limite pour s’inscrire sur les listes électorales, et ce n’est pas la même pour tout le monde",
-          "description": "Pour voter à l'élection présidentielle de 2027, il faut être inscrit sur les listes électorales au plus tard le 5 mars 2027, ou le 1er avril dans quelques cas précis. Le scrutin a en effet été avancé aux 11 et 25 avril, a annoncé l'Élysée le 23 décembre 2026.",
-          "url": "https://www.numerama.com/politique/2406181-election-presidentielle-2027-la-date-limite-pour-sinscrire-sur-les-listes-electorales-et-pourquoi-elle-pourrait-encore-changer.html",
-          "imageUrl": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/vote-urne-election.jpg?resize=1600,900&key=3e6fbc1f",
-          "source": "Numerama",
+          "id": "2026-12-27-8f6a8cae",
+          "title": "How China’s EVs became an existential threat to the US",
+          "description": "A BYD cargo ship loads vehicles destined for overseas markets at Taicang Port area of Suzhou Port on December 21st, 2026, in Taicang, Jiangsu Province of China. | Photo: VCG via Getty Images\t\n\nFew people have watched the global auto industry transform from as close range as Michael Dunne. \nThe son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes. After studying the languages of China in college, Michael Dunne moved there in 1990 - when the country was still mostly on bicycles - and went on to build a market research firm later acquired by J.D. Power. He also served as president of GM's operations in Indonesia before relocating to California in 2015, where he watched Silicon Valley reshape the car business firsthand.\nNow the hea …\nRead the full story at The Verge.",
+          "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311011656.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "source": "The Verge",
           "category": "tech",
-          "publishedAt": "2026-12-26T15:30:00.000Z",
-          "fetchedAt": "2026-12-27T04:01:08.010Z"
+          "publishedAt": "2026-12-27T12:00:00.000Z",
+          "fetchedAt": "2026-12-28T04:00:58.944Z"
+        }
+      ]
+    },
+    {
+      "id": "cluster-8",
+      "topic": "The woman who went from bankruptcy to helping others with money woes",
+      "category": "eco",
+      "importance": 5,
+      "articles": [
+        {
+          "id": "2026-12-27-d7b207f7",
+          "title": "The woman who went from bankruptcy to helping others with money woes",
+          "description": "Joy Edwards, from Huddersfield, says she wants to \"pay it forward\" after her own cash struggles.",
+          "url": "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/573f/live/bc68d140-ffb7-11f1-8339-b1ccc0a8b0b9.jpg",
+          "source": "BBC Business",
+          "category": "eco",
+          "publishedAt": "2026-12-27T07:22:19.000Z",
+          "fetchedAt": "2026-12-28T04:01:02.771Z"
         }
       ]
     }
