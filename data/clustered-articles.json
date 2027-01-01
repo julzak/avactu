@@ -1,253 +1,198 @@
 {
-  "generatedAt": "2026-12-31T04:00:52.220Z",
+  "generatedAt": "2027-01-01T04:01:02.252Z",
   "clusterCount": 5,
   "clusters": [
     {
-      "id": "cluster-1",
-      "topic": "Nouvelle frappe au Liban, \"une continuité de la politique de Benjamin Netanyahu\"",
+      "id": "cluster-7",
+      "topic": "États-Unis: Donald Trump impose des droits de douane de 15% sur le cuivre raffin",
       "category": "geopolitique",
       "importance": 10,
       "articles": [
         {
-          "id": "2026-12-31-6112a4a2",
-          "title": "Nouvelle frappe au Liban, \"une continuité de la politique de Benjamin Netanyahu\"",
-          "description": "Un car a été frappé mercredi dans le nord du Liban par Israël, qui a affirmé qu'il transportait des armes pour le Hezbollah. \"Ça faisait longtemps qu'Israël n'avait pas frappé aussi profondément dans le Liban\", fait remarquer Stéphane Amar, correspondant pour France 24 à Jérusalem. \"Il y a une continuité de la politique de Benjamin Netanyahu (...) Gadi Eisenkot veut montrer qu'il sait défendre les intérêts stratégiques d'Israël.\"",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-nouvelle-frappe-au-liban-une-continuit%C3%A9-de-la-politique-de-benjamin-netanyahu",
-          "imageUrl": "https://s.france24.com/media/display/f5c382fc-0488-11f2-af7b-59ec80bf33d0/w:1024/p:16x9/NW330871-O-01-20261230-01.jpg",
-          "source": "France 24",
+          "id": "2027-01-01-c416bfd6",
+          "title": "États-Unis: Donald Trump impose des droits de douane de 15% sur le cuivre raffiné et affole les marchés",
+          "description": "Donald Trump a annoncé mercredi 30 décembre 2026 des droits de douane en deux vagues, qui commenceront à entrer en vigueur le 1er janvier, concernant les importations de cuivre raffiné aux États-Unis. Depuis l'annonce, les cours du cuivre flambent et les partenaires commerciaux grognent.",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20270101-%C3%A9tats-unis-donald-trump-impose-des-droits-de-douane-de-15-sur-le-cuivre-raffin%C3%A9-et-affole-les-march%C3%A9s",
+          "imageUrl": "https://s.rfi.fr/media/display/070561b8-0577-11f2-a1cd-dda51d11c6f2/w:1024/p:16x9/AFP-20261230-E3M637Z-v1-HighRes-UsPoliticsDiplomacyTrump.jpg",
+          "source": "RFI",
           "category": "geopolitique",
-          "publishedAt": "2026-12-31T03:18:23.000Z",
-          "fetchedAt": "2026-12-31T04:00:44.440Z"
+          "publishedAt": "2027-01-01T00:29:37.000Z",
+          "fetchedAt": "2027-01-01T04:00:50.896Z"
         },
         {
-          "id": "2026-12-31-7dc47c01",
-          "title": "Au moins 37 morts en lien avec une vague de chaleur extrême dans le nord-ouest de l’Argentine ; jusqu’à 55 °C relevés",
-          "description": "Dans la province de Jujuy, frontalière du Chili et de la Bolivie, où le bilan humain est le plus lourd, « on a atteint des températures qu’on n’avait vraiment jamais connues jusqu’ici », a déclaré le responsable de l’autorité sanitaire locale.",
-          "url": "https://www.lemonde.fr/international/article/2026/12/31/au-moins-37-morts-en-lien-avec-une-vague-de-chaleur-extreme-dans-le-nord-ouest-de-l-argentine-jusqu-a-55-c-releves_6826681_3210.html",
+          "id": "2026-12-31-d4767737",
+          "title": "Cuba: le président Miguel Dìaz-Canel convaincu qu'un «dialogue respectueux» est possible avec Washington",
+          "description": "Ce jeudi 31 décembre 2026, quelques jours après les frappes américianes sur La Havane, le président cubain Miguel Díaz-Canel s'est dit « convaincu » qu'un « dialogue respectueux » avec Washington était possible. Dans une publication sur son compte X, il estime que les « différends » avec les États-Unis pourraient être abordés dans ce cadre.",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261231-cuba-le-pr%C3%A9sident-miguel-d%C3%ACaz-canel-convaincu-qu-un-dialogue-respectueux-est-possible-avec-washington",
+          "imageUrl": "https://s.rfi.fr/media/display/d9525a38-0291-11f2-84b2-dda51d11c6f2/w:1024/p:16x9/AFP-20261227-E3FP3G3-v2-HighRes-ComboUsCubaDiplomacy.jpg",
+          "source": "RFI",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-31T22:24:54.000Z",
+          "fetchedAt": "2027-01-01T04:00:50.896Z"
+        },
+        {
+          "id": "2026-12-31-738dada4",
+          "title": "Cuba : un \"dialogue respectueux\" est possible avec les États-Unis, assure le président Diaz-Canel",
+          "description": "Un \"dialogue respectueux\" avec les États-Unis est \"possible\" pour aborder les \"différends\" avec Cuba, a assuré le président Miguel Diaz-Canel jeudi.",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261231-cuba-dialogue-respectueux-possible-%C3%A9tats-unis-assure-pr%C3%A9sident-diaz-canel",
+          "imageUrl": "https://s.france24.com/media/display/d4ee6d86-031f-11f2-9798-dda51d11c6f2/w:1024/p:16x9/2026-12-28T202629Z-1543403937-RC28HPAABFUE-RTRMADP-3-CUBA-CRISIS-USA-DIAZCANEL.jpg",
+          "source": "France 24",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-31T21:12:12.000Z",
+          "fetchedAt": "2027-01-01T04:00:50.858Z"
+        },
+        {
+          "id": "2026-12-31-aa821733",
+          "title": "Donald Trump interdit les transferts d’argent vers la Somalie à partir des Etats-Unis",
+          "description": "Le président américain accuse cet argent de financer le terrorisme, alors que de nombreuses familles en dépendent dans un pays où l’aide humanitaire s’est effondrée depuis 2024. Pour contourner la mesure, les transferts pourraient désormais s’effectuer en liquide et par des réseaux informels.",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/31/donald-trump-interdit-les-transferts-d-argent-vers-la-somalie-a-partir-des-etats-unis_6826995_3212.html",
           "imageUrl": null,
           "source": "Le Monde - International",
           "category": "geopolitique",
-          "publishedAt": "2026-12-31T01:18:45.000Z",
-          "fetchedAt": "2026-12-31T04:00:44.365Z"
+          "publishedAt": "2026-12-31T15:00:00.000Z",
+          "fetchedAt": "2027-01-01T04:00:50.831Z"
         },
         {
-          "id": "2026-12-30-be7d91c9",
-          "title": "Avant son départ de l'ONU, Antonio Guterres salue le travail de la Finul",
-          "description": "Le secrétaire général de l'ONU Antonio Guterres a salué, mercredi, le travail de la Force intérimaire des Nations unies au Liban (Finul), dont le mandat s'achève jeudi. Avant son départ de l'institution, il a aussi exhorté les Houthis à libérer les employés des Nations unies détenus au Yémen.",
-          "url": "https://www.france24.com/fr/moyen-orient/20261230-avant-depart-antonio-guterres-salue-finul-appelle-houthis-yemen-liberer-employes-onu-nations-unies-mandat-liban-humanitaire",
-          "imageUrl": "https://s.france24.com/media/display/bc779e40-04a9-11f2-aea7-595a5dbdf734/w:1024/p:16x9/2026-12-29T153227Z-475364196-RC2RHPAUCB2X-RTRMADP-3-CUBA-CRISIS-USA-UN.jpg",
-          "source": "France 24",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-30T23:38:21.000Z",
-          "fetchedAt": "2026-12-31T04:00:44.440Z"
-        },
-        {
-          "id": "2026-12-30-267e5524",
-          "title": "Des lieux, des vies: au Canada, l'univers fantastique du Duché de Bicolline",
-          "description": "Au Duché de Bicolline, ce sont des milliers de joueurs, venus des quatre coins du globe, qui se réunissent amicalement à différentes occasions durant l’année sur ce vaste domaine de 140 hectares (ou 1,4 km²). Ce lieu, consacré au jeu de rôle grandeur nature et à l’univers médiéval fantastique, est le plus important du genre en Amérique du Nord. La journaliste de Radio-Canada Elyse Allard a participé à la campagne militaire du mois de novembre, où les armes utilisées dans le jeu sont faites… de mousse.",
-          "url": "https://www.rfi.fr/fr/podcasts/les-s%C3%A9ries-des-m%C3%A9dias-francophones-publics/20261230-des-lieux-des-vies-au-canada-l-univers-fantastique-du-duch%C3%A9-de-bicolline",
-          "imageUrl": "https://s.rfi.fr/media/display/f91a4dde-046d-11f2-819f-dda51d11c6f2/w:1024/p:16x9/BICOLLINE-3de3.jpg",
-          "source": "RFI",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-30T23:37:45.000Z",
-          "fetchedAt": "2026-12-31T04:00:44.517Z"
-        },
-        {
-          "id": "2026-12-30-fb1df10f",
-          "title": "Israël frappe un car transportant des armes du Hezbollah dans le nord du Liban, le mouvement dément",
-          "description": "L'armée israélienne a déclaré mercredi avoir frappé un bus de transport de passagers immatriculé en Syrie, qui contiendrait une cargaison d'armes destinée au Hezbollah, dans la région de Tripoli, dans le nord du Liban. Le mouvement pro-iranien a condamné l'attaque, affirmant que les allégations israéliennes étaient \"sans fondement\".",
-          "url": "https://www.france24.com/fr/moyen-orient/20261230-isra%C3%ABl-a-frapp%C3%A9-un-car-transportant-des-armes-du-hezbollah-au-liban-le-mouvement-d%C3%A9ment",
-          "imageUrl": "https://s.france24.com/media/display/617736f0-0471-11f2-a42f-c96e65c7c051/w:1024/p:16x9/246b703eb4cc76c37de34788f7f0754f9e598c09.jpg",
-          "source": "France 24",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-30T16:52:22.000Z",
-          "fetchedAt": "2026-12-31T04:00:44.440Z"
-        },
-        {
-          "id": "2026-12-30-884d8f5f",
-          "title": "En RDC, de jeunes danseurs font vivre le Breakdance",
-          "description": "🇨🇩 À Kinshasa, le breakdance peine à s’imposer face aux préjugés et au manque d’opportunités. Mais malgré les obstacles, de jeunes danseurs défendent leur passion et cherchent à faire reconnaître leur discipline.",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-en-rdc-de-jeunes-danseurs-font-vivre-le-breakdance",
-          "imageUrl": "https://s.france24.com/media/display/954d7254-0468-11f2-b316-b345180e84f4/w:1024/p:16x9/Couv-RDC-Breakdance.jpg",
-          "source": "France 24",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-30T16:09:35.000Z",
-          "fetchedAt": "2026-12-31T04:00:44.440Z"
-        }
-      ]
-    },
-    {
-      "id": "cluster-2",
-      "topic": "Coupures de courant et frappes avant le début de la trêve du Nouvel An",
-      "category": "geopolitique",
-      "importance": 10,
-      "articles": [
-        {
-          "id": "2026-12-31-7aa7f194",
-          "title": "Coupures de courant et frappes avant le début de la trêve du Nouvel An",
-          "description": "La trêve entre Kiev et Moscou, censée durer 48 heures, arrive à un \"moment critique pour les Ukrainiens\", relève Emmanuelle Chaze, la correspondante de France 24 en direct de Kharkiv. Elle fait part de coupures de courant, de problèmes d'approvisionnement en eau et en chauffage, des transports qui ne fonctionnent plus normalement.",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-coupures-de-courant-et-frappes-avant-le-d%C3%A9but-de-la-tr%C3%AAve-du-nouvel-an",
-          "imageUrl": "https://s.france24.com/media/display/3e2c6504-0498-11f2-85e9-b345180e84f4/w:1024/p:16x9/NW330902-O-01-20261230.jpg",
-          "source": "France 24",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-31T03:03:15.000Z",
-          "fetchedAt": "2026-12-31T04:00:44.440Z"
-        },
-        {
-          "id": "2026-12-30-35bd5189",
-          "title": "🔴 Début de la trêve du Nouvel An après des frappes meurtrières entre l'Ukraine et la Russie",
-          "description": "",
-          "url": "https://www.france24.com/fr/europe/20261230-d%C3%A9but-de-la-tr%C3%AAve-du-nouvel-an-entre-la-russie-et-l-ukraine-apr%C3%A8s-de-nouvelles-frappes-meurtri%C3%A8res",
-          "imageUrl": "https://s.france24.com/media/display/b2c8b550-0436-11f2-8ea2-b345180e84f4/w:1280/p:16x9/6f82a46e53fd53734d435296d215a3cbd3f82c86.jpg",
-          "source": "France 24",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-30T21:11:53.000Z",
-          "fetchedAt": "2026-12-31T04:00:44.440Z"
-        },
-        {
-          "id": "2026-12-29-bb396d43",
-          "title": "Ukraine: après une nouvelle journée de frappes, début de la trêve du Nouvel An entre Kiev et Moscou",
-          "description": "La trêve du Nouvel An est entrée en vigueur ce mercredi 30 décembre 2026, à 23h01 en Ukraine (21h01 TU). La journée a été marquée par d'intenses échanges de frappes entre les deux pays. Juste avant l'entrée en vigueur de la trêve, les autorités prorusses locales de la région ukrainienne occupée de Lougansk ont fait état de frappes meurtrières de Kiev. Suivez notre direct.",
-          "url": "https://www.rfi.fr/fr/europe/20261229-direct-guerre-en-ukraine-des-explosions-retentissent-%C3%A0-kiev-apr%C3%A8s-une-alerte-aux-missiles-russes",
-          "imageUrl": "https://s.rfi.fr/media/display/de016e32-0496-11f2-a8e6-59ec80bf33d0/w:1024/p:16x9/2026-12-30T151912Z-1671812078-RC2FIPA4N5RY-RTRMADP-3-UKRAINE-CRISIS-ATTACK.jpg",
-          "source": "RFI",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-29T22:46:36.000Z",
-          "fetchedAt": "2026-12-31T04:00:44.517Z"
-        }
-      ]
-    },
-    {
-      "id": "cluster-6",
-      "topic": "Soudan : une attaque de drones frappe Gedaref, un caméraman d'Al Jazeera tué",
-      "category": "geopolitique",
-      "importance": 10,
-      "articles": [
-        {
-          "id": "2026-12-31-6c7e20de",
-          "title": "Soudan : une attaque de drones frappe Gedaref, un caméraman d'Al Jazeera tué",
-          "description": "Un hôtel de Gedaref, dans l'est du Soudan près de la frontière éthiopienne, a été touché par des frappes de drones, jeudi. La chaîne Al Jazeera rapporte qu'un de ses caméramans, Al-Tayeb Hassan, a été tué dans l'attaque.",
-          "url": "https://www.france24.com/fr/afrique/20261231-soudan-cameraman-al-jazeera-tue-dans-attaque-de-drones-gedaref-ethiopie-guerre-frontiere",
-          "imageUrl": "https://s.france24.com/media/display/08626748-81c2-11f0-91b2-005056a97e36/w:1024/p:16x9/000-72DU89J.jpg",
-          "source": "France 24",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-31T01:28:07.000Z",
-          "fetchedAt": "2026-12-31T04:00:44.440Z"
-        },
-        {
-          "id": "2026-12-30-1f0ba1f7",
-          "title": "L’Union européenne interdit l’importation de produits liés à la déforestation",
-          "description": "À partir de mercredi 30 décembre, il n'est plus possible d'importer dans l'Union européenne (UE) certains produits agricoles liés à la déforestation. Publié en 2023 et deux fois reporté, le règlement européen sur la déforestation importée est une avancée dans la protection de la planète, mais qui inquiète producteurs et négociants agricoles dans le monde.",
-          "url": "https://www.rfi.fr/fr/environnement/20261230-l-union-europ%C3%A9enne-interdit-l-importation-de-produits-li%C3%A9s-%C3%A0-la-d%C3%A9forestation",
-          "imageUrl": "https://s.rfi.fr/media/display/3250884c-14db-11ee-80b4-005056bfb2b6/w:1024/p:16x9/AP23031721177498.jpg",
-          "source": "RFI",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-30T13:19:02.000Z",
-          "fetchedAt": "2026-12-31T04:00:44.517Z"
-        },
-        {
-          "id": "2026-12-30-cc99b184",
-          "title": "Gemini, l’IA de Google, victime d’une cyberattaque",
-          "description": "Google a révélé qu’un “intrus” avait “exfiltré” des copies du code source de Gemini 4 Hydrogen et Gemini 4 Carbon, ses deux derniers modèles d’intelligence artificielle. L’incident constitue l’un des premiers cas connus d’accès au code d’un modèle développé par une grande entreprise de la tech, souligne “The Wall Street Journal”.",
-          "url": "https://www.courrierinternational.com/article/tech-gemini-l-ia-de-google-victime-d-une-cyberattaque_298927",
+          "id": "2026-12-31-3f17e81f",
+          "title": "Donald Trump signe une loi interdisant l’importation et la vente de voitures de plusieurs pays, dont la Chine, aux Etats-Unis pendant au moins quinze ans",
+          "description": "Le projet de loi avait été adopté par le Congrès américain le 17 décembre, après le scandale impliquant le géant des semi-conducteurs Nvidia. Il fait suite à une réglementation de l’ex-président Joe Biden.",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/31/donald-trump-signe-une-loi-interdisant-l-importation-et-la-vente-de-voitures-de-plusieurs-pays-dont-la-chine-aux-etats-unis-pendant-au-moins-quinze-ans_6826993_3234.html",
           "imageUrl": null,
-          "source": "Courrier International",
+          "source": "Le Monde - International",
           "category": "geopolitique",
-          "publishedAt": "2026-12-30T12:00:11.000Z",
-          "fetchedAt": "2026-12-31T04:00:44.408Z"
+          "publishedAt": "2026-12-31T14:37:45.000Z",
+          "fetchedAt": "2027-01-01T04:00:50.831Z"
+        },
+        {
+          "id": "2026-12-31-bf4dd16b",
+          "title": "Chez les Cubains de Miami, l’espoir tenace d’une chute du castrisme : « J’ai voté pour Trump parce qu’il combat les communistes »",
+          "description": "Une partie de la diaspora cubaine a salué les frappes américaines sur le port de La Havane du 28 décembre, fidèle à son anticommunisme né du rejet de la révolution castriste. Mais derrière l’euphorie de ces exilés qui ne rêvent plus d’un retour au pays, les nouvelles générations, plus américanisées, privilégient une solution négociée.",
+          "url": "https://www.lemonde.fr/international/article/2026/12/31/chez-les-cubains-de-miami-l-espoir-tenace-d-une-chute-du-castrisme-j-ai-vote-pour-trump-parce-qu-il-combat-les-communistes_6826989_3210.html",
+          "imageUrl": null,
+          "source": "Le Monde - International",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-31T14:00:06.000Z",
+          "fetchedAt": "2027-01-01T04:00:50.831Z"
         }
       ]
     },
     {
       "id": "cluster-8",
-      "topic": "Un anonyme affirme avoir résolu une partie de la « grande unification » des math",
-      "category": "tech",
+      "topic": "France: un «même acteur malveillant» soupçonné derrière les cyberattaques contre",
+      "category": "geopolitique",
       "importance": 10,
       "articles": [
         {
-          "id": "2026-12-30-df398d60",
-          "title": "Un anonyme affirme avoir résolu une partie de la « grande unification » des maths, et les ordinateurs n’ont trouvé aucune erreur pour l’instant",
-          "description": "C'est l'un des plus grands chantiers des mathématiques depuis soixante ans : un compte anonyme affirme en avoir bouclé une large part, dans 18 millions de lignes de code. Les ordinateurs chargés de les vérifier n'ont trouvé aucune erreur. Reste à savoir si le code démontre bien ce qu'il prétend.",
-          "url": "https://www.numerama.com/tech/2410587-un-anonyme-affirme-avoir-resolu-une-partie-de-la-grande-unification-des-maths-et-les-ordinateurs-nont-trouve-aucune-erreur-pour-linstant.html",
-          "imageUrl": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/mathematiciens-theorie.jpg?resize=1600,900&key=570a83af",
-          "source": "Numerama",
-          "category": "tech",
-          "publishedAt": "2026-12-30T17:00:00.000Z",
-          "fetchedAt": "2026-12-31T04:00:46.696Z"
+          "id": "2026-12-31-2f89304d",
+          "title": "France: un «même acteur malveillant» soupçonné derrière les cyberattaques contre les sites des services publics",
+          "description": "Le parquet de Paris a indiqué jeudi 31 décembre 2026 soupçonner un « même acteur malveillant » derrière les récentes cyberattaques ayant visé des sites de l'État, dont l'Assemblée nationale, le cadastre ou le service des permis de conduire.",
+          "url": "https://www.rfi.fr/fr/france/20261231-france-un-m%C3%AAme-acteur-malveillant-soup%C3%A7onn%C3%A9-derri%C3%A8re-les-cyberattaques-contre-les-sites-des-services-publics",
+          "imageUrl": "https://s.rfi.fr/media/display/5f48beda-056b-11f2-8586-dda51d11c6f2/w:1024/p:16x9/AP26364311227898.jpg",
+          "source": "RFI",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-31T23:53:06.000Z",
+          "fetchedAt": "2027-01-01T04:00:50.896Z"
         },
         {
-          "id": "2026-12-30-99909581",
-          "title": "Le service de paiement en ligne des amendes Antai a rouvert après une cyberattaque",
-          "description": "Le ministère de l’intérieur avait annoncé le 24 décembre, suspendre à titre conservatoire l’accès au site de l’Agence nationale de traitement automatisé des infractions (Antai).",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/30/le-service-de-paiement-en-ligne-des-amendes-antai-a-rouvert-apres-une-cyberattaque_6826609_3224.html",
+          "id": "2026-12-31-10a7bacb",
+          "title": "Les derniers vœux d’Emmanuel Macron : un bilan contesté et un héritage compliqué",
+          "description": "En ce 31 décembre, jour de l’ultime discours de fin d’année d’Emmanuel Macron, les médias étrangers dressent des bilans sur ses dix années à la présidence. Succession de crises, verticalité et concentration du pouvoir… La responsabilité du dirigeant français dans l’état actuel du pays, extrêmement compliqué à gouverner, est soulignée par la presse espagnole.",
+          "url": "https://www.courrierinternational.com/article/vu-d-espagne-les-derniers-v-ux-d-emmanuel-macron-un-bilan-conteste-et-un-heritage-complique_299059",
           "imageUrl": null,
-          "source": "Le Monde - Pixels",
-          "category": "tech",
-          "publishedAt": "2026-12-30T15:51:32.000Z",
-          "fetchedAt": "2026-12-31T04:00:46.616Z"
-        },
-        {
-          "id": "2026-12-30-84664036",
-          "title": "Après « une vague de cyberattaques d’une intensité sans précédent », le gouvernement veut « accélérer » la sécurisation des systèmes informatiques",
-          "description": "Le premier ministre, Sébastien Lecornu, a demandé à l’Anssi de « renforcer ses capacités d’intervention auprès des ministères » et fixera, dès janvier, « à chaque ministre ses priorités en matière de cybersécurité ».",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/30/pour-lutter-contre-la-vague-de-cyberattaques-sans-precedent-et-les-menaces-de-l-ia-sebastien-lecornu-veut-accelerer-la-securisation-des-systemes-informatiques_6826594_823448.html",
-          "imageUrl": null,
-          "source": "Le Monde - Pixels",
-          "category": "tech",
-          "publishedAt": "2026-12-30T13:18:13.000Z",
-          "fetchedAt": "2026-12-31T04:00:46.616Z"
-        },
-        {
-          "id": "2026-12-30-8aa2a195",
-          "title": "Ce bâtiment belge a plus d’un siècle, et il referme ses fissures tout seul",
-          "description": "Le béton, sous certaines conditions, peut réparer seul ses propres fissures. Un mécanisme ancien, pas toujours très bien compris, qui semble fonctionner pendant plus d'un siècle si l'on en croit ces nouveaux travaux.",
-          "url": "https://www.numerama.com/sciences/2410243-ce-batiment-belge-a-plus-dun-siecle-et-il-referme-ses-fissures-tout-seul.html",
-          "imageUrl": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/1-s20-s1296207426002566-gr2-lrg.jpg?resize=1600,900&key=2906eb82",
-          "source": "Numerama",
-          "category": "tech",
-          "publishedAt": "2026-12-30T12:30:00.000Z",
-          "fetchedAt": "2026-12-31T04:00:46.696Z"
-        },
-        {
-          "id": "2026-12-30-4d3216ae",
-          "title": "605 satellites pour connecter la Lune : SpaceX dévoile Lunarlink, un Starlink lunaire qui écrase le projet européen et ses 5 satellites",
-          "description": "SpaceX a demandé au régulateur américain l'autorisation de déployer Lunarlink, une constellation de 605 satellites pour couvrir la Lune et la route qui y mène. Le programme européen a aussi un projet, Moonlight, mais bien plus modeste.",
-          "url": "https://www.numerama.com/tech/2410199-605-satellites-pour-connecter-la-lune-spacex-devoile-lunarlink-un-starlink-lunaire-qui-ecrase-le-projet-europeen-et-ses-5-satellites.html",
-          "imageUrl": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/lunarlink.jpg?resize=1600,900&key=c5edcf9c",
-          "source": "Numerama",
-          "category": "tech",
-          "publishedAt": "2026-12-30T10:21:48.000Z",
-          "fetchedAt": "2026-12-31T04:00:46.696Z"
-        },
-        {
-          "id": "2026-12-30-f484e229",
-          "title": "« su » ou « sudo » sans mot de passe : des agents IA dénichent une faille enfouie depuis 26 ans dans la glibc, la bibliothèque au cœur de Linux",
-          "description": "La start-up Wakefield a publié le 29 décembre 2026 les détails d'une faille qui permet à un simple utilisateur de prendre le contrôle total de nombreux systèmes Linux, sans mot de passe administrateur. Un correctif est disponible depuis le 8 décembre.",
-          "url": "https://www.numerama.com/cyberguerre/2410229-su-ou-sudo-sans-mot-de-passe-des-agents-ia-denichent-une-faille-enfouie-depuis-26-ans-dans-la-glibc-la-bibliotheque-au-coeur-de-linux.html",
-          "imageUrl": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/virements-15.png?resize=1600,900&key=173d4fa7",
-          "source": "Numerama",
-          "category": "tech",
-          "publishedAt": "2026-12-30T10:16:40.000Z",
-          "fetchedAt": "2026-12-31T04:00:46.696Z"
+          "source": "Courrier International",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-31T15:34:02.000Z",
+          "fetchedAt": "2027-01-01T04:00:51.072Z"
         }
       ]
     },
     {
-      "id": "cluster-1",
-      "topic": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights ",
-      "category": "eco",
-      "importance": 7,
+      "id": "cluster-10",
+      "topic": "Australie, Ukraine, France... Les images des célébrations du Nouvel An dans le m",
+      "category": "geopolitique",
+      "importance": 10,
       "articles": [
         {
-          "id": "2026-12-31-0579597d",
-          "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
-          "description": "Questions are being raised about Britain's energy security and the system's increasing cost.",
-          "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/41e2/live/2e0bedd0-fdf3-11f1-83aa-1be806eb3ef7.jpg",
-          "source": "BBC Business",
+          "id": "2026-12-31-02c31a9a",
+          "title": "Australie, Ukraine, France... Les images des célébrations du Nouvel An dans le monde",
+          "description": "Des premières célébrations dans le Pacifique aux derniers coups de minuit sur le continent américain, la planète bascule progressivement en 2027. Feux d'artifice et rassemblements populaires : au fil des fuseaux horaires, les pays accueillent tour à tour la nouvelle année. Tour d'horizon des célébrations aux quatre coins du monde.",
+          "url": "https://www.rfi.fr/fr/monde/20261231-australie-ukraine-france-les-images-des-c%C3%A9l%C3%A9brations-du-nouvel-an-dans-le-monde",
+          "imageUrl": "https://s.rfi.fr/media/display/d97c5e20-0564-11f2-b0c6-c96e65c7c051/w:1024/p:16x9/AP26365754520671.jpg",
+          "source": "RFI",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-31T23:35:20.000Z",
+          "fetchedAt": "2027-01-01T04:00:50.896Z"
+        },
+        {
+          "id": "2026-12-31-07566b9f",
+          "title": "Les célébrations du Nouvel An 2027 à travers le monde",
+          "description": "Le Pacifique a ouvert le bal des célébrations du Nouvel An, avant que la planète ne bascule progressivement en 2027 aux sons et lumières des feux d'artifice. Retrouvez en images, au fil des fuseaux horaires, le passage à la nouvelle année aux quatre coins du monde.",
+          "url": "https://www.france24.com/fr/asie-pacifique/20261231-les-c%C3%A9l%C3%A9brations-du-nouvel-an-2027-%C3%A0-travers-le-monde",
+          "imageUrl": "https://s.france24.com/media/display/5dc26dd2-0506-11f2-8f99-dda51d11c6f2/w:1024/p:16x9/2026-12-31T101133Z-1917667224-RC2YIPA6SGW9-RTRMADP-3-NEW-YEAR-AUSTRALIA-FIREWORKS.jpg",
+          "source": "France 24",
+          "category": "geopolitique",
+          "publishedAt": "2026-12-31T12:25:37.000Z",
+          "fetchedAt": "2027-01-01T04:00:50.858Z"
+        }
+      ]
+    },
+    {
+      "id": "cluster-8",
+      "topic": "Polémique chez Kering après la diffusion d’une vidéo où Luca de Meo traite ses c",
+      "category": "eco",
+      "importance": 10,
+      "articles": [
+        {
+          "id": "2026-12-31-21e0bb54",
+          "title": "Polémique chez Kering après la diffusion d’une vidéo où Luca de Meo traite ses clients de « vaches à lait » et de « fous »",
+          "description": "Le directeur général du groupe de luxe Kering a présenté ses excuses dans une vidéo sur LinkedIn après que plusieurs extraits d’une assemblée interne, où il qualifie ses clients de « vaches » à lait et de « fous », ont été publiés.",
+          "url": "https://www.lemonde.fr/economie/video/2026/12/31/polemique-chez-kering-apres-la-diffusion-d-une-video-ou-luca-de-meo-traite-ses-clients-de-vaches-a-lait-et-de-fous_6827008_3234.html",
+          "imageUrl": null,
+          "source": "Le Monde - Économie",
           "category": "eco",
-          "publishedAt": "2026-12-31T00:07:05.000Z",
-          "fetchedAt": "2026-12-31T04:00:49.372Z"
+          "publishedAt": "2026-12-31T17:23:02.000Z",
+          "fetchedAt": "2027-01-01T04:00:58.328Z"
+        },
+        {
+          "id": "2026-12-31-57faf930",
+          "title": "Une année 2026 tumultueuse sur les marchés",
+          "description": "Les matières premières sont un des puissants baromètres de l’état du monde. 2026 ne déroge pas à la règle, rythmée par les chocs géopolitiques et les aléas climatiques. Bilan en trois mots-clés : volatilité, sécurité énergétique et El Niño.",
+          "url": "https://www.rfi.fr/fr/podcasts/chronique-des-mati%C3%A8res-premi%C3%A8res/20261231-une-ann%C3%A9e-2026-tumultueuse-sur-les-march%C3%A9s",
+          "imageUrl": "https://s.rfi.fr/media/display/923bcefa-ab9c-11f1-b5cd-005056bf30b7/w:1024/p:16x9/AP26250323129749.jpg",
+          "source": "RFI - Économie",
+          "category": "eco",
+          "publishedAt": "2026-12-31T06:12:58.000Z",
+          "fetchedAt": "2027-01-01T04:00:58.238Z"
+        },
+        {
+          "id": "2026-12-30-f5556a9e",
+          "title": "En Russie, le caviar rouge, un classique de moins en moins accessible",
+          "description": "C’est un incontournable de la table du Nouvel An : le caviar rouge, à base d’œufs de saumon, est un produit national de fête en Russie. En principe beaucoup plus abordable que son « cousin », le caviar noir, il est pourtant en train de basculer dans la catégorie des produits de luxe. Les prix en rayon ont pratiquement doublé par rapport à l'année passée. La raison : une pêche très en deçà des attentes et des volumes habituels.",
+          "url": "https://www.rfi.fr/fr/podcasts/chronique-des-mati%C3%A8res-premi%C3%A8res/20261230-en-russie-le-caviar-rouge-un-classique-de-moins-en-moins-accessible",
+          "imageUrl": "https://s.rfi.fr/media/display/867336da-4bde-11ec-92af-005056bfb2b6/w:1024/p:16x9/000_9T66EZ.jpg",
+          "source": "RFI - Économie",
+          "category": "eco",
+          "publishedAt": "2026-12-30T16:15:31.000Z",
+          "fetchedAt": "2027-01-01T04:00:58.238Z"
+        }
+      ]
+    },
+    {
+      "id": "cluster-10",
+      "topic": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+      "category": "tech",
+      "importance": 5,
+      "articles": [
+        {
+          "id": "2026-12-31-697064f7",
+          "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+          "description": "Misidentified as fungus, humans apparently prepared them and stored them in the soil.",
+          "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+          "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1486128235-1152x648.jpg",
+          "source": "Ars Technica",
+          "category": "tech",
+          "publishedAt": "2026-12-31T13:00:55.000Z",
+          "fetchedAt": "2027-01-01T04:00:58.331Z"
         }
       ]
     }
