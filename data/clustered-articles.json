@@ -1,45 +1,275 @@
 {
-  "generatedAt": "2027-01-01T04:01:02.252Z",
+  "generatedAt": "2027-01-02T04:01:04.607Z",
   "clusterCount": 5,
   "clusters": [
     {
-      "id": "cluster-7",
-      "topic": "États-Unis: Donald Trump impose des droits de douane de 15% sur le cuivre raffin",
+      "id": "cluster-1",
+      "topic": "Assassinats de responsables et attaques chimiques : la justification des frappes",
       "category": "geopolitique",
       "importance": 10,
       "articles": [
         {
-          "id": "2027-01-01-c416bfd6",
-          "title": "États-Unis: Donald Trump impose des droits de douane de 15% sur le cuivre raffiné et affole les marchés",
-          "description": "Donald Trump a annoncé mercredi 30 décembre 2026 des droits de douane en deux vagues, qui commenceront à entrer en vigueur le 1er janvier, concernant les importations de cuivre raffiné aux États-Unis. Depuis l'annonce, les cours du cuivre flambent et les partenaires commerciaux grognent.",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20270101-%C3%A9tats-unis-donald-trump-impose-des-droits-de-douane-de-15-sur-le-cuivre-raffin%C3%A9-et-affole-les-march%C3%A9s",
-          "imageUrl": "https://s.rfi.fr/media/display/070561b8-0577-11f2-a1cd-dda51d11c6f2/w:1024/p:16x9/AFP-20261230-E3M637Z-v1-HighRes-UsPoliticsDiplomacyTrump.jpg",
-          "source": "RFI",
-          "category": "geopolitique",
-          "publishedAt": "2027-01-01T00:29:37.000Z",
-          "fetchedAt": "2027-01-01T04:00:50.896Z"
-        },
-        {
-          "id": "2026-12-31-d4767737",
-          "title": "Cuba: le président Miguel Dìaz-Canel convaincu qu'un «dialogue respectueux» est possible avec Washington",
-          "description": "Ce jeudi 31 décembre 2026, quelques jours après les frappes américianes sur La Havane, le président cubain Miguel Díaz-Canel s'est dit « convaincu » qu'un « dialogue respectueux » avec Washington était possible. Dans une publication sur son compte X, il estime que les « différends » avec les États-Unis pourraient être abordés dans ce cadre.",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261231-cuba-le-pr%C3%A9sident-miguel-d%C3%ACaz-canel-convaincu-qu-un-dialogue-respectueux-est-possible-avec-washington",
-          "imageUrl": "https://s.rfi.fr/media/display/d9525a38-0291-11f2-84b2-dda51d11c6f2/w:1024/p:16x9/AFP-20261227-E3FP3G3-v2-HighRes-ComboUsCubaDiplomacy.jpg",
-          "source": "RFI",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-31T22:24:54.000Z",
-          "fetchedAt": "2027-01-01T04:00:50.896Z"
-        },
-        {
-          "id": "2026-12-31-738dada4",
-          "title": "Cuba : un \"dialogue respectueux\" est possible avec les États-Unis, assure le président Diaz-Canel",
-          "description": "Un \"dialogue respectueux\" avec les États-Unis est \"possible\" pour aborder les \"différends\" avec Cuba, a assuré le président Miguel Diaz-Canel jeudi.",
-          "url": "https://www.france24.com/fr/am%C3%A9riques/20261231-cuba-dialogue-respectueux-possible-%C3%A9tats-unis-assure-pr%C3%A9sident-diaz-canel",
-          "imageUrl": "https://s.france24.com/media/display/d4ee6d86-031f-11f2-9798-dda51d11c6f2/w:1024/p:16x9/2026-12-28T202629Z-1543403937-RC28HPAABFUE-RTRMADP-3-CUBA-CRISIS-USA-DIAZCANEL.jpg",
+          "id": "2027-01-02-d353e80b",
+          "title": "Assassinats de responsables et attaques chimiques : la justification des frappes en Iran par Trump",
+          "description": "Pour justifier les frappes en Iran, \"Donald Trump ne parle plus seulement du nucléaire iranien\", relève Matthieu Mabin, correspondant pour France 24 à Washington, qui décrypte la communication de Donald Trump sur son réseau social. Il évoque des projets d'assassinat, le développement d'armes chimiques et des projets d'attentats en Occident, ou d'attaques contre le transport maritime international et le commerce mondial. \"Nous sommes loin des objectifs de non-prolifération nucléaire.\"",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20270102-assassinats-de-responsables-et-attaques-chimiques-la-justification-des-frappes-en-iran-par-trump",
+          "imageUrl": "https://s.france24.com/media/display/64a292fc-064c-11f2-b734-dda51d11c6f2/w:1024/p:16x9/NW332026-O-01-20270102-01.jpg",
           "source": "France 24",
           "category": "geopolitique",
-          "publishedAt": "2026-12-31T21:12:12.000Z",
-          "fetchedAt": "2027-01-01T04:00:50.858Z"
+          "publishedAt": "2027-01-02T01:48:04.000Z",
+          "fetchedAt": "2027-01-02T04:00:54.133Z"
+        },
+        {
+          "id": "2027-01-02-d505f56b",
+          "title": "🔴 En direct : les États-Unis et Israël frappent l'Iran, Téhéran avertit de \"lourdes conséquences\"",
+          "description": "",
+          "url": "https://www.france24.com/fr/moyen-orient/20270102-%F0%9F%94%B4-en-direct-etats-unis-israel-frappent-nouveau-iran-donald-trump-eisenkot-hezbollah",
+          "imageUrl": "https://s.france24.com/media/display/ccca6762-0645-11f2-83e7-b345180e84f4/w:1280/p:16x9/AP27002024196837.jpg",
+          "source": "France 24",
+          "category": "geopolitique",
+          "publishedAt": "2027-01-02T00:35:23.000Z",
+          "fetchedAt": "2027-01-02T04:00:54.133Z"
+        },
+        {
+          "id": "2027-01-01-157a93b2",
+          "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+          "description": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+          "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e1ce/live/b1c52810-0638-11f2-b462-6bbda1ac84cb.jpg",
+          "source": "BBC World",
+          "category": "geopolitique",
+          "publishedAt": "2027-01-01T23:42:46.000Z",
+          "fetchedAt": "2027-01-02T04:00:57.221Z"
+        },
+        {
+          "id": "2027-01-01-00028bba",
+          "title": "DIRECT - Les États-Unis et Israël frappent l'Iran, Téhéran riposte en ciblant l'État hébreu et les pays du Golfe",
+          "description": "Des explosions ont été entendues dans les villes iraniennes de Téhéran, Machhad et Ispahan dans la nuit du vendredi 1er au samedi 2 janvier. Les États-Unis et Israël ont ensuite confirmé mener des frappes conjointes contre la République islamique, laquelle a commencé à répliquer en tirant des missiles en direction de l'État hébreu et de plusieurs pays du Golfe. L'espace aérien du Moyen-Orient se ferme peu à peu face à la reprise des hostilités.",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20270101-en-direct-iran-des-explosions-entendues-dans-le-centre-de-t%C3%A9h%C3%A9ran-%C3%A0-machhad-et-%C3%A0-ispahan",
+          "imageUrl": "https://s.rfi.fr/media/display/7df9e83e-0644-11f2-9e27-dda51d11c6f2/w:1024/p:16x9/GUERRE-ISRAEL-IRAN-MISSILES.jpg",
+          "source": "RFI",
+          "category": "geopolitique",
+          "publishedAt": "2027-01-01T23:01:42.000Z",
+          "fetchedAt": "2027-01-02T04:00:53.583Z"
+        },
+        {
+          "id": "2027-01-01-c587b0f5",
+          "title": "EN DIRECT, Iran : ​Donald Trump annonce que les Etats-Unis ont bombardé massivement l’Iran pour « éradiquer » les gardiens de la révolution ; Israël confirme une opération « conjointe »",
+          "description": "Les frappes visent les capacités nucléaires et militaires de l’Iran, a dit le premier ministre israélien, Gadi Eisenkot. Dans un message publié sur Truth Social, le président américain évoque « la conduite de plus en plus audacieuse de l’Iran ces derniers mois », énumérant une série d’actes menaçants attribués à Téhéran. Plusieurs pays du Moyen-Orient ont signalé des explosions et des missiles dans leur espace aérien, après le lancement de l’offensive.",
+          "url": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-iran-des-explosions-entendues-a-teheran-et-a-machhad-deuxieme-ville-du-pays_6827344_3210.html",
+          "imageUrl": null,
+          "source": "Le Monde - International",
+          "category": "geopolitique",
+          "publishedAt": "2027-01-01T22:45:31.000Z",
+          "fetchedAt": "2027-01-02T04:00:53.498Z"
+        },
+        {
+          "id": "2027-01-01-6917c771",
+          "title": "L’Iran se dit “prêt” à une reprise de la guerre, alors que Trump envisagerait de nouvelles frappes",
+          "description": "Des médias américains ont fait état d’une réunion sur le sujet, mercredi, entre le président des États-Unis et ses plus proches conseillers dans sa résidence de Mar-a-Lago, sans toutefois prendre de décision. Jeudi, Donald Trump a affirmé qu’il n’y avait “rien d’imminent”, mais a jugé que Téhéran “se comportait mal”.",
+          "url": "https://www.courrierinternational.com/article/geopolitique-l-iran-se-dit-pret-a-une-reprise-de-la-guerre-alors-que-trump-envisagerait-de-nouvelles-frappes_299148",
+          "imageUrl": null,
+          "source": "Courrier International",
+          "category": "geopolitique",
+          "publishedAt": "2027-01-01T04:30:08.000Z",
+          "fetchedAt": "2027-01-02T04:00:53.696Z"
+        }
+      ]
+    },
+    {
+      "id": "cluster-4",
+      "topic": "Venezuela, un an après la chute de Maduro: «On vit comme des pauvres dans un pay",
+      "category": "geopolitique",
+      "importance": 10,
+      "articles": [
+        {
+          "id": "2027-01-01-3009c148",
+          "title": "Venezuela, un an après la chute de Maduro: «On vit comme des pauvres dans un pays de riches»",
+          "description": "Cela fait presqu'un an que Nicolas Maduro ne gouverne plus le Venezuela. Dans la nuit du 2 au 3 janvier 2026, il était capturé par des troupes d'élite américaines. Une opération spectaculaire et l'espoir pour des millions de Vénézuéliens d'une vie moins dure. Un an après, le pays reste dirigé par l'ancienne vice-présidente de Nicolas Maduro, Delcy Rodriguez, et le quotidien des Vénézuéliens ne s'est pas vraiment arrangé.",
+          "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20270101-venezuela-un-an-apr%C3%A8s-la-chute-de-maduro-on-vit-comme-des-pauvres-dans-un-pays-de-riches",
+          "imageUrl": "https://s.rfi.fr/media/display/eaecb7c4-062f-11f2-8b4a-b345180e84f4/w:1024/p:16x9/AP26008512494458.jpg",
+          "source": "RFI",
+          "category": "geopolitique",
+          "publishedAt": "2027-01-01T23:02:55.000Z",
+          "fetchedAt": "2027-01-02T04:00:53.583Z"
+        },
+        {
+          "id": "2027-01-01-76be8ae3",
+          "title": "Au Royaume-Uni, une loi pionnière entre en vigueur pour une génération sans tabac",
+          "description": "À partir du 1er janvier, les Britanniques nés après 2008 ne pourront plus acheter de tabac. Une mesure pionnière en Europe pour empêcher l'entrée dans le tabagisme de toute une génération.",
+          "url": "https://www.france24.com/fr/europe/20270101-au-royaume-uni-une-loi-pionni%C3%A8re-entre-en-vigueur-pour-une-g%C3%A9n%C3%A9ration-sans-tabac",
+          "imageUrl": "https://s.france24.com/media/display/7c0933e8-058d-11f2-a361-595a5dbdf734/w:1024/p:16x9/9093c53f8e255f53bb864c1218854b005f0a820a.jpg",
+          "source": "France 24",
+          "category": "geopolitique",
+          "publishedAt": "2027-01-01T20:15:15.000Z",
+          "fetchedAt": "2027-01-02T04:00:54.133Z"
+        },
+        {
+          "id": "2027-01-01-0ebb2715",
+          "title": "Mali: une frappe de drone de l'armée tue 15 civils dans la région de Ménaka",
+          "description": "Au Mali, 15 civils ont été tués, mardi 29 décembre, par une frappe de drone de l'armée dans la région de Ménaka. L'Etat-major n'a pas communiqué sur cette frappe, mais c'est ce que RFI a pu recouper auprès de nombreuses sources locales. La région de Ménaka est largement contrôlée par les jihadistes du groupe État islamique. L'armée malienne et ses partenaires russes de l'Africa Corps y mènent régulièrement des opérations antiterroristes, mais cette frappe de drone n'a fait que des victimes civiles.",
+          "url": "https://www.rfi.fr/fr/afrique/20270101-mali-une-frappe-de-drone-de-l-arm%C3%A9e-tue-15-civils-dans-la-r%C3%A9gion-de-m%C3%A9naka",
+          "imageUrl": "https://s.rfi.fr/media/display/45b18960-d635-11ee-adbb-005056a97e36/w:1024/p:16x9/000_8VX6MA.jpg",
+          "source": "RFI",
+          "category": "geopolitique",
+          "publishedAt": "2027-01-01T19:02:22.000Z",
+          "fetchedAt": "2027-01-02T04:00:53.583Z"
+        },
+        {
+          "id": "2027-01-01-6e02cb83",
+          "title": "A Kiev, des adieux à un soldat dans un cimetière à une soirée festive en club techno, un réveillon entre gravité et détermination : « J’aimerais que ça aille mieux en 2027, mais on n’y croit plus vraiment »",
+          "description": "Au cours des trois derniers jours de l’année 2026, « Le Monde » a sillonné les rues de la capitale ukrainienne, en guerre depuis près de cinq ans. Rencontre avec des habitants d’une ville plongée dans le noir, à la suite des intenses bombardements russes qui ont précédé la trêve du Nouvel An.",
+          "url": "https://www.lemonde.fr/international/article/2027/01/01/a-kiev-des-adieux-a-un-soldat-dans-un-cimetiere-a-une-soiree-festive-en-club-techno-un-reveillon-entre-gravite-et-determination-j-aimerais-que-ca-aille-mieux-en-2027-mais-on-n-y-croit-plus-vraiment_6827337_3210.html",
+          "imageUrl": null,
+          "source": "Le Monde - International",
+          "category": "geopolitique",
+          "publishedAt": "2027-01-01T19:00:09.000Z",
+          "fetchedAt": "2027-01-02T04:00:53.498Z"
+        },
+        {
+          "id": "2027-01-01-46055981",
+          "title": "Cuba indique que plusieurs dizaines de drones « défensifs » étaient fabriqués dans les installations bombardées par les Etats-Unis à La Havane",
+          "description": "« Il y avait entre 20 et 30 drones aériens, sur lesquels nous étions en train de travailler. Et pour les drones navals, autour de 50 », a affirmé le capitaine Lazaro Hernandez Gomez, directeur de l’entreprise militaire industrielle Granma.",
+          "url": "https://www.lemonde.fr/international/article/2027/01/01/cuba-indique-que-plusieurs-dizaines-de-drones-defensifs-etaient-fabriques-dans-les-installations-bombardees-par-les-etats-unis-a-la-havane_6827328_3210.html",
+          "imageUrl": null,
+          "source": "Le Monde - International",
+          "category": "geopolitique",
+          "publishedAt": "2027-01-01T16:53:05.000Z",
+          "fetchedAt": "2027-01-02T04:00:53.498Z"
+        },
+        {
+          "id": "2027-01-01-fa1bc33f",
+          "title": "Donald Trump exhume une loi anticommuniste de la guerre froide, un message envoyé à la formation de Zohran Mamdani et Alexandria Ocasio-Cortez",
+          "description": "Le Communist Control Act, un texte ayant interdit le Parti communiste aux Etats-Unis et criminalisé l’appartenance à des organisations menant des « actions communistes », a été relayé dans un mémo du président américain.",
+          "url": "https://www.lemonde.fr/international/article/2027/01/01/donald-trump-exhume-une-loi-anticommuniste-de-la-guerre-froide-un-message-envoye-a-la-formation-de-zohran-mamdani-et-alexandria-ocasio-cortez_6827326_3210.html",
+          "imageUrl": null,
+          "source": "Le Monde - International",
+          "category": "geopolitique",
+          "publishedAt": "2027-01-01T16:39:07.000Z",
+          "fetchedAt": "2027-01-02T04:00:53.498Z"
+        }
+      ]
+    },
+    {
+      "id": "cluster-5",
+      "topic": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "category": "geopolitique",
+      "importance": 10,
+      "articles": [
+        {
+          "id": "2027-01-01-0f1d1b94",
+          "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+          "description": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+          "source": "BBC World",
+          "category": "geopolitique",
+          "publishedAt": "2027-01-01T22:20:53.000Z",
+          "fetchedAt": "2027-01-02T04:00:57.221Z"
+        },
+        {
+          "id": "2027-01-01-89eb5160",
+          "title": "Gaza : 15 morts dont deux enfants dans des frappes et tirs israéliens",
+          "description": "Noga Tarnopolsky décrypte la situation en direct de Jérusalem.",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-gaza-15-morts-dont-deux-enfants-dans-des-frappes-et-tirs-isra%C3%A9liens",
+          "imageUrl": "https://s.france24.com/media/display/5fa7e2ba-05da-11f2-a984-dda51d11c6f2/w:1024/p:16x9/2027-01-01T084621Z-58589270-RC2JJPAH02QV-RTRMADP-3-ISRAEL-PALESTINIANS-GAZA.jpg",
+          "source": "France 24",
+          "category": "geopolitique",
+          "publishedAt": "2027-01-01T12:47:04.000Z",
+          "fetchedAt": "2027-01-02T04:00:54.133Z"
+        },
+        {
+          "id": "2027-01-01-a7831756",
+          "title": "Gaza : au moins 18 morts dont quatre enfants dans des frappes israéliennes",
+          "description": "Au moins 18 personnes, dont quatre enfants, ont été tuées vendredi dans des frappes et des tirs israéliens dans la bande de Gaza, ont annoncé des responsables du territoire palestinien, ravagé par les bombardements malgré la trêve.",
+          "url": "https://www.france24.com/fr/moyen-orient/20270101-gaza-15-morts-dont-deux-enfants-dans-des-frappes-isra%C3%A9liennes",
+          "imageUrl": "https://s.france24.com/media/display/acbe313c-05d8-11f2-9527-dda51d11c6f2/w:1024/p:16x9/ab9d49d40dc0a4c58fe03151b90fbb515b5eddc8.jpg",
+          "source": "France 24",
+          "category": "geopolitique",
+          "publishedAt": "2027-01-01T11:44:17.000Z",
+          "fetchedAt": "2027-01-02T04:00:54.133Z"
+        }
+      ]
+    },
+    {
+      "id": "cluster-16",
+      "topic": "Une étoile à 25 000 km/s, une main de 67 800 ans, l’IA qui affole les maths : le",
+      "category": "tech",
+      "importance": 10,
+      "articles": [
+        {
+          "id": "2027-01-01-4ce9da5f",
+          "title": "Une étoile à 25 000 km/s, une main de 67 800 ans, l’IA qui affole les maths : les 10 découvertes scientifiques qui ont marqué 2026",
+          "description": "Une main vieille d’au moins 67 800 ans, quatre astronautes autour de la Lune et des problèmes de maths légendaires pris d’assaut par l’IA : l’année 2026 a été chargée sur le plan scientifique. Voici les 10 découvertes et avancées à retenir.",
+          "url": "https://www.numerama.com/sciences/2410659-une-etoile-a-25-000-km-s-une-main-de-67-800-ans-lia-qui-affole-les-maths-les-10-decouvertes-scientifiques-qui-ont-marque-2026.html",
+          "imageUrl": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/decouvertes-scientifiques.jpg?resize=1600,900&key=a0c7f44f",
+          "source": "Numerama",
+          "category": "tech",
+          "publishedAt": "2027-01-01T12:15:00.000Z",
+          "fetchedAt": "2027-01-02T04:00:57.321Z"
+        },
+        {
+          "id": "2027-01-01-7d4eb7ca",
+          "title": "« Jusqu’à ce que tous les problèmes de maths soient résolus » : un tableau de bord recense les copies rendues par l’IA en 2026, les humains ont une montagne de corrections pour 2027",
+          "description": "Un site recense chaque semaine les grands problèmes de maths qui tombent, presque toujours avec l'aide de l'IA. Après une année 2026 hors norme, les mathématiciens doivent maintenant comprendre des preuves que leurs propres auteurs ne maîtrisent pas toujours.",
+          "url": "https://www.numerama.com/tech/2409627-jusqua-ce-que-tous-les-problemes-de-maths-soient-resolus-un-tableau-de-bord-recense-les-copies-rendues-par-lia-en-2026-les-humains-ont-une-montagne-de-corrections-pour-2027.html",
+          "imageUrl": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/sans-titre-84.png?resize=1600,900&key=6de3fcce",
+          "source": "Numerama",
+          "category": "tech",
+          "publishedAt": "2027-01-01T10:30:00.000Z",
+          "fetchedAt": "2027-01-02T04:00:57.321Z"
+        },
+        {
+          "id": "2027-01-01-d8dd1f0c",
+          "title": "Cyberattaques en série contre les services publics : le gouvernement annonce une réunion de crise lundi",
+          "description": "En réaction à ces intrusions répétées, qui peuvent mener à des vols de données personnelles, l’exécutif a décidé d’interrompre certains services numériques, « le temps de corriger les failles et d’empêcher la propagation de l’attaque ».",
+          "url": "https://www.lemonde.fr/pixels/article/2027/01/01/cyberattaques-en-serie-contre-les-services-publics-le-gouvernement-annonce-une-reunion-de-crise-lundi_6827110_4408996.html",
+          "imageUrl": null,
+          "source": "Le Monde - Pixels",
+          "category": "tech",
+          "publishedAt": "2027-01-01T01:32:27.000Z",
+          "fetchedAt": "2027-01-02T04:00:57.175Z"
+        },
+        {
+          "id": "2026-12-31-82f07868",
+          "title": "France Titres : la plateforme suspendue à la suite d’un nouveau piratage, le ministère de l’intérieur enquête sur une fuite de données",
+          "description": "Dans un échantillon mis en ligne par le pirate présumé, « Le Monde » a pu constater la présence de photographies de cartes d’identité, ainsi que des possibles données personnelles de demandeurs de permis de conduire, dont des adresses postales, des dates de naissance, des noms, des prénoms, des numéros de téléphone et des e-mails.",
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/31/france-titres-la-plateforme-suspendue-apres-avoir-ete-visee-par-un-nouveau-piratage-le-ministere-de-l-interieur-enquete-sur-une-fuite-de-donnees_6826994_4408996.html",
+          "imageUrl": null,
+          "source": "Le Monde - Pixels",
+          "category": "tech",
+          "publishedAt": "2026-12-31T14:58:43.000Z",
+          "fetchedAt": "2027-01-02T04:00:57.175Z"
+        },
+        {
+          "id": "2026-12-31-ce0ecc96",
+          "title": "« Le marché s’oriente vers une consommation réactive » : Harry Potter sur HBO Max fait jusqu’à +423 % d’inscriptions en un seul week-end",
+          "description": "Le lancement de la série Harry Potter sur HBO Max, le 25 décembre 2026, a fait grimper les abonnements à la plateforme. Selon les données publiées par la plateforme de co-abonnement Spliiit, les souscriptions à HBO Max passées par son service ont bondi de 423 % sur le week-end de Noël. Le jour de la sortie, elles étaient en hausse de 833 % par rapport au vendredi précédent.",
+          "url": "https://www.numerama.com/pop-culture/2411183-le-marche-soriente-vers-une-consommation-reactive-harry-potter-sur-hbo-max-fait-jusqua-423-dinscriptions-en-un-seul-week-end.html",
+          "imageUrl": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/capture-decran-2026-12-24-a-144826.png?resize=1600,900&key=7952e80a",
+          "source": "Numerama",
+          "category": "tech",
+          "publishedAt": "2026-12-31T13:27:11.000Z",
+          "fetchedAt": "2027-01-02T04:00:57.321Z"
+        }
+      ]
+    },
+    {
+      "id": "cluster-11",
+      "topic": "Trump exclut l’Afrique du Sud et le Rwanda d’un accord commercial préférentiel a",
+      "category": "eco",
+      "importance": 10,
+      "articles": [
+        {
+          "id": "2027-01-01-05e3ceb1",
+          "title": "Trump exclut l’Afrique du Sud et le Rwanda d’un accord commercial préférentiel avec les États-Unis",
+          "description": "À compter du 1er janvier 2027, l’Afrique du Sud et le Rwanda perdent leur accès préférentiel au marché américain dans le cadre de l’AGOA, un dispositif commercial destiné à soutenir les exportations des pays africains. Une décision de Donald Trump qui intervient dans un contexte de fortes tensions diplomatiques avec les deux pays.",
+          "url": "https://www.rfi.fr/fr/%C3%A9conomie/20270101-trump-exclut-l-afrique-du-sud-et-le-rwanda-d-un-accord-commercial-pr%C3%A9f%C3%A9rentiel-avec-les-%C3%A9tats-unis",
+          "imageUrl": "https://s.rfi.fr/media/display/d598f3dc-cb16-11f1-81c1-2d1c143cdef3/w:1024/p:16x9/Vue-du-port-de-la-zone-%C3%A9conomique-sp%C3%A9ciale-ZES-de-Coega-%C3%A0-Nelson-Mandela-Bay-dans-la-province-du-Cap-Oriental-en-Afrique-du-Sud-le-29-septembre-2026.jpg",
+          "source": "RFI - Économie",
+          "category": "eco",
+          "publishedAt": "2027-01-01T04:58:26.000Z",
+          "fetchedAt": "2027-01-02T04:01:01.338Z"
         },
         {
           "id": "2026-12-31-aa821733",
@@ -47,10 +277,10 @@
           "description": "Le président américain accuse cet argent de financer le terrorisme, alors que de nombreuses familles en dépendent dans un pays où l’aide humanitaire s’est effondrée depuis 2024. Pour contourner la mesure, les transferts pourraient désormais s’effectuer en liquide et par des réseaux informels.",
           "url": "https://www.lemonde.fr/afrique/article/2026/12/31/donald-trump-interdit-les-transferts-d-argent-vers-la-somalie-a-partir-des-etats-unis_6826995_3212.html",
           "imageUrl": null,
-          "source": "Le Monde - International",
-          "category": "geopolitique",
+          "source": "Le Monde - Économie",
+          "category": "eco",
           "publishedAt": "2026-12-31T15:00:00.000Z",
-          "fetchedAt": "2027-01-01T04:00:50.831Z"
+          "fetchedAt": "2027-01-02T04:01:01.098Z"
         },
         {
           "id": "2026-12-31-3f17e81f",
@@ -58,141 +288,10 @@
           "description": "Le projet de loi avait été adopté par le Congrès américain le 17 décembre, après le scandale impliquant le géant des semi-conducteurs Nvidia. Il fait suite à une réglementation de l’ex-président Joe Biden.",
           "url": "https://www.lemonde.fr/economie/article/2026/12/31/donald-trump-signe-une-loi-interdisant-l-importation-et-la-vente-de-voitures-de-plusieurs-pays-dont-la-chine-aux-etats-unis-pendant-au-moins-quinze-ans_6826993_3234.html",
           "imageUrl": null,
-          "source": "Le Monde - International",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-31T14:37:45.000Z",
-          "fetchedAt": "2027-01-01T04:00:50.831Z"
-        },
-        {
-          "id": "2026-12-31-bf4dd16b",
-          "title": "Chez les Cubains de Miami, l’espoir tenace d’une chute du castrisme : « J’ai voté pour Trump parce qu’il combat les communistes »",
-          "description": "Une partie de la diaspora cubaine a salué les frappes américaines sur le port de La Havane du 28 décembre, fidèle à son anticommunisme né du rejet de la révolution castriste. Mais derrière l’euphorie de ces exilés qui ne rêvent plus d’un retour au pays, les nouvelles générations, plus américanisées, privilégient une solution négociée.",
-          "url": "https://www.lemonde.fr/international/article/2026/12/31/chez-les-cubains-de-miami-l-espoir-tenace-d-une-chute-du-castrisme-j-ai-vote-pour-trump-parce-qu-il-combat-les-communistes_6826989_3210.html",
-          "imageUrl": null,
-          "source": "Le Monde - International",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-31T14:00:06.000Z",
-          "fetchedAt": "2027-01-01T04:00:50.831Z"
-        }
-      ]
-    },
-    {
-      "id": "cluster-8",
-      "topic": "France: un «même acteur malveillant» soupçonné derrière les cyberattaques contre",
-      "category": "geopolitique",
-      "importance": 10,
-      "articles": [
-        {
-          "id": "2026-12-31-2f89304d",
-          "title": "France: un «même acteur malveillant» soupçonné derrière les cyberattaques contre les sites des services publics",
-          "description": "Le parquet de Paris a indiqué jeudi 31 décembre 2026 soupçonner un « même acteur malveillant » derrière les récentes cyberattaques ayant visé des sites de l'État, dont l'Assemblée nationale, le cadastre ou le service des permis de conduire.",
-          "url": "https://www.rfi.fr/fr/france/20261231-france-un-m%C3%AAme-acteur-malveillant-soup%C3%A7onn%C3%A9-derri%C3%A8re-les-cyberattaques-contre-les-sites-des-services-publics",
-          "imageUrl": "https://s.rfi.fr/media/display/5f48beda-056b-11f2-8586-dda51d11c6f2/w:1024/p:16x9/AP26364311227898.jpg",
-          "source": "RFI",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-31T23:53:06.000Z",
-          "fetchedAt": "2027-01-01T04:00:50.896Z"
-        },
-        {
-          "id": "2026-12-31-10a7bacb",
-          "title": "Les derniers vœux d’Emmanuel Macron : un bilan contesté et un héritage compliqué",
-          "description": "En ce 31 décembre, jour de l’ultime discours de fin d’année d’Emmanuel Macron, les médias étrangers dressent des bilans sur ses dix années à la présidence. Succession de crises, verticalité et concentration du pouvoir… La responsabilité du dirigeant français dans l’état actuel du pays, extrêmement compliqué à gouverner, est soulignée par la presse espagnole.",
-          "url": "https://www.courrierinternational.com/article/vu-d-espagne-les-derniers-v-ux-d-emmanuel-macron-un-bilan-conteste-et-un-heritage-complique_299059",
-          "imageUrl": null,
-          "source": "Courrier International",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-31T15:34:02.000Z",
-          "fetchedAt": "2027-01-01T04:00:51.072Z"
-        }
-      ]
-    },
-    {
-      "id": "cluster-10",
-      "topic": "Australie, Ukraine, France... Les images des célébrations du Nouvel An dans le m",
-      "category": "geopolitique",
-      "importance": 10,
-      "articles": [
-        {
-          "id": "2026-12-31-02c31a9a",
-          "title": "Australie, Ukraine, France... Les images des célébrations du Nouvel An dans le monde",
-          "description": "Des premières célébrations dans le Pacifique aux derniers coups de minuit sur le continent américain, la planète bascule progressivement en 2027. Feux d'artifice et rassemblements populaires : au fil des fuseaux horaires, les pays accueillent tour à tour la nouvelle année. Tour d'horizon des célébrations aux quatre coins du monde.",
-          "url": "https://www.rfi.fr/fr/monde/20261231-australie-ukraine-france-les-images-des-c%C3%A9l%C3%A9brations-du-nouvel-an-dans-le-monde",
-          "imageUrl": "https://s.rfi.fr/media/display/d97c5e20-0564-11f2-b0c6-c96e65c7c051/w:1024/p:16x9/AP26365754520671.jpg",
-          "source": "RFI",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-31T23:35:20.000Z",
-          "fetchedAt": "2027-01-01T04:00:50.896Z"
-        },
-        {
-          "id": "2026-12-31-07566b9f",
-          "title": "Les célébrations du Nouvel An 2027 à travers le monde",
-          "description": "Le Pacifique a ouvert le bal des célébrations du Nouvel An, avant que la planète ne bascule progressivement en 2027 aux sons et lumières des feux d'artifice. Retrouvez en images, au fil des fuseaux horaires, le passage à la nouvelle année aux quatre coins du monde.",
-          "url": "https://www.france24.com/fr/asie-pacifique/20261231-les-c%C3%A9l%C3%A9brations-du-nouvel-an-2027-%C3%A0-travers-le-monde",
-          "imageUrl": "https://s.france24.com/media/display/5dc26dd2-0506-11f2-8f99-dda51d11c6f2/w:1024/p:16x9/2026-12-31T101133Z-1917667224-RC2YIPA6SGW9-RTRMADP-3-NEW-YEAR-AUSTRALIA-FIREWORKS.jpg",
-          "source": "France 24",
-          "category": "geopolitique",
-          "publishedAt": "2026-12-31T12:25:37.000Z",
-          "fetchedAt": "2027-01-01T04:00:50.858Z"
-        }
-      ]
-    },
-    {
-      "id": "cluster-8",
-      "topic": "Polémique chez Kering après la diffusion d’une vidéo où Luca de Meo traite ses c",
-      "category": "eco",
-      "importance": 10,
-      "articles": [
-        {
-          "id": "2026-12-31-21e0bb54",
-          "title": "Polémique chez Kering après la diffusion d’une vidéo où Luca de Meo traite ses clients de « vaches à lait » et de « fous »",
-          "description": "Le directeur général du groupe de luxe Kering a présenté ses excuses dans une vidéo sur LinkedIn après que plusieurs extraits d’une assemblée interne, où il qualifie ses clients de « vaches » à lait et de « fous », ont été publiés.",
-          "url": "https://www.lemonde.fr/economie/video/2026/12/31/polemique-chez-kering-apres-la-diffusion-d-une-video-ou-luca-de-meo-traite-ses-clients-de-vaches-a-lait-et-de-fous_6827008_3234.html",
-          "imageUrl": null,
           "source": "Le Monde - Économie",
           "category": "eco",
-          "publishedAt": "2026-12-31T17:23:02.000Z",
-          "fetchedAt": "2027-01-01T04:00:58.328Z"
-        },
-        {
-          "id": "2026-12-31-57faf930",
-          "title": "Une année 2026 tumultueuse sur les marchés",
-          "description": "Les matières premières sont un des puissants baromètres de l’état du monde. 2026 ne déroge pas à la règle, rythmée par les chocs géopolitiques et les aléas climatiques. Bilan en trois mots-clés : volatilité, sécurité énergétique et El Niño.",
-          "url": "https://www.rfi.fr/fr/podcasts/chronique-des-mati%C3%A8res-premi%C3%A8res/20261231-une-ann%C3%A9e-2026-tumultueuse-sur-les-march%C3%A9s",
-          "imageUrl": "https://s.rfi.fr/media/display/923bcefa-ab9c-11f1-b5cd-005056bf30b7/w:1024/p:16x9/AP26250323129749.jpg",
-          "source": "RFI - Économie",
-          "category": "eco",
-          "publishedAt": "2026-12-31T06:12:58.000Z",
-          "fetchedAt": "2027-01-01T04:00:58.238Z"
-        },
-        {
-          "id": "2026-12-30-f5556a9e",
-          "title": "En Russie, le caviar rouge, un classique de moins en moins accessible",
-          "description": "C’est un incontournable de la table du Nouvel An : le caviar rouge, à base d’œufs de saumon, est un produit national de fête en Russie. En principe beaucoup plus abordable que son « cousin », le caviar noir, il est pourtant en train de basculer dans la catégorie des produits de luxe. Les prix en rayon ont pratiquement doublé par rapport à l'année passée. La raison : une pêche très en deçà des attentes et des volumes habituels.",
-          "url": "https://www.rfi.fr/fr/podcasts/chronique-des-mati%C3%A8res-premi%C3%A8res/20261230-en-russie-le-caviar-rouge-un-classique-de-moins-en-moins-accessible",
-          "imageUrl": "https://s.rfi.fr/media/display/867336da-4bde-11ec-92af-005056bfb2b6/w:1024/p:16x9/000_9T66EZ.jpg",
-          "source": "RFI - Économie",
-          "category": "eco",
-          "publishedAt": "2026-12-30T16:15:31.000Z",
-          "fetchedAt": "2027-01-01T04:00:58.238Z"
-        }
-      ]
-    },
-    {
-      "id": "cluster-10",
-      "topic": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
-      "category": "tech",
-      "importance": 5,
-      "articles": [
-        {
-          "id": "2026-12-31-697064f7",
-          "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
-          "description": "Misidentified as fungus, humans apparently prepared them and stored them in the soil.",
-          "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
-          "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1486128235-1152x648.jpg",
-          "source": "Ars Technica",
-          "category": "tech",
-          "publishedAt": "2026-12-31T13:00:55.000Z",
-          "fetchedAt": "2027-01-01T04:00:58.331Z"
+          "publishedAt": "2026-12-31T14:37:45.000Z",
+          "fetchedAt": "2027-01-02T04:01:01.098Z"
         }
       ]
     }
